@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T22:54:29+09:00",
+ "generated_at": "2026-11-29T22:59:29+09:00",
  "sessions": [
   {
    "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
    "agent": "claude",
-   "title": "[@20261124_handoff_%E6%97%A5%E7%A8%8B%E8%AA%BF%E6%95%B4Web%E3%82%A2%E3%83%97%E3%",
+   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-26T15:31:39+09:00",
-   "last_activity_at": "2026-11-29T22:53:01+09:00",
-   "message_count": 5204,
+   "last_activity_at": "2026-11-29T22:59:26+09:00",
+   "message_count": 5226,
    "status": "running"
   },
   {
@@ -22,7 +22,7 @@
    "started_at": "2026-11-23T15:27:21+09:00",
    "last_activity_at": "2026-11-29T22:45:12+09:00",
    "message_count": 4738,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
@@ -60,7 +60,7 @@
   {
    "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
    "agent": "claude",
-   "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian%20Vault/9_DailyNotes/",
+   "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian Vault/9_DailyNotes/20",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-29T16:22:31+09:00",
@@ -269,7 +269,7 @@
   {
    "id": "claude:3e0f164a-d253-4036-9fa9-964e44580ddb",
    "agent": "claude",
-   "title": "[@Note%20-%20%E4%BC%9A%E8%AD%B0%E9%81%8B%E5%96%B6%E8%87%AA%E5%8B%95%E5%8C%96%20%",
+   "title": "[@Note - 会議運営自動化 第1段階の実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T09:30:22+09:00",
@@ -346,7 +346,7 @@
   {
    "id": "claude:eefccf1b-e46b-4f9f-8746-78014aa2b82b",
    "agent": "claude",
-   "title": "[@%E3%80%90261119%E6%B3%95%E5%8B%99%E8%AA%B2%E4%BD%9C%E6%88%90%E3%80%91%E8%A9%A6",
+   "title": "[@【261119法務課作成】試作機のご利用とご意見をいただくためのお約束.docx](file:///192.168.1.62/share/61_TV70新事",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T10:00:41+09:00",
@@ -500,7 +500,7 @@
   {
    "id": "claude:dac16245-5900-411f-97ac-f7ebb899a512",
    "agent": "claude",
-   "title": "[@20261119_handoff_%E6%97%A5%E7%A8%8B%E8%AA%BF%E6%95%B4Web%E3%82%A2%E3%83%97%E3%",
+   "title": "[@20261119_handoff_日程調整Webアプリ段階Bの着手.md](file:///C:/Users/0001375/Documents/Obsid",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-20T10:07:06+09:00",
@@ -511,7 +511,7 @@
   {
    "id": "claude:af961af4-5490-4c7c-aeae-23bfe9165712",
    "agent": "claude",
-   "title": "[@Note%20-%20%E4%BC%9A%E8%AD%B0%E9%81%8B%E5%96%B6%E8%87%AA%E5%8B%95%E5%8C%96%20%",
+   "title": "[@Note - 会議運営自動化 第1段階の実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T09:29:44+09:00",
@@ -577,7 +577,7 @@
   {
    "id": "claude:fefb86e7-bc1a-4359-af81-55f1ccdc6ce8",
    "agent": "claude",
-   "title": "[@Note%20-%20%E4%BC%9A%E8%AD%B0%E9%81%8B%E5%96%B6%E8%87%AA%E5%8B%95%E5%8C%96%E3%",
+   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-16T14:31:50+09:00",
