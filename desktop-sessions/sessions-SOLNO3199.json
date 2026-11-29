@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T02:28:57+09:00",
+ "generated_at": "2026-11-30T02:33:57+09:00",
  "sessions": [
+  {
+   "id": "claude:90ba25f2-5c35-4821-ac5c-8d80f3689908",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_モリタ様向けクラスB構想提案打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-29T16:39:29+09:00",
+   "last_activity_at": "2026-11-30T02:33:45+09:00",
+   "message_count": 210,
+   "status": "running"
+  },
   {
    "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
    "agent": "claude",
@@ -22,17 +33,6 @@
    "started_at": "2026-11-27T20:05:31+09:00",
    "last_activity_at": "2026-11-30T01:36:44+09:00",
    "message_count": 641,
-   "status": "completed"
-  },
-  {
-   "id": "claude:90ba25f2-5c35-4821-ac5c-8d80f3689908",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_モリタ様向けクラスB構想提案打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-29T16:39:29+09:00",
-   "last_activity_at": "2026-11-30T01:33:45+09:00",
-   "message_count": 210,
    "status": "completed"
   },
   {
