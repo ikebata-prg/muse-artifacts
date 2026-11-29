@@ -60,6 +60,16 @@ SKIP_PREFIXES = ("<environment_context>", "<system-reminder>", "[escaped: system
 
 def clean_title(text):
     text = " ".join(str(text).split())
+    # Percent-encoded fragments (e.g. file names in prompts) look like
+    # mojibake; decode them when they are valid UTF-8 escapes.
+    if "%" in text:
+        try:
+            from urllib.parse import unquote
+            decoded = unquote(text, encoding="utf-8", errors="strict")
+            if decoded != text:
+                text = " ".join(decoded.split())
+        except Exception:
+            pass
     # A wrapper block may precede the real prompt; keep the remainder.
     for opener, closer in (("<local-command-caveat>", "</local-command-caveat>"),
                            ("<system-reminder>", "</system-reminder>"),
