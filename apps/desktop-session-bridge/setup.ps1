@@ -20,24 +20,30 @@ $Runner = Join-Path $BridgeDir "run_jobs.py"
 if (-not (Test-Path $Collector)) { throw "Collector not found: $Collector" }
 if (-not (Test-Path $Runner)) { throw "Runner not found: $Runner" }
 
-# 2) Find Python (py launcher preferred)
+# 2) Find Python (py launcher preferred), then resolve the FULL path of
+# python.exe. Task Scheduler cannot resolve a bare "py"/"python" that
+# only exists on the interactive user's PATH (tasks fail with
+# 0x80070002 "file not found"), so the tasks must use the full path.
 $Python = $null
 if (Get-Command py -ErrorAction SilentlyContinue) { $Python = "py" }
 elseif (Get-Command python -ErrorAction SilentlyContinue) { $Python = "python" }
 else { throw "Python not found. Install Python 3 and re-run." }
+$PythonExe = (& $Python -c "import sys; print(sys.executable)").Trim()
+if (-not (Test-Path $PythonExe)) { throw "Could not resolve python.exe path: $PythonExe" }
+Write-Host "Python: $PythonExe"
 
 # 3) Run the collector once now to verify collection + push
 & $Python $Collector
 
-# 4) Register scheduled tasks
+# 4) Register scheduled tasks (full python path + bridge working dir)
 $Settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 
-$Action1 = New-ScheduledTaskAction -Execute $Python -Argument "`"$Collector`""
+$Action1 = New-ScheduledTaskAction -Execute $PythonExe -Argument "`"$Collector`"" -WorkingDirectory $BridgeDir
 $Trigger1 = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) `
     -RepetitionInterval (New-TimeSpan -Minutes 5) -RepetitionDuration (New-TimeSpan -Days 3650)
 Register-ScheduledTask -TaskName "MuseDesktopSessionBridge" -Action $Action1 -Trigger $Trigger1 -Settings $Settings -Force | Out-Null
 
-$Action2 = New-ScheduledTaskAction -Execute $Python -Argument "`"$Runner`""
+$Action2 = New-ScheduledTaskAction -Execute $PythonExe -Argument "`"$Runner`"" -WorkingDirectory $BridgeDir
 $Trigger2 = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) `
     -RepetitionInterval (New-TimeSpan -Minutes 1) -RepetitionDuration (New-TimeSpan -Days 3650)
 Register-ScheduledTask -TaskName "MuseDesktopJobRunner" -Action $Action2 -Trigger $Trigger2 -Settings $Settings -Force | Out-Null
