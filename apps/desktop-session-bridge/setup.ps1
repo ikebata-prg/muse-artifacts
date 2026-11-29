@@ -52,8 +52,21 @@ $Trigger2 = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) `
     -RepetitionInterval (New-TimeSpan -Minutes 1) -RepetitionDuration (New-TimeSpan -Days 3650)
 Register-ScheduledTask -TaskName "MuseDesktopJobRunner" -Action $Action2 -Trigger $Trigger2 -Settings $Settings -Force | Out-Null
 
+# 5) Desktop launcher: double-click to continue the latest job session
+# interactively on this PC (resume_latest.py reads the session id from
+# the local jobs.json, so no id copying is needed).
+$ResumeScript = Join-Path $BridgeDir "resume_latest.py"
+if (Test-Path $ResumeScript) {
+    $DesktopDir = [Environment]::GetFolderPath('Desktop')
+    $Launcher = Join-Path $DesktopDir "セッションを続ける.bat"
+    $BatBody = "@echo off`r`nchcp 65001 >nul`r`n`"$PythonExe`" `"$ResumeScript`"`r`nif errorlevel 1 pause`r`n"
+    Set-Content -Path $Launcher -Value $BatBody -Encoding ASCII
+    Write-Host "Desktop launcher created: $Launcher"
+}
+
 Write-Host ""
 Write-Host "Setup complete."
 Write-Host "  MuseDesktopSessionBridge : collector every 5 minutes"
 Write-Host "  MuseDesktopJobRunner     : job runner every 1 minute (runs only jobs Muse marked approved after your approval)"
+Write-Host "  Desktop \ セッションを続ける.bat : continue the latest job session on this PC"
 Write-Host "To stop: Unregister-ScheduledTask -TaskName MuseDesktopSessionBridge -Confirm:`$false ; Unregister-ScheduledTask -TaskName MuseDesktopJobRunner -Confirm:`$false"
