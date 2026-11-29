@@ -31,6 +31,10 @@ else { throw "Python not found. Install Python 3 and re-run." }
 $PythonExe = (& $Python -c "import sys; print(sys.executable)").Trim()
 if (-not (Test-Path $PythonExe)) { throw "Could not resolve python.exe path: $PythonExe" }
 Write-Host "Python: $PythonExe"
+# Scheduled tasks use pythonw.exe (no console window). With python.exe
+# the 1-minute runner task flashes a terminal window on every run.
+$PythonwExe = Join-Path (Split-Path $PythonExe) "pythonw.exe"
+if (-not (Test-Path $PythonwExe)) { $PythonwExe = $PythonExe }
 
 # 3) Run the collector once now to verify collection + push
 & $Python $Collector
@@ -38,12 +42,12 @@ Write-Host "Python: $PythonExe"
 # 4) Register scheduled tasks (full python path + bridge working dir)
 $Settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 
-$Action1 = New-ScheduledTaskAction -Execute $PythonExe -Argument "`"$Collector`"" -WorkingDirectory $BridgeDir
+$Action1 = New-ScheduledTaskAction -Execute $PythonwExe -Argument "`"$Collector`"" -WorkingDirectory $BridgeDir
 $Trigger1 = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) `
     -RepetitionInterval (New-TimeSpan -Minutes 5) -RepetitionDuration (New-TimeSpan -Days 3650)
 Register-ScheduledTask -TaskName "MuseDesktopSessionBridge" -Action $Action1 -Trigger $Trigger1 -Settings $Settings -Force | Out-Null
 
-$Action2 = New-ScheduledTaskAction -Execute $PythonExe -Argument "`"$Runner`"" -WorkingDirectory $BridgeDir
+$Action2 = New-ScheduledTaskAction -Execute $PythonwExe -Argument "`"$Runner`"" -WorkingDirectory $BridgeDir
 $Trigger2 = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) `
     -RepetitionInterval (New-TimeSpan -Minutes 1) -RepetitionDuration (New-TimeSpan -Days 3650)
 Register-ScheduledTask -TaskName "MuseDesktopJobRunner" -Action $Action2 -Trigger $Trigger2 -Settings $Settings -Force | Out-Null
