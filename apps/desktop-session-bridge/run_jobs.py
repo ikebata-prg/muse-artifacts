@@ -80,7 +80,7 @@ def push_changes(message):
     if git("diff", "--cached", "--quiet").returncode == 0:
         return True
     git("commit", "-m", message)
-    git("pull", "--rebase", "--quiet")
+    git("pull", "--rebase", "--autostash", "--quiet")
     r = git("push", "origin", "HEAD")
     if r.returncode != 0:
         print("push failed:", r.stderr[-300:], file=sys.stderr)
@@ -144,7 +144,7 @@ def main():
                 return
         except Exception:
             pass
-    git("pull", "--rebase", "--quiet")
+    git("pull", "--rebase", "--autostash", "--quiet")
     if not JOBS_FILE.exists():
         print("no jobs.json yet")
         return
@@ -175,7 +175,7 @@ def main():
                 # Could not publish the claim (e.g. another machine won
                 # the race). Reload and execute only if the claim on
                 # record is still this machine's.
-                git("pull", "--rebase", "--quiet")
+                git("pull", "--rebase", "--autostash", "--quiet")
                 try:
                     fresh = json.loads(JOBS_FILE.read_text(encoding="utf-8"))
                     mine = next((j for j in fresh.get("jobs", []) if j.get("id") == job["id"]), None)

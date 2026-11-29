@@ -233,7 +233,7 @@ def main():
         print("no changes")
         return
     git("commit", "-m", "Update desktop sessions snapshot")
-    git("pull", "--rebase", "--quiet")
+    git("pull", "--rebase", "--autostash", "--quiet")
     r = git("push", "origin", "HEAD")
     if r.returncode != 0:
         print("push failed:", r.stderr[-500:], file=sys.stderr)
