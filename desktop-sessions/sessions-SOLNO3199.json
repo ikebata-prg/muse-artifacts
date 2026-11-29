@@ -1,11 +1,33 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T21:36:07+09:00",
+ "generated_at": "2026-11-29T21:38:25+09:00",
  "sessions": [
+  {
+   "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_メディアシ移行定例.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-27T09:17:25+09:00",
+   "last_activity_at": "2026-11-29T21:36:52+09:00",
+   "message_count": 552,
+   "status": "running"
+  },
+  {
+   "id": "claude:1b3310f2-f942-442b-bf2e-54623a51bce7",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261127_CADDi打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-27T20:05:31+09:00",
+   "last_activity_at": "2026-11-29T21:36:44+09:00",
+   "message_count": 641,
+   "status": "running"
+  },
   {
    "id": "claude:90ba25f2-5c35-4821-ac5c-8d80f3689908",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_モリタ様向けクラスB構想提案打ち合わせ.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-29T16:39:29+09:00",
@@ -22,7 +44,7 @@
    "started_at": "2026-11-29T16:22:31+09:00",
    "last_activity_at": "2026-11-29T21:27:21+09:00",
    "message_count": 1276,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:2b22cb7f-d0e1-4aec-a882-4ae7ff33f099",
@@ -33,28 +55,6 @@
    "started_at": "2026-11-29T21:26:14+09:00",
    "last_activity_at": "2026-11-29T21:26:16+09:00",
    "message_count": 26,
-   "status": "running"
-  },
-  {
-   "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
-   "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-27T09:17:25+09:00",
-   "last_activity_at": "2026-11-29T20:36:52+09:00",
-   "message_count": 552,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1b3310f2-f942-442b-bf2e-54623a51bce7",
-   "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-27T20:05:31+09:00",
-   "last_activity_at": "2026-11-29T20:36:44+09:00",
-   "message_count": 641,
    "status": "completed"
   },
   {
@@ -203,7 +203,7 @@
   {
    "id": "claude:793d21d9-fc92-40c7-8d97-d453c5593a1a",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261127_CADDi打ち合わせ_20261127190",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-27T19:04:17+09:00",
@@ -214,7 +214,7 @@
   {
    "id": "claude:6a832e96-6e52-484a-a9b3-5e651e527683",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261126_本部長会議.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-26T17:18:52+09:00",
@@ -225,7 +225,7 @@
   {
    "id": "claude:a2eab2ab-4008-4f9b-97f9-907cd8dfe752",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_非エンジニア向けAI活用WG_11_生島発表.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T23:32:22+09:00",
@@ -236,7 +236,7 @@
   {
    "id": "claude:8e76c71b-549f-406e-a558-a68fe962dde6",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_Lotus企画立案書レビュー.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-25T13:58:52+09:00",
@@ -247,7 +247,7 @@
   {
    "id": "claude:34e3b1e7-f70e-430c-9c5b-63bc8d06fb81",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261125_展示会向け顧客情報カードアプリレビュー.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-25T14:35:37+09:00",
@@ -258,7 +258,7 @@
   {
    "id": "claude:2545fd00-0b35-4d18-a7dd-eb96eccde6dc",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261125_パーソルキャリア打ち合わせ.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-25T14:53:18+09:00",
@@ -280,7 +280,7 @@
   {
    "id": "claude:8358cab4-9f47-4447-9a51-5e32c943ed4c",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_Eleonaモニター打ち合わせ.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T23:19:37+09:00",
@@ -379,7 +379,7 @@
   {
    "id": "claude:77185f79-1209-4424-a777-ff14f4b2f149",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261126_本部長会議_20261126155907.t",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-26T15:59:13+09:00",
@@ -401,7 +401,7 @@
   {
    "id": "claude:54f812f9-27a5-4e59-9403-6490a59d9d8b",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261125_パーソルキャリア打ち合わせ_20261125",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-25T13:26:58+09:00",
@@ -412,7 +412,7 @@
   {
    "id": "claude:88a0d8e6-1bce-46ad-a453-55ed9e4dff19",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261125_展示会向け顧客情報カードアプリレビュー_20",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-25T13:17:50+09:00",
@@ -445,7 +445,7 @@
   {
    "id": "claude:8337e2cf-6dcc-46f3-8dfd-e176a64a4948",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261124_Eleonaモニター打ち合わせ_202611",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T20:46:21+09:00",
@@ -456,7 +456,7 @@
   {
    "id": "claude:b678c9d6-7732-47f7-ad23-eeacf919085a",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261124_Lotus企画立案書レビュー_2026112",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T20:32:54+09:00",
@@ -467,7 +467,7 @@
   {
    "id": "claude:bbb6b934-df54-4612-95f6-a8ec4f59d39c",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261124_非エンジニア向けAI活用WG_11_生島発表",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T20:22:38+09:00",
@@ -489,7 +489,7 @@
   {
    "id": "claude:5a5ebae6-0872-465b-ba79-c1073efd39ab",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_0261124_メディアシ移行定例_2026112413265",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T13:27:03+09:00",
@@ -522,7 +522,7 @@
   {
    "id": "claude:02611854-3108-4ddc-b3e0-adba1cd93e87",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261118_原価企画会議.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-20T00:38:19+09:00",
@@ -533,7 +533,7 @@
   {
    "id": "claude:8fb23175-85bc-4e42-b053-c12f97a2ef27",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261118_海外向け調査報告.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-20T01:27:43+09:00",
@@ -544,7 +544,7 @@
   {
    "id": "claude:4506b89b-4a4b-41d6-8844-3df709fd807c",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261118_非エンジニア向けAI活用WG_10.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-20T01:05:57+09:00",
@@ -555,7 +555,7 @@
   {
    "id": "claude:0f69721d-56e7-4840-af30-e57cd369c814",
    "agent": "claude",
-   "title": "<local-command-caveat>The command below was run directly in Claude Code, not sen",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261120_HD経営会議.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-21T07:34:19+09:00",
