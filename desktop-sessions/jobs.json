@@ -28,6 +28,19 @@
    "target_host": "SOLNO3199",
    "created_at": "2026-11-29T23:14:57+09:00",
    "created_by": "console"
+  },
+  {
+   "id": "job-20261129232157-1",
+   "agent": "claude",
+   "status": "approved",
+   "title": "検証用ジョブA",
+   "prompt": "検証用ジョブAのプロンプトです",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "target_host": "SOLNO3199",
+   "created_at": "2026-11-29T23:21:57+09:00",
+   "created_by": "console",
+   "approved_at": "2026-11-29T23:21:59+09:00",
+   "approved_by": "console"
   }
  ]
 }
