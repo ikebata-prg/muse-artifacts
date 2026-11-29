@@ -61,7 +61,7 @@
   {
    "id": "job-20261130004842-1",
    "agent": "claude",
-   "status": "running",
+   "status": "completed",
    "title": "テストセッション02",
    "prompt": "Museからのセッション 起動 テストです。\nPC 名と今の日時を返してください。",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
@@ -71,7 +71,13 @@
    "approved_at": "2026-11-30T00:48:59+09:00",
    "approved_by": "console",
    "started_at": "2026-11-30T00:51:30+09:00",
-   "claimed_by": "SOLNO3199"
+   "claimed_by": "SOLNO3199",
+   "exit_code": 0,
+   "finished_at": "2026-11-30T00:51:43+09:00",
+   "duration_sec": 8.7,
+   "result_summary": "- **PC名**: `SOLNO3199`（デスクトップPC）\n- **日時**: 2026-11-30 00:51:41（日本時間）\n\nセッションは正常に起動しています。",
+   "session_id": "89645399-fe66-4b66-a686-0ffece322515",
+   "result_log": "desktop-sessions/results/job-20261130004842-1.log"
   }
  ]
 }
