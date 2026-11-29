@@ -1,0 +1,1 @@
+{"allowed_roots":["C:\\Users"],"claude_cmd":["claude","-p"],"codex_cmd":["codex","exec","--skip-git-repo-check"],"timeout_min":30}

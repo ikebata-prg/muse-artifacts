@@ -193,7 +193,7 @@ def main():
         return
     git("commit", "-m", "Update desktop sessions snapshot")
     git("pull", "--rebase", "--quiet")
-    r = git("push")
+    r = git("push", "origin", "HEAD")
     if r.returncode != 0:
         print("push failed:", r.stderr[-500:], file=sys.stderr)
         sys.exit(1)

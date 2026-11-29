@@ -1,0 +1,166 @@
+# -*- coding: utf-8 -*-
+"""
+Desktop Session Bridge - job runner (Windows / Python stdlib only)
+
+Polls desktop-sessions/jobs.json in this repo clone. Jobs that Muse
+wrote with status "approved" (only after the user's approval) are
+executed locally: Claude Code or Codex is started non-interactively in
+the job's workdir, and the status + result are written back to
+jobs.json and pushed. Full output goes to
+desktop-sessions/results/<job_id>.log (truncated).
+
+Safety:
+- Only agent in {"claude", "codex"}; prompt is passed as ONE argument
+  with shell=False (never through a shell).
+- workdir must exist and be under one of allowed_roots (config).
+- One job at a time; per-job timeout; jobs with other statuses are
+  never executed.
+"""
+import json
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+JST = timezone(timedelta(hours=9))
+REPO_ROOT = Path(__file__).resolve().parents[2]
+JOBS_FILE = REPO_ROOT / "desktop-sessions" / "jobs.json"
+RESULTS_DIR = REPO_ROOT / "desktop-sessions" / "results"
+CONFIG_FILE = Path(__file__).resolve().parent / "runner_config.json"
+LOCK_FILE = REPO_ROOT / "desktop-sessions" / ".runner.lock"
+LOG_TAIL_CHARS = 1500
+LOG_MAX_BYTES = 200_000
+
+DEFAULT_CONFIG = {
+    "claude_cmd": ["claude", "-p"],
+    "codex_cmd": ["codex", "exec", "--skip-git-repo-check"],
+    "allowed_roots": [str(Path.home())],
+    "timeout_min": 30,
+}
+
+
+def now_iso():
+    return datetime.now(JST).strftime("%Y-%m-%dT%H:%M:%S+09:00")
+
+
+def load_config():
+    cfg = dict(DEFAULT_CONFIG)
+    if CONFIG_FILE.exists():
+        try:
+            cfg.update(json.loads(CONFIG_FILE.read_text(encoding="utf-8")))
+        except Exception as e:
+            print(f"config load failed, using defaults: {e}", file=sys.stderr)
+    return cfg
+
+
+def git(*args, check=False):
+    r = subprocess.run(["git", "-C", str(REPO_ROOT)] + list(args),
+                       capture_output=True, text=True, timeout=180)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"git {' '.join(args)} failed: {r.stderr[-300:]}")
+    return r
+
+
+def push_changes(message):
+    git("add", "desktop-sessions")
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-m", message)
+    git("pull", "--rebase", "--quiet")
+    r = git("push", "origin", "HEAD")
+    if r.returncode != 0:
+        print("push failed:", r.stderr[-300:], file=sys.stderr)
+
+
+def save_jobs(data):
+    JOBS_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def validate(job, cfg):
+    if job.get("agent") not in ("claude", "codex"):
+        return "agent must be claude or codex"
+    prompt = job.get("prompt") or ""
+    if not prompt or len(prompt) > 8000:
+        return "prompt missing or too long"
+    wd = Path(job.get("workdir") or "")
+    if not wd.is_dir():
+        return f"workdir does not exist: {wd}"
+    roots = [Path(r).resolve() for r in cfg["allowed_roots"]]
+    wdr = wd.resolve()
+    if not any(wdr == r or r in wdr.parents for r in roots):
+        return f"workdir outside allowed roots: {wd}"
+    return None
+
+
+def run_job(job, cfg):
+    cmd = list(cfg["claude_cmd"] if job["agent"] == "claude" else cfg["codex_cmd"])
+    cmd.append(job["prompt"])
+    started = time.time()
+    try:
+        p = subprocess.run(cmd, cwd=job["workdir"], capture_output=True,
+                           text=True, encoding="utf-8", errors="replace",
+                           timeout=cfg["timeout_min"] * 60, shell=False)
+        out = (p.stdout or "") + ("\n[stderr]\n" + p.stderr if p.stderr else "")
+        code = p.returncode
+        status = "completed" if code == 0 else "failed"
+    except subprocess.TimeoutExpired as e:
+        out = ((e.stdout or b"").decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or ""))
+        code = None
+        status = "failed"
+        out += f"\n[runner] timeout after {cfg['timeout_min']} min"
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    log_path = RESULTS_DIR / f"{job['id']}.log"
+    log_path.write_text(out[-LOG_MAX_BYTES:], encoding="utf-8", errors="replace")
+    job["status"] = status
+    job["exit_code"] = code
+    job["finished_at"] = now_iso()
+    job["duration_sec"] = round(time.time() - started, 1)
+    job["result_summary"] = out.strip()[-LOG_TAIL_CHARS:]
+    job["result_log"] = f"desktop-sessions/results/{job['id']}.log"
+
+
+def main():
+    if LOCK_FILE.exists():
+        try:
+            age = time.time() - LOCK_FILE.stat().st_mtime
+            if age < 35 * 60:
+                print("another run in progress; skip")
+                return
+        except Exception:
+            pass
+    git("pull", "--rebase", "--quiet")
+    if not JOBS_FILE.exists():
+        print("no jobs.json yet")
+        return
+    data = json.loads(JOBS_FILE.read_text(encoding="utf-8"))
+    cfg = load_config()
+    pending = [j for j in data.get("jobs", []) if j.get("status") == "approved"]
+    if not pending:
+        print("no approved jobs")
+        return
+    LOCK_FILE.write_text(now_iso(), encoding="utf-8")
+    try:
+        for job in pending:
+            err = validate(job, cfg)
+            if err:
+                job["status"] = "failed"
+                job["error"] = err
+                job["finished_at"] = now_iso()
+                save_jobs(data)
+                push_changes(f"Job {job['id']} rejected: {err[:60]}")
+                continue
+            job["status"] = "running"
+            job["started_at"] = now_iso()
+            save_jobs(data)
+            push_changes(f"Job {job['id']} started")
+            run_job(job, cfg)
+            save_jobs(data)
+            push_changes(f"Job {job['id']} {job['status']}")
+            print(f"job {job['id']}: {job['status']}")
+    finally:
+        LOCK_FILE.unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    main()

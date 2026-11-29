@@ -34,7 +34,27 @@ powershell -ExecutionPolicy Bypass -File $env:USERPROFILE\muse-artifacts\apps\de
 
 ```powershell
 Unregister-ScheduledTask -TaskName MuseDesktopSessionBridge -Confirm:$false
+Unregister-ScheduledTask -TaskName MuseDesktopJobRunner -Confirm:$false
 ```
+
+## ジョブ実行（Muse 始点で PC にセッションを作る）
+
+`run_jobs.py` が1分おきに `desktop-sessions/jobs.json` を確認し、
+Muse が `status: "approved"` で書いたジョブだけを実行する。
+
+- 承認の流れ：ユーザーがチャット／コンソールで承認 → Muse が jobs.json に
+  approved で登録 → PC が次回ポーリングで起動。承認前のジョブ（pending）は
+  絶対に実行しない。
+- 実行は非対話（`claude -p` / `codex exec`）。プロンプトはシェルを通さず
+  単一引数で渡す。作業フォルダは `runner_config.json` の `allowed_roots`
+  （既定はホームフォルダ配下）の内側だけ許可。
+- 同時実行は1件まで。1件の上限は30分（config で変更可）。
+- 結果は jobs.json に status / exit_code / result_summary を書き戻し、
+  全文ログは `desktop-sessions/results/<job_id>.log` に置く。
+- 起動したセッション自体も、コレクタ経由でコンソールに現れる。
+
+対話セッションが作業中の権限プロンプトで止まった場合の遠隔承認は、
+この仕組みでは扱わない（PC 側にハーネスが要る別段階の課題）。
 
 ## 検証の分担（運用ルール）
 
