@@ -52,13 +52,27 @@ def parse_ts(value):
         return None
 
 
+SKIP_PREFIXES = ("<environment_context>", "<system-reminder>", "[escaped: system-reminder>",
+                 "Caveat:", "# AGENTS.md instructions", "<INSTRUCTIONS>",
+                 "<local-command-caveat>", "<command-name>", "<command-message>",
+                 "<command-args>", "<local-command-stdout>", "<bash-input>", "<bash-stdout>")
+
+
 def clean_title(text):
     text = " ".join(str(text).split())
-    # drop obvious system-injected blocks
-    for marker in ("<environment_context>", "<system-reminder>", "Caveat:",
-                   "# AGENTS.md instructions", "<INSTRUCTIONS>"):
-        if text.startswith(marker):
-            return ""
+    # A wrapper block may precede the real prompt; keep the remainder.
+    for opener, closer in (("<local-command-caveat>", "</local-command-caveat>"),
+                           ("<system-reminder>", "</system-reminder>"),
+                           ("<INSTRUCTIONS>", "</INSTRUCTIONS>")):
+        if text.startswith(opener) and closer in text:
+            rest = text.split(closer, 1)[1].strip()
+            if rest:
+                text = rest
+            break
+    # System-injected or command-echo blocks are not titles; returning ""
+    # makes the scanner keep looking at later user messages.
+    if text.startswith(SKIP_PREFIXES):
+        return ""
     return text[:TITLE_LEN]
 
 
@@ -86,6 +100,7 @@ def scan_claude():
             session_id = path.stem
             cwd = ""
             title = ""
+            summary = ""
             started = None
             count = 0
             with path.open("r", encoding="utf-8", errors="replace") as fh:
@@ -103,6 +118,8 @@ def scan_claude():
                         cwd = str(d["cwd"])
                     if d.get("sessionId"):
                         session_id = str(d["sessionId"])
+                    if not summary and d.get("type") == "summary" and d.get("summary"):
+                        summary = clean_title(d["summary"])
                     ts = parse_ts(d.get("timestamp"))
                     if ts and started is None:
                         started = ts
@@ -115,7 +132,7 @@ def scan_claude():
             out.append({
                 "id": "claude:" + session_id,
                 "agent": "claude",
-                "title": title or (Path(cwd).name if cwd else path.parent.name),
+                "title": title or summary or (Path(cwd).name if cwd else path.parent.name),
                 "project": Path(cwd).name if cwd else path.parent.name,
                 "workdir": cwd,
                 "started_at": iso(started) if started else iso(last),
