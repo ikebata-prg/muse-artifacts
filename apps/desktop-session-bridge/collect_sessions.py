@@ -25,7 +25,19 @@ RUNNING_WINDOW_MIN = 10
 TITLE_LEN = 80
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-OUT_FILE = REPO_ROOT / "desktop-sessions" / "sessions.json"
+
+
+def host_name():
+    raw = os.environ.get("COMPUTERNAME", "desktop")
+    safe = "".join(c if (c.isalnum() or c in "-_") else "-" for c in raw).strip("-")
+    return safe or "desktop"
+
+
+HOST = host_name()
+# One snapshot file per machine, so several PCs can report without
+# overwriting each other: desktop-sessions/sessions-<HOST>.json
+OUT_FILE = REPO_ROOT / "desktop-sessions" / f"sessions-{HOST}.json"
+LEGACY_FILE = REPO_ROOT / "desktop-sessions" / "sessions.json"
 HOME = Path.home()
 
 
@@ -176,7 +188,7 @@ def main():
         s["status"] = "running" if last and (now - last) <= timedelta(minutes=RUNNING_WINDOW_MIN) else "completed"
     sessions.sort(key=lambda s: s["last_activity_at"], reverse=True)
     snapshot = {
-        "host": os.environ.get("COMPUTERNAME", "desktop"),
+        "host": HOST,
         "generated_at": iso(now),
         "sessions": sessions,
     }
@@ -187,7 +199,17 @@ def main():
     def git(*args):
         return subprocess.run(["git", "-C", str(REPO_ROOT)] + list(args),
                               capture_output=True, text=True, timeout=120)
-    git("add", "desktop-sessions/sessions.json")
+    git("add", f"desktop-sessions/sessions-{HOST}.json")
+    # Retire the legacy single-file snapshot once this host has its own
+    # file, so stale data from the shared file stops shadowing it.
+    if LEGACY_FILE.exists():
+        try:
+            legacy_host = json.loads(LEGACY_FILE.read_text(encoding="utf-8")).get("host")
+        except Exception:
+            legacy_host = None
+        if legacy_host == HOST:
+            LEGACY_FILE.unlink()
+            git("add", "desktop-sessions/sessions.json")
     if git("diff", "--cached", "--quiet").returncode == 0:
         print("no changes")
         return

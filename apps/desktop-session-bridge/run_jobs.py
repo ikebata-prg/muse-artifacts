@@ -17,6 +17,7 @@ Safety:
   never executed.
 """
 import json
+import os
 import subprocess
 import sys
 import time
@@ -44,6 +45,15 @@ def now_iso():
     return datetime.now(JST).strftime("%Y-%m-%dT%H:%M:%S+09:00")
 
 
+def host_name():
+    raw = os.environ.get("COMPUTERNAME", "desktop")
+    safe = "".join(c if (c.isalnum() or c in "-_") else "-" for c in raw).strip("-")
+    return safe or "desktop"
+
+
+HOST = host_name()
+
+
 def load_config():
     cfg = dict(DEFAULT_CONFIG)
     if CONFIG_FILE.exists():
@@ -65,12 +75,14 @@ def git(*args, check=False):
 def push_changes(message):
     git("add", "desktop-sessions")
     if git("diff", "--cached", "--quiet").returncode == 0:
-        return
+        return True
     git("commit", "-m", message)
     git("pull", "--rebase", "--quiet")
     r = git("push", "origin", "HEAD")
     if r.returncode != 0:
         print("push failed:", r.stderr[-300:], file=sys.stderr)
+        return False
+    return True
 
 
 def save_jobs(data):
@@ -135,9 +147,11 @@ def main():
         return
     data = json.loads(JOBS_FILE.read_text(encoding="utf-8"))
     cfg = load_config()
-    pending = [j for j in data.get("jobs", []) if j.get("status") == "approved"]
+    pending = [j for j in data.get("jobs", [])
+               if j.get("status") == "approved"
+               and (not j.get("target_host") or j.get("target_host") == HOST)]
     if not pending:
-        print("no approved jobs")
+        print("no approved jobs for this host")
         return
     LOCK_FILE.write_text(now_iso(), encoding="utf-8")
     try:
@@ -152,8 +166,23 @@ def main():
                 continue
             job["status"] = "running"
             job["started_at"] = now_iso()
+            job["claimed_by"] = HOST
             save_jobs(data)
-            push_changes(f"Job {job['id']} started")
+            if not push_changes(f"Job {job['id']} started"):
+                # Could not publish the claim (e.g. another machine won
+                # the race). Reload and execute only if the claim on
+                # record is still this machine's.
+                git("pull", "--rebase", "--quiet")
+                try:
+                    fresh = json.loads(JOBS_FILE.read_text(encoding="utf-8"))
+                    mine = next((j for j in fresh.get("jobs", []) if j.get("id") == job["id"]), None)
+                except Exception:
+                    mine = None
+                if not mine or mine.get("claimed_by") != HOST or mine.get("started_at") != job["started_at"]:
+                    print(f"job {job['id']}: claim lost, skip")
+                    continue
+                data = fresh
+                job = mine
             run_job(job, cfg)
             save_jobs(data)
             push_changes(f"Job {job['id']} {job['status']}")
