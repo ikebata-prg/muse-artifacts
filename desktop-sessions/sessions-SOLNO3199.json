@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T21:26:07+09:00",
+ "generated_at": "2026-11-29T21:31:07+09:00",
  "sessions": [
   {
    "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-29T16:22:31+09:00",
-   "last_activity_at": "2026-11-29T21:26:06+09:00",
-   "message_count": 1243,
+   "last_activity_at": "2026-11-29T21:27:21+09:00",
+   "message_count": 1276,
+   "status": "running"
+  },
+  {
+   "id": "claude:2b22cb7f-d0e1-4aec-a882-4ae7ff33f099",
+   "agent": "claude",
+   "title": "接続テストです。「接続テストOK」とだけ答えてください。ファイルの読み書きや他の作業はしないでください。",
+   "project": "0001375",
+   "workdir": "C:\\Users\\0001375",
+   "started_at": "2026-11-29T21:26:14+09:00",
+   "last_activity_at": "2026-11-29T21:26:16+09:00",
+   "message_count": 26,
    "status": "running"
   },
   {
@@ -583,17 +594,6 @@
    "started_at": "2026-11-23T07:00:52+09:00",
    "last_activity_at": "2026-11-23T07:05:34+09:00",
    "message_count": 135,
-   "status": "completed"
-  },
-  {
-   "id": "claude:9b377cee-1f7a-4352-a7fd-de8ab0871ba3",
-   "agent": "claude",
-   "title": "対象週ラベルは 2026-W47-1116 です。 週開始日（月曜）は 2026-11-16、週終了日（日曜）は 2026-11-22 です。 対象週7日分の日",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-22T20:00:20+09:00",
-   "last_activity_at": "2026-11-22T20:07:15+09:00",
-   "message_count": 198,
    "status": "completed"
   },
   {
