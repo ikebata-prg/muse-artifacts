@@ -1,4 +1,4 @@
-# Desktop Session Bridge - one-time setup (Windows PowerShell)
+﻿# Desktop Session Bridge - one-time setup (Windows PowerShell)
 # Run once on the always-on desktop PC:
 #   powershell -ExecutionPolicy Bypass -File setup.ps1
 # Re-running is safe: it pulls the latest bridge and re-registers tasks.
