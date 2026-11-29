@@ -17,6 +17,17 @@
    "duration_sec": 3.4,
    "result_summary": "接続テストOK\n\n[stderr]\nWarning: Ignoring extra certs from `E:\\31_�Ǘ��Ɩ�\\15_�����\\�d�q�ؖ���_20260803\\default_ca_sha2.crt`, load failed: No such file or directory",
    "result_log": "desktop-sessions/results/job-live-test-001.log"
+  },
+  {
+   "id": "job-20261129231457-1",
+   "agent": "claude",
+   "status": "pending",
+   "title": "テストセッション01",
+   "prompt": "Museからセッションを開く テストです。\nセッションを開いた PC 名と今の日時を答えて。",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "target_host": "SOLNO3199",
+   "created_at": "2026-11-29T23:14:57+09:00",
+   "created_by": "console"
   }
  ]
 }
