@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T23:34:29+09:00",
+ "generated_at": "2026-11-29T23:39:29+09:00",
  "sessions": [
+  {
+   "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_メディアシ移行定例.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-27T09:17:25+09:00",
+   "last_activity_at": "2026-11-29T23:36:52+09:00",
+   "message_count": 552,
+   "status": "running"
+  },
+  {
+   "id": "claude:1b3310f2-f942-442b-bf2e-54623a51bce7",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261127_CADDi打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-27T20:05:31+09:00",
+   "last_activity_at": "2026-11-29T23:36:44+09:00",
+   "message_count": 641,
+   "status": "running"
+  },
   {
    "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
    "agent": "claude",
@@ -9,8 +31,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-26T15:31:39+09:00",
-   "last_activity_at": "2026-11-29T23:34:09+09:00",
-   "message_count": 5271,
+   "last_activity_at": "2026-11-29T23:35:54+09:00",
+   "message_count": 5298,
+   "status": "running"
+  },
+  {
+   "id": "claude:b28c4500-3ee3-4391-ae7d-a0c50ad2696b",
+   "agent": "claude",
+   "title": "検証用ジョブAのプロンプトです",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-29T23:35:41+09:00",
+   "last_activity_at": "2026-11-29T23:35:45+09:00",
+   "message_count": 36,
    "status": "running"
   },
   {
@@ -34,28 +67,6 @@
    "last_activity_at": "2026-11-29T23:33:33+09:00",
    "message_count": 4868,
    "status": "running"
-  },
-  {
-   "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_メディアシ移行定例.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-27T09:17:25+09:00",
-   "last_activity_at": "2026-11-29T22:36:52+09:00",
-   "message_count": 552,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1b3310f2-f942-442b-bf2e-54623a51bce7",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261127_CADDi打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-27T20:05:31+09:00",
-   "last_activity_at": "2026-11-29T22:36:44+09:00",
-   "message_count": 641,
-   "status": "completed"
   },
   {
    "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
@@ -583,17 +594,6 @@
    "started_at": "2026-11-16T14:31:50+09:00",
    "last_activity_at": "2026-11-23T15:30:00+09:00",
    "message_count": 6118,
-   "status": "completed"
-  },
-  {
-   "id": "claude:499515bd-506d-4a1f-9cc0-5e0fc6bc76c1",
-   "agent": "claude",
-   "title": "今日の日付は 2026-11-23 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-23T07:00:52+09:00",
-   "last_activity_at": "2026-11-23T07:05:34+09:00",
-   "message_count": 135,
    "status": "completed"
   },
   {
