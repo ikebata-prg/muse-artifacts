@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T21:01:38+09:00",
+ "generated_at": "2026-11-29T21:15:54+09:00",
  "sessions": [
+  {
+   "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
+   "agent": "claude",
+   "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian%20Vault/9_DailyNotes/",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-29T16:22:31+09:00",
+   "last_activity_at": "2026-11-29T21:09:49+09:00",
+   "message_count": 1232,
+   "status": "running"
+  },
   {
    "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
    "agent": "claude",
@@ -33,17 +44,6 @@
    "started_at": "2026-11-29T20:00:58+09:00",
    "last_activity_at": "2026-11-29T20:10:12+09:00",
    "message_count": 223,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
-   "agent": "claude",
-   "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian%20Vault/9_DailyNotes/",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-29T16:22:31+09:00",
-   "last_activity_at": "2026-11-29T19:08:23+09:00",
-   "message_count": 1149,
    "status": "completed"
   },
   {
