@@ -112,15 +112,18 @@ def run_job(job, cfg):
     cmd = list(cfg["claude_cmd"] if job["agent"] == "claude" else cfg["codex_cmd"])
     cmd.append(job["prompt"])
     started = time.time()
+    stdout_text = ""
     try:
         p = subprocess.run(cmd, cwd=job["workdir"], capture_output=True,
                            text=True, encoding="utf-8", errors="replace",
                            timeout=cfg["timeout_min"] * 60, shell=False, **NO_WINDOW)
-        out = (p.stdout or "") + ("\n[stderr]\n" + p.stderr if p.stderr else "")
+        stdout_text = p.stdout or ""
+        out = stdout_text + ("\n[stderr]\n" + p.stderr if p.stderr else "")
         code = p.returncode
         status = "completed" if code == 0 else "failed"
     except subprocess.TimeoutExpired as e:
-        out = ((e.stdout or b"").decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or ""))
+        stdout_text = ((e.stdout or b"").decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or ""))
+        out = stdout_text
         code = None
         status = "failed"
         out += f"\n[runner] timeout after {cfg['timeout_min']} min"
@@ -131,7 +134,10 @@ def run_job(job, cfg):
     job["exit_code"] = code
     job["finished_at"] = now_iso()
     job["duration_sec"] = round(time.time() - started, 1)
-    job["result_summary"] = out.strip()[-LOG_TAIL_CHARS:]
+    # The summary is the agent's answer: take it from stdout. stderr is
+    # mostly startup warnings and would bury the answer in the tail.
+    summary_src = stdout_text.strip() or out.strip()
+    job["result_summary"] = summary_src[-LOG_TAIL_CHARS:]
     job["result_log"] = f"desktop-sessions/results/{job['id']}.log"
 
 
