@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T06:58:57+09:00",
+ "generated_at": "2026-11-30T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:0a26c797-4631-42ef-9f99-dcdd8a6bd415",
+   "agent": "claude",
+   "title": "今日の日付は 2026-11-30 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T07:01:01+09:00",
+   "last_activity_at": "2026-11-30T07:03:55+09:00",
+   "message_count": 120,
+   "status": "running"
+  },
   {
    "id": "claude:4c1025c4-1964-474c-9991-76b51f0276dc",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-11-20T01:05:57+09:00",
    "last_activity_at": "2026-11-24T09:12:06+09:00",
    "message_count": 462,
-   "status": "completed"
-  },
-  {
-   "id": "claude:0f69721d-56e7-4840-af30-e57cd369c814",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261120_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-21T07:34:19+09:00",
-   "last_activity_at": "2026-11-24T09:12:06+09:00",
-   "message_count": 402,
    "status": "completed"
   },
   {
