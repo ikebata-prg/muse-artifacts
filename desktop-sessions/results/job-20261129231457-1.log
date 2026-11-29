@@ -1,0 +1,15 @@
+PC名は **SOLNO3199**（デスクトップPC）、現在の日時は **2026-11-30 00:07**（日本時間）です。
+
+- PC名は `hostname` の実行結果です。
+- 日時は `date` が GMT で 2026-11-29 15:07 を返したので、日本時間に換算しました。セッション開始時の hook が表示した日付「2026-11-30 00:07」とも一致しています。
+
+Muse からセッションを開く経路は問題なく動いています。
+
+[stderr]
+Warning: Ignoring extra certs from `E:\31_�Ǘ��Ɩ�\15_�����\�d�q�ؖ���_20260803\default_ca_sha2.crt`, load failed: No such file or directory
+Permission allow rule (.claude\settings.local.json): Bash(cp -v "E:\\a.Apps\\03_HTMLジェネレータ\\assets\\fonts\\"*.woff2 "E:\\a.Apps\\03_HTMLジェネレータ\\dist\\html-material-generator-win32-x64-portable\\resources\\app\\assets\\fonts\\") has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.
+Permission allow rule (.claude\settings.local.json): Bash(cp -v /e/a.Apps/03_HTMLジェネレータ/assets/fonts/*.woff2 /e/a.Apps/03_HTMLジェネレータ/dist/html-material-generator-win32-x64-portable/resources/app/assets/fonts/) has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.
+Permission allow rule (.claude\settings.local.json): Bash(grep -nE 'color:\\s*#[0-9a-fA-F]{3,8};|background:\\s*#[0-9a-fA-F]{3,8};' AI活用WG_03_ハーネス全体像_index.html) has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.
+Permission allow rule (.claude\settings.local.json): Bash(sed -e 's/\\\(https:\\/\\/script.google.com\\/macros\\/s\\/\\\)[^"/]*/\\1<ID>/' "//Solno3199/e/a.Apps/05_朝の1日計画自動化/fetch_calendar_data_gas_backup.ps1") has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.
+Permission allow rule (.claude\settings.local.json): Bash(cd //Solno3199/e/a.Apps/07*/; rtk read last_run_week.txt daemon_guard.json; echo; rtk grep -n "10-1[0-3]\\|2026/10/1[0-3]" watch_weekly_review_daemon.log | tail -30; echo ----; rtk grep -n "10-1[1-3]\\|2026/10/1[1-3]" run_weekly_review.log | tail -30) has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.
+Permission allow rule (.claude\settings.local.json): Bash(cd //Solno3199/e/a.Apps/07*/; rtk read watch_weekly_review_daemon.log --tail-lines 25; echo ------; rtk read run_weekly_review.log --tail-lines 15 | cut -c1-300; rtk ls -l --time-style=full-iso last_run_week.txt watch_weekly_review_daemon.log run_weekly_review.log) has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.
