@@ -1,3 +1,14 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "id": "job-live-test-001",
+   "agent": "claude",
+   "status": "approved",
+   "title": "接続テスト（初回ライブ確認）",
+   "prompt": "接続テストです。「接続テストOK」とだけ答えてください。ファイルの読み書きや他の作業はしないでください。",
+   "workdir": "C:\\Users\\0001375",
+   "created_at": "2026-11-29T21:02:00+09:00",
+   "created_by": "muse (user approved in chat)"
+  }
+ ]
 }
