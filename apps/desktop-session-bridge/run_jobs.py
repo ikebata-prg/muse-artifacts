@@ -98,6 +98,9 @@ def validate(job, cfg):
     prompt = job.get("prompt") or ""
     if not prompt or len(prompt) > 8000:
         return "prompt missing or too long"
+    resume = job.get("resume_session_id") or ""
+    if resume and not all(c.isalnum() or c in "-_" for c in resume):
+        return "resume_session_id has invalid characters"
     wd = Path(job.get("workdir") or "")
     if not wd.is_dir():
         return f"workdir does not exist: {wd}"
@@ -108,14 +111,60 @@ def validate(job, cfg):
     return None
 
 
+def build_cmd(job, cfg):
+    """Build the agent command. With resume_session_id the job continues
+    the existing session on this machine, keeping its context."""
+    resume = job.get("resume_session_id") or ""
+    if job["agent"] == "claude":
+        cmd = list(cfg["claude_cmd"]) + ["--output-format", "json"]
+        if resume:
+            cmd += ["--resume", resume]
+        cmd.append(job["prompt"])
+        return cmd
+    # codex
+    if resume:
+        return ["codex", "exec", "resume", resume, "--skip-git-repo-check", "--json", job["prompt"]]
+    return list(cfg["codex_cmd"]) + ["--json", job["prompt"]]
+
+
+def extract_answer(job, stdout_text):
+    """Return (answer_text, session_id). Claude's --output-format json
+    wraps the answer in an envelope with session_id; Codex --json emits
+    JSONL whose first event carries thread_id and whose agent_message
+    items carry the answer. Falls back to raw stdout."""
+    if job["agent"] == "claude":
+        try:
+            env = json.loads(stdout_text)
+            if isinstance(env, dict) and "result" in env:
+                return str(env.get("result") or ""), str(env.get("session_id") or "")
+        except Exception:
+            pass
+        return stdout_text, ""
+    answer = ""
+    session_id = ""
+    for line in stdout_text.splitlines():
+        try:
+            ev = json.loads(line)
+        except Exception:
+            continue
+        if not isinstance(ev, dict):
+            continue
+        if ev.get("type") == "thread.started" and ev.get("thread_id"):
+            session_id = str(ev["thread_id"])
+        item = ev.get("item") or {}
+        if ev.get("type") == "item.completed" and item.get("type") == "agent_message":
+            answer = str(item.get("text") or answer)
+    return (answer or stdout_text), session_id
+
+
 def run_job(job, cfg):
-    cmd = list(cfg["claude_cmd"] if job["agent"] == "claude" else cfg["codex_cmd"])
-    cmd.append(job["prompt"])
+    cmd = build_cmd(job, cfg)
     started = time.time()
     stdout_text = ""
     try:
         p = subprocess.run(cmd, cwd=job["workdir"], capture_output=True,
                            text=True, encoding="utf-8", errors="replace",
+                           stdin=subprocess.DEVNULL,
                            timeout=cfg["timeout_min"] * 60, shell=False, **NO_WINDOW)
         stdout_text = p.stdout or ""
         out = stdout_text + ("\n[stderr]\n" + p.stderr if p.stderr else "")
@@ -134,10 +183,17 @@ def run_job(job, cfg):
     job["exit_code"] = code
     job["finished_at"] = now_iso()
     job["duration_sec"] = round(time.time() - started, 1)
-    # The summary is the agent's answer: take it from stdout. stderr is
-    # mostly startup warnings and would bury the answer in the tail.
-    summary_src = stdout_text.strip() or out.strip()
+    # The summary is the agent's answer: extract it from stdout (stderr
+    # is mostly startup warnings and would bury the answer in the tail),
+    # and record the session id so the session can be continued later,
+    # from another job or interactively on this PC (--resume).
+    answer, session_id = extract_answer(job, stdout_text)
+    summary_src = answer.strip() or out.strip()
     job["result_summary"] = summary_src[-LOG_TAIL_CHARS:]
+    if session_id:
+        job["session_id"] = session_id
+    elif job.get("resume_session_id"):
+        job["session_id"] = job["resume_session_id"]
     job["result_log"] = f"desktop-sessions/results/{job['id']}.log"
 
 
