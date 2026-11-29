@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T22:14:29+09:00",
+ "generated_at": "2026-11-29T22:19:29+09:00",
  "sessions": [
-  {
-   "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
-   "agent": "claude",
-   "title": "[@20261124_handoff_%E6%97%A5%E7%A8%8B%E8%AA%BF%E6%95%B4Web%E3%82%A2%E3%83%97%E3%",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-26T15:31:39+09:00",
-   "last_activity_at": "2026-11-29T22:14:19+09:00",
-   "message_count": 5103,
-   "status": "running"
-  },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
    "agent": "claude",
@@ -20,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-11-29T22:13:52+09:00",
-   "message_count": 4613,
+   "last_activity_at": "2026-11-29T22:19:28+09:00",
+   "message_count": 4633,
+   "status": "running"
+  },
+  {
+   "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
+   "agent": "claude",
+   "title": "[@20261124_handoff_%E6%97%A5%E7%A8%8B%E8%AA%BF%E6%95%B4Web%E3%82%A2%E3%83%97%E3%",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-26T15:31:39+09:00",
+   "last_activity_at": "2026-11-29T22:15:04+09:00",
+   "message_count": 5132,
    "status": "running"
   },
   {
