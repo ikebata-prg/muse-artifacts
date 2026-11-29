@@ -64,9 +64,12 @@ def load_config():
     return cfg
 
 
+NO_WINDOW = {"creationflags": 0x08000000} if os.name == "nt" else {}
+
+
 def git(*args, check=False):
     r = subprocess.run(["git", "-C", str(REPO_ROOT)] + list(args),
-                       capture_output=True, text=True, timeout=180)
+                       capture_output=True, text=True, timeout=180, **NO_WINDOW)
     if check and r.returncode != 0:
         raise RuntimeError(f"git {' '.join(args)} failed: {r.stderr[-300:]}")
     return r
@@ -112,7 +115,7 @@ def run_job(job, cfg):
     try:
         p = subprocess.run(cmd, cwd=job["workdir"], capture_output=True,
                            text=True, encoding="utf-8", errors="replace",
-                           timeout=cfg["timeout_min"] * 60, shell=False)
+                           timeout=cfg["timeout_min"] * 60, shell=False, **NO_WINDOW)
         out = (p.stdout or "") + ("\n[stderr]\n" + p.stderr if p.stderr else "")
         code = p.returncode
         status = "completed" if code == 0 else "failed"

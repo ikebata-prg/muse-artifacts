@@ -213,9 +213,11 @@ def main():
     OUT_FILE.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"wrote {OUT_FILE} ({len(sessions)} sessions)")
 
+    no_window = {"creationflags": 0x08000000} if os.name == "nt" else {}
+
     def git(*args):
         return subprocess.run(["git", "-C", str(REPO_ROOT)] + list(args),
-                              capture_output=True, text=True, timeout=120)
+                              capture_output=True, text=True, timeout=120, **no_window)
     git("add", f"desktop-sessions/sessions-{HOST}.json")
     # Retire the legacy single-file snapshot once this host has its own
     # file, so stale data from the shared file stops shadowing it.
