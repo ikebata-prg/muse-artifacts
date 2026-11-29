@@ -32,7 +32,7 @@
   {
    "id": "job-20261129232157-1",
    "agent": "claude",
-   "status": "running",
+   "status": "completed",
    "title": "検証用ジョブA",
    "prompt": "検証用ジョブAのプロンプトです",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
@@ -42,7 +42,12 @@
    "approved_at": "2026-11-29T23:21:59+09:00",
    "approved_by": "console",
    "started_at": "2026-11-29T23:35:31+09:00",
-   "claimed_by": "SOLNO3199"
+   "claimed_by": "SOLNO3199",
+   "exit_code": 0,
+   "finished_at": "2026-11-29T23:35:45+09:00",
+   "duration_sec": 9.7,
+   "result_summary": "n allow rule (.claude\\settings.local.json): Bash(sed -e 's/\\\\\\(https:\\\\/\\\\/script.google.com\\\\/macros\\\\/s\\\\/\\\\\\)[^\"/]*/\\\\1<ID>/' \"//Solno3199/e/a.Apps/05_朝の1日計画自動化/fetch_calendar_data_gas_backup.ps1\") has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.\nPermission allow rule (.claude\\settings.local.json): Bash(cd //Solno3199/e/a.Apps/07*/; rtk read last_run_week.txt daemon_guard.json; echo; rtk grep -n \"10-1[0-3]\\\\|2026/10/1[0-3]\" watch_weekly_review_daemon.log | tail -30; echo ----; rtk grep -n \"10-1[1-3]\\\\|2026/10/1[1-3]\" run_weekly_review.log | tail -30) has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.\nPermission allow rule (.claude\\settings.local.json): Bash(cd //Solno3199/e/a.Apps/07*/; rtk read watch_weekly_review_daemon.log --tail-lines 25; echo ------; rtk read run_weekly_review.log --tail-lines 15 | cut -c1-300; rtk ls -l --time-style=full-iso last_run_week.txt watch_weekly_review_daemon.log run_weekly_review.log) has a wildcard before the rest of the command, so it also matches any options inserted at that position and approves them without a prompt. Replace that * with the exact value you mean, or only use * after the subcommand.",
+   "result_log": "desktop-sessions/results/job-20261129232157-1.log"
   }
  ]
 }
