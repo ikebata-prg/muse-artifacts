@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T01:18:57+09:00",
+ "generated_at": "2026-11-30T01:23:57+09:00",
  "sessions": [
+  {
+   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
+   "agent": "claude",
+   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-23T15:27:21+09:00",
+   "last_activity_at": "2026-11-30T01:23:48+09:00",
+   "message_count": 5359,
+   "status": "running"
+  },
   {
    "id": "claude:89645399-fe66-4b66-a686-0ffece322515",
    "agent": "claude",
@@ -22,17 +33,6 @@
    "started_at": "2026-11-26T15:31:39+09:00",
    "last_activity_at": "2026-11-30T01:13:22+09:00",
    "message_count": 5462,
-   "status": "running"
-  },
-  {
-   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
-   "agent": "claude",
-   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-11-30T01:08:41+09:00",
-   "message_count": 5344,
    "status": "completed"
   },
   {
