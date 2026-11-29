@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-29T23:44:29+09:00",
+ "generated_at": "2026-11-29T23:49:29+09:00",
  "sessions": [
+  {
+   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
+   "agent": "claude",
+   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-23T15:27:21+09:00",
+   "last_activity_at": "2026-11-29T23:49:29+09:00",
+   "message_count": 4908,
+   "status": "running"
+  },
   {
    "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
    "agent": "claude",
@@ -22,7 +33,7 @@
    "started_at": "2026-11-27T09:17:25+09:00",
    "last_activity_at": "2026-11-29T23:36:52+09:00",
    "message_count": 552,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:1b3310f2-f942-442b-bf2e-54623a51bce7",
@@ -33,7 +44,7 @@
    "started_at": "2026-11-27T20:05:31+09:00",
    "last_activity_at": "2026-11-29T23:36:44+09:00",
    "message_count": 641,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:b28c4500-3ee3-4391-ae7d-a0c50ad2696b",
@@ -44,7 +55,7 @@
    "started_at": "2026-11-29T23:35:41+09:00",
    "last_activity_at": "2026-11-29T23:35:45+09:00",
    "message_count": 36,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:90ba25f2-5c35-4821-ac5c-8d80f3689908",
@@ -55,17 +66,6 @@
    "started_at": "2026-11-29T16:39:29+09:00",
    "last_activity_at": "2026-11-29T23:33:45+09:00",
    "message_count": 210,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
-   "agent": "claude",
-   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-11-29T23:33:33+09:00",
-   "message_count": 4868,
    "status": "completed"
   },
   {
