@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T14:28:57+09:00",
+ "generated_at": "2026-11-30T14:33:57+09:00",
  "sessions": [
   {
    "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-30T13:35:24+09:00",
-   "last_activity_at": "2026-11-30T14:28:46+09:00",
-   "message_count": 396,
+   "last_activity_at": "2026-11-30T14:33:54+09:00",
+   "message_count": 427,
+   "status": "running"
+  },
+  {
+   "id": "claude:40cc633c-6ee3-427f-bddf-099c9e76bd39",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_認知症の人とみんなのサポートセンターヒアリング.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T12:51:02+09:00",
+   "last_activity_at": "2026-11-30T14:33:27+09:00",
+   "message_count": 345,
    "status": "running"
   },
   {
@@ -23,17 +34,6 @@
    "last_activity_at": "2026-11-30T14:27:18+09:00",
    "message_count": 75,
    "status": "running"
-  },
-  {
-   "id": "claude:40cc633c-6ee3-427f-bddf-099c9e76bd39",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_認知症の人とみんなのサポートセンターヒアリング.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T12:51:02+09:00",
-   "last_activity_at": "2026-11-30T13:44:12+09:00",
-   "message_count": 345,
-   "status": "completed"
   },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
