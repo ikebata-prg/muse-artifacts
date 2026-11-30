@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T16:23:57+09:00",
+ "generated_at": "2026-11-30T16:28:59+09:00",
  "sessions": [
+  {
+   "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
+   "agent": "claude",
+   "title": "[@Note - スマホアプリモック要件定義（11月30日ヒアリング用）.md](file:///C:/Users/0001375/Documents/Obsi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T13:35:24+09:00",
+   "last_activity_at": "2026-11-30T16:27:17+09:00",
+   "message_count": 781,
+   "status": "running"
+  },
+  {
+   "id": "codex:01a22b59-a71a-7560-ba1e-9cd54382bdcf",
+   "agent": "codex",
+   "title": "<image name=[Image #1] path=\"ref_style.png\"> </image> Codex could not read the l",
+   "project": "codex_body2",
+   "workdir": "E:\\b.Artifacts\\1.Projects\\TV70新事業PJ\\IGNITE\\スマホアプリモック\\codex_body2",
+   "started_at": "2026-11-30T16:27:07+09:00",
+   "last_activity_at": "2026-11-30T16:27:07+09:00",
+   "message_count": 19,
+   "status": "running"
+  },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
    "agent": "claude",
@@ -11,17 +33,6 @@
    "started_at": "2026-11-23T15:27:21+09:00",
    "last_activity_at": "2026-11-30T16:12:29+09:00",
    "message_count": 5374,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
-   "agent": "claude",
-   "title": "[@Note - スマホアプリモック要件定義（11月30日ヒアリング用）.md](file:///C:/Users/0001375/Documents/Obsi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T13:35:24+09:00",
-   "last_activity_at": "2026-11-30T16:12:29+09:00",
-   "message_count": 672,
    "status": "completed"
   },
   {
@@ -1089,17 +1100,6 @@
    "started_at": "2026-10-05T15:31:34+09:00",
    "last_activity_at": "2026-10-05T15:31:34+09:00",
    "message_count": 14,
-   "status": "completed"
-  },
-  {
-   "id": "codex:01a0fbde-9d70-7ed2-b247-81fc01b0a0ea",
-   "agent": "codex",
-   "title": "Reply with exactly: OK",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-10-02T18:07:48+09:00",
-   "last_activity_at": "2026-10-02T18:08:47+09:00",
-   "message_count": 32,
    "status": "completed"
   }
  ]
