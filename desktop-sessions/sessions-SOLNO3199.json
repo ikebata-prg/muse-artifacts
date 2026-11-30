@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T14:33:57+09:00",
+ "generated_at": "2026-11-30T14:38:57+09:00",
  "sessions": [
   {
    "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-30T13:35:24+09:00",
-   "last_activity_at": "2026-11-30T14:33:54+09:00",
-   "message_count": 427,
+   "last_activity_at": "2026-11-30T14:38:56+09:00",
+   "message_count": 494,
+   "status": "running"
+  },
+  {
+   "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
+   "agent": "claude",
+   "title": "デイリーノートのタスクをPlannerに統一したいと思っている。どのように進めるか計画して。 <linked_content path=\"9_DailyNote",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T14:25:47+09:00",
+   "last_activity_at": "2026-11-30T14:38:39+09:00",
+   "message_count": 94,
    "status": "running"
   },
   {
@@ -22,17 +33,6 @@
    "started_at": "2026-11-30T12:51:02+09:00",
    "last_activity_at": "2026-11-30T14:33:27+09:00",
    "message_count": 345,
-   "status": "running"
-  },
-  {
-   "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
-   "agent": "claude",
-   "title": "デイリーノートのタスクをPlannerに統一したいと思っている。どのように進めるか計画して。 <linked_content path=\"9_DailyNote",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T14:25:47+09:00",
-   "last_activity_at": "2026-11-30T14:27:18+09:00",
-   "message_count": 75,
    "status": "running"
   },
   {
