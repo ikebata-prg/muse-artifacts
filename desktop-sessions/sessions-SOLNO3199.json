@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T16:58:57+09:00",
+ "generated_at": "2026-11-30T17:03:57+09:00",
  "sessions": [
-  {
-   "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
-   "agent": "claude",
-   "title": "[@Note - スマホアプリモック要件定義（11月30日ヒアリング用）.md](file:///C:/Users/0001375/Documents/Obsi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T13:35:24+09:00",
-   "last_activity_at": "2026-11-30T16:57:22+09:00",
-   "message_count": 996,
-   "status": "running"
-  },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
    "agent": "claude",
@@ -20,19 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-11-30T16:55:28+09:00",
-   "message_count": 5570,
+   "last_activity_at": "2026-11-30T17:03:57+09:00",
+   "message_count": 5673,
    "status": "running"
   },
   {
    "id": "claude:941fd1d3-a936-4ca2-a3f5-cd13373fb629",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261130_Miggy企画書レビュー_202611301",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-30T16:54:10+09:00",
-   "last_activity_at": "2026-11-30T16:55:14+09:00",
-   "message_count": 5,
+   "last_activity_at": "2026-11-30T17:02:02+09:00",
+   "message_count": 13,
+   "status": "running"
+  },
+  {
+   "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
+   "agent": "claude",
+   "title": "[@Note - スマホアプリモック要件定義（11月30日ヒアリング用）.md](file:///C:/Users/0001375/Documents/Obsi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T13:35:24+09:00",
+   "last_activity_at": "2026-11-30T17:01:05+09:00",
+   "message_count": 1028,
    "status": "running"
   },
   {
