@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T00:08:57+09:00",
+ "generated_at": "2026-12-01T00:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-01T00:10:50+09:00",
+   "last_activity_at": "2026-12-01T00:12:05+09:00",
+   "message_count": 8,
+   "status": "running"
+  },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
    "agent": "claude",
@@ -605,17 +616,6 @@
    "started_at": "2026-11-24T09:28:20+09:00",
    "last_activity_at": "2026-11-24T18:10:16+09:00",
    "message_count": 208,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5a5ebae6-0872-465b-ba79-c1073efd39ab",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_0261124_メディアシ移行定例_2026112413265",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T13:27:03+09:00",
-   "last_activity_at": "2026-11-24T13:34:26+09:00",
-   "message_count": 13,
    "status": "completed"
   },
   {
