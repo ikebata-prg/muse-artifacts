@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T18:13:57+09:00",
+ "generated_at": "2026-11-30T18:18:57+09:00",
  "sessions": [
+  {
+   "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
+   "agent": "claude",
+   "title": "[@Note - スマホアプリモック要件定義（11月30日ヒアリング用）.md](file:///C:/Users/0001375/Documents/Obsi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T13:35:24+09:00",
+   "last_activity_at": "2026-11-30T18:17:50+09:00",
+   "message_count": 1091,
+   "status": "running"
+  },
   {
    "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2026-11-30T14:25:47+09:00",
    "last_activity_at": "2026-11-30T18:05:03+09:00",
    "message_count": 167,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
@@ -22,17 +33,6 @@
    "started_at": "2026-11-23T15:27:21+09:00",
    "last_activity_at": "2026-11-30T17:56:03+09:00",
    "message_count": 6150,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1b58cf6e-67c7-4cc7-ac0e-d444a6c539ca",
-   "agent": "claude",
-   "title": "[@Note - スマホアプリモック要件定義（11月30日ヒアリング用）.md](file:///C:/Users/0001375/Documents/Obsi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T13:35:24+09:00",
-   "last_activity_at": "2026-11-30T17:21:54+09:00",
-   "message_count": 1058,
    "status": "completed"
   },
   {
