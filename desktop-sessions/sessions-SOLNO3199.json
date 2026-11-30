@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-11-30T11:53:57+09:00",
+ "generated_at": "2026-11-30T11:58:57+09:00",
  "sessions": [
   {
    "id": "claude:395e015b-6e2f-4079-ae1d-719f32f46ed7",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261130_認知症の人とみんなのサポートセンターヒアリン",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-30T11:48:29+09:00",
-   "last_activity_at": "2026-11-30T11:53:48+09:00",
-   "message_count": 7,
+   "last_activity_at": "2026-11-30T11:54:20+09:00",
+   "message_count": 14,
    "status": "running"
   },
   {
