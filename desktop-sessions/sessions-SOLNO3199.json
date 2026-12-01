@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T20:18:57+09:00",
+ "generated_at": "2026-12-01T20:23:57+09:00",
  "sessions": [
+  {
+   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
+   "agent": "claude",
+   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-23T15:27:21+09:00",
+   "last_activity_at": "2026-12-01T20:23:54+09:00",
+   "message_count": 6430,
+   "status": "running"
+  },
   {
    "id": "claude:45a53163-92ab-49a8-abc2-736aa8ebbf44",
    "agent": "claude",
@@ -9,8 +20,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T19:47:05+09:00",
-   "last_activity_at": "2026-12-01T20:18:56+09:00",
-   "message_count": 288,
+   "last_activity_at": "2026-12-01T20:23:53+09:00",
+   "message_count": 353,
+   "status": "running"
+  },
+  {
+   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T12:17:20+09:00",
+   "last_activity_at": "2026-12-01T20:23:47+09:00",
+   "message_count": 833,
    "status": "running"
   },
   {
@@ -80,17 +102,6 @@
    "status": "completed"
   },
   {
-   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:17:20+09:00",
-   "last_activity_at": "2026-12-01T19:44:52+09:00",
-   "message_count": 778,
-   "status": "completed"
-  },
-  {
    "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
    "agent": "claude",
    "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian Vault/9_DailyNotes/20",
@@ -121,17 +132,6 @@
    "started_at": "2026-12-01T16:51:06+09:00",
    "last_activity_at": "2026-12-01T17:02:03+09:00",
    "message_count": 12,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
-   "agent": "claude",
-   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-12-01T14:36:08+09:00",
-   "message_count": 6429,
    "status": "completed"
   },
   {
