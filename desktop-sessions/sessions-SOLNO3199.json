@@ -1,7 +1,40 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T17:03:57+09:00",
+ "generated_at": "2026-12-01T17:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T12:17:20+09:00",
+   "last_activity_at": "2026-12-01T17:08:58+09:00",
+   "message_count": 757,
+   "status": "running"
+  },
+  {
+   "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
+   "agent": "claude",
+   "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian Vault/9_DailyNotes/20",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-29T16:22:31+09:00",
+   "last_activity_at": "2026-12-01T17:04:32+09:00",
+   "message_count": 1277,
+   "status": "running"
+  },
+  {
+   "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T12:12:59+09:00",
+   "last_activity_at": "2026-12-01T17:04:26+09:00",
+   "message_count": 505,
+   "status": "running"
+  },
   {
    "id": "claude:da3638bf-537f-4b92-a4e0-2fd8092134d5",
    "agent": "claude",
@@ -14,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:17:20+09:00",
-   "last_activity_at": "2026-12-01T17:01:27+09:00",
-   "message_count": 695,
-   "status": "running"
-  },
-  {
    "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
    "agent": "claude",
    "title": "引き継ぎ文書：0_Inbox/20261201_handoff_WG説明資料トークン消費.md（本文 4,461 字） 決定メモ：4 件を追記（0_Inbox/",
@@ -33,17 +55,6 @@
    "started_at": "2026-12-01T11:16:17+09:00",
    "last_activity_at": "2026-12-01T15:29:25+09:00",
    "message_count": 878,
-   "status": "completed"
-  },
-  {
-   "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:12:59+09:00",
-   "last_activity_at": "2026-12-01T14:58:39+09:00",
-   "message_count": 503,
    "status": "completed"
   },
   {
@@ -297,17 +308,6 @@
    "started_at": "2026-11-29T23:35:41+09:00",
    "last_activity_at": "2026-11-29T23:35:45+09:00",
    "message_count": 36,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c7f04a8d-00ee-45d9-8a1d-7f6fbe2cbd76",
-   "agent": "claude",
-   "title": "[@20261129.md](file:///C:/Users/0001375/Documents/Obsidian Vault/9_DailyNotes/20",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-29T16:22:31+09:00",
-   "last_activity_at": "2026-11-29T21:27:21+09:00",
-   "message_count": 1276,
    "status": "completed"
   },
   {
