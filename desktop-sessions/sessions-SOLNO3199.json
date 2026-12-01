@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T14:43:57+09:00",
+ "generated_at": "2026-12-01T14:48:57+09:00",
  "sessions": [
   {
    "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T12:12:59+09:00",
-   "last_activity_at": "2026-12-01T14:43:53+09:00",
-   "message_count": 300,
+   "last_activity_at": "2026-12-01T14:47:23+09:00",
+   "message_count": 444,
+   "status": "running"
+  },
+  {
+   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T12:17:20+09:00",
+   "last_activity_at": "2026-12-01T14:45:41+09:00",
+   "message_count": 308,
    "status": "running"
   },
   {
@@ -25,17 +36,6 @@
    "status": "running"
   },
   {
-   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:17:20+09:00",
-   "last_activity_at": "2026-12-01T14:41:35+09:00",
-   "message_count": 283,
-   "status": "running"
-  },
-  {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
    "agent": "claude",
    "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
@@ -44,7 +44,7 @@
    "started_at": "2026-11-23T15:27:21+09:00",
    "last_activity_at": "2026-12-01T14:36:08+09:00",
    "message_count": 6429,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:c912a09b-efba-4428-8799-1c7472001eb6",
@@ -55,7 +55,7 @@
    "started_at": "2026-12-01T12:16:36+09:00",
    "last_activity_at": "2026-12-01T14:34:13+09:00",
    "message_count": 55,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
@@ -66,7 +66,7 @@
    "started_at": "2026-12-01T11:16:17+09:00",
    "last_activity_at": "2026-12-01T14:34:12+09:00",
    "message_count": 849,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
