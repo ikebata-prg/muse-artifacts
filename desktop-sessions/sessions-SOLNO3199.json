@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T15:23:57+09:00",
+ "generated_at": "2026-12-01T15:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
+   "agent": "claude",
+   "title": "引き継ぎ文書：0_Inbox/20261201_handoff_WG説明資料トークン消費.md（本文 4,461 字） 決定メモ：4 件を追記（0_Inbox/",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T11:16:17+09:00",
+   "last_activity_at": "2026-12-01T15:28:10+09:00",
+   "message_count": 851,
+   "status": "running"
+  },
   {
    "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
    "agent": "claude",
@@ -55,17 +66,6 @@
    "started_at": "2026-12-01T12:16:36+09:00",
    "last_activity_at": "2026-12-01T14:34:13+09:00",
    "message_count": 55,
-   "status": "completed"
-  },
-  {
-   "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
-   "agent": "claude",
-   "title": "引き継ぎ文書：0_Inbox/20261201_handoff_WG説明資料トークン消費.md（本文 4,461 字） 決定メモ：4 件を追記（0_Inbox/",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T11:16:17+09:00",
-   "last_activity_at": "2026-12-01T14:34:12+09:00",
-   "message_count": 849,
    "status": "completed"
   },
   {
