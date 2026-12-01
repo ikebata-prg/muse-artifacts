@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T09:18:57+09:00",
+ "generated_at": "2026-12-01T09:23:57+09:00",
  "sessions": [
+  {
+   "id": "claude:6dcc0163-0ba4-4676-b39c-39ae43a864cf",
+   "agent": "claude",
+   "title": "\\\\sfl1\\share\\管理本部-MBA\\4-情シス部-MBA-100GB\\59_生成AI\\●池端常務案件\\検証環境\\使用トークン\\ 10/22以降の社内AI",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T09:23:43+09:00",
+   "last_activity_at": "2026-12-01T09:23:53+09:00",
+   "message_count": 37,
+   "status": "running"
+  },
   {
    "id": "claude:1b5baa7d-655b-4fd9-b045-98af16c4fa62",
    "agent": "claude",
@@ -604,17 +615,6 @@
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-11-24T20:46:21+09:00",
    "last_activity_at": "2026-11-24T20:53:56+09:00",
-   "message_count": 14,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b678c9d6-7732-47f7-ad23-eeacf919085a",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261124_Lotus企画立案書レビュー_2026112",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T20:32:54+09:00",
-   "last_activity_at": "2026-11-24T20:46:10+09:00",
    "message_count": 14,
    "status": "completed"
   },
