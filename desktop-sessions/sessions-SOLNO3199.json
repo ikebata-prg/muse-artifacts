@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T19:53:57+09:00",
+ "generated_at": "2026-12-01T19:58:57+09:00",
  "sessions": [
+  {
+   "id": "claude:5c9833af-2bfd-4d6b-9d9c-1db975f0001f",
+   "agent": "claude",
+   "title": "てすと",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T19:41:42+09:00",
+   "last_activity_at": "2026-12-01T19:54:54+09:00",
+   "message_count": 38,
+   "status": "running"
+  },
   {
    "id": "claude:45a53163-92ab-49a8-abc2-736aa8ebbf44",
    "agent": "claude",
@@ -14,17 +25,6 @@
    "status": "running"
   },
   {
-   "id": "claude:5c9833af-2bfd-4d6b-9d9c-1db975f0001f",
-   "agent": "claude",
-   "title": "てすと",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T19:41:42+09:00",
-   "last_activity_at": "2026-12-01T19:46:57+09:00",
-   "message_count": 38,
-   "status": "running"
-  },
-  {
    "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
    "agent": "claude",
    "title": "引き継ぎ文書：0_Inbox/20261201_handoff_WG説明資料トークン消費.md（本文 4,461 字） 決定メモ：4 件を追記（0_Inbox/",
@@ -33,7 +33,7 @@
    "started_at": "2026-12-01T11:16:17+09:00",
    "last_activity_at": "2026-12-01T19:46:37+09:00",
    "message_count": 921,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
@@ -44,7 +44,7 @@
    "started_at": "2026-12-01T12:17:20+09:00",
    "last_activity_at": "2026-12-01T19:44:52+09:00",
    "message_count": 778,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
@@ -55,7 +55,7 @@
    "started_at": "2026-12-01T12:12:59+09:00",
    "last_activity_at": "2026-12-01T19:44:48+09:00",
    "message_count": 780,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:547299e6-3a6b-4e24-b8f2-e6dcc548ab28",
