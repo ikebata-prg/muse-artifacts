@@ -1,16 +1,27 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T12:08:57+09:00",
+ "generated_at": "2026-12-01T12:13:57+09:00",
  "sessions": [
   {
-   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
+   "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
    "agent": "claude",
-   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-12-01T12:08:15+09:00",
-   "message_count": 6301,
+   "started_at": "2026-12-01T12:12:59+09:00",
+   "last_activity_at": "2026-12-01T12:13:57+09:00",
+   "message_count": 49,
+   "status": "running"
+  },
+  {
+   "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
+   "agent": "claude",
+   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-26T15:31:39+09:00",
+   "last_activity_at": "2026-12-01T12:13:55+09:00",
+   "message_count": 5497,
    "status": "running"
   },
   {
@@ -20,8 +31,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T11:16:17+09:00",
-   "last_activity_at": "2026-12-01T12:01:12+09:00",
-   "message_count": 354,
+   "last_activity_at": "2026-12-01T12:12:24+09:00",
+   "message_count": 363,
+   "status": "running"
+  },
+  {
+   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
+   "agent": "claude",
+   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-23T15:27:21+09:00",
+   "last_activity_at": "2026-12-01T12:11:53+09:00",
+   "message_count": 6399,
    "status": "running"
   },
   {
@@ -132,17 +154,6 @@
    "started_at": "2026-11-30T12:51:02+09:00",
    "last_activity_at": "2026-11-30T15:14:43+09:00",
    "message_count": 348,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
-   "agent": "claude",
-   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-26T15:31:39+09:00",
-   "last_activity_at": "2026-11-30T15:09:30+09:00",
-   "message_count": 5463,
    "status": "completed"
   },
   {
@@ -605,17 +616,6 @@
    "started_at": "2026-11-25T13:17:50+09:00",
    "last_activity_at": "2026-11-25T13:25:46+09:00",
    "message_count": 15,
-   "status": "completed"
-  },
-  {
-   "id": "claude:412dd655-9740-4bdc-9082-83adb39b1c0e",
-   "agent": "claude",
-   "title": "議事録をもらったので、/minutesのPhase2以降だけを回して。 <linked_content path=\"3_Resources/31_Meeting",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T17:04:02+09:00",
-   "last_activity_at": "2026-11-25T09:10:09+09:00",
-   "message_count": 441,
    "status": "completed"
   },
   {
