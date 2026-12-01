@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T16:48:57+09:00",
+ "generated_at": "2026-12-01T16:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:da3638bf-537f-4b92-a4e0-2fd8092134d5",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-01T16:51:06+09:00",
+   "last_activity_at": "2026-12-01T16:52:07+09:00",
+   "message_count": 5,
+   "status": "running"
+  },
   {
    "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
    "agent": "claude",
@@ -605,17 +616,6 @@
    "started_at": "2026-11-26T18:35:46+09:00",
    "last_activity_at": "2026-11-26T19:42:35+09:00",
    "message_count": 463,
-   "status": "completed"
-  },
-  {
-   "id": "claude:77185f79-1209-4424-a777-ff14f4b2f149",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261126_本部長会議_20261126155907.t",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-26T15:59:13+09:00",
-   "last_activity_at": "2026-11-26T16:13:52+09:00",
-   "message_count": 14,
    "status": "completed"
   },
   {
