@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T20:48:57+09:00",
+ "generated_at": "2026-12-01T20:53:57+09:00",
  "sessions": [
   {
-   "id": "claude:af6d7732-c67d-4ab9-948b-d67ffcf43bf6",
+   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
    "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T20:34:58+09:00",
-   "last_activity_at": "2026-12-01T20:44:15+09:00",
-   "message_count": 256,
+   "started_at": "2026-12-01T20:50:54+09:00",
+   "last_activity_at": "2026-12-01T20:53:37+09:00",
+   "message_count": 146,
    "status": "running"
   },
   {
@@ -20,9 +20,20 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T19:47:05+09:00",
-   "last_activity_at": "2026-12-01T20:25:14+09:00",
-   "message_count": 382,
-   "status": "completed"
+   "last_activity_at": "2026-12-01T20:50:47+09:00",
+   "message_count": 384,
+   "status": "running"
+  },
+  {
+   "id": "claude:af6d7732-c67d-4ab9-948b-d67ffcf43bf6",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T20:34:58+09:00",
+   "last_activity_at": "2026-12-01T20:49:23+09:00",
+   "message_count": 266,
+   "status": "running"
   },
   {
    "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
@@ -605,17 +616,6 @@
    "started_at": "2026-11-27T09:44:23+09:00",
    "last_activity_at": "2026-11-27T09:44:23+09:00",
    "message_count": 229,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b96244f3-2060-40f0-bf61-83e3a4f9db37",
-   "agent": "claude",
-   "title": "IGNITEについて、OIPJの取り組みで「認知症の人とみんなのサポートセンター」でヒアリングとモックの手触り確認を11/30（月）10:00から行ないます。昨",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-17T09:46:13+09:00",
-   "last_activity_at": "2026-11-27T09:31:04+09:00",
-   "message_count": 4117,
    "status": "completed"
   },
   {
