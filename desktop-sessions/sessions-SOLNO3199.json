@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T20:33:57+09:00",
+ "generated_at": "2026-12-01T20:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:af6d7732-c67d-4ab9-948b-d67ffcf43bf6",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T20:34:58+09:00",
+   "last_activity_at": "2026-12-01T20:38:42+09:00",
+   "message_count": 159,
+   "status": "running"
+  },
   {
    "id": "claude:45a53163-92ab-49a8-abc2-736aa8ebbf44",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2026-12-01T19:47:05+09:00",
    "last_activity_at": "2026-12-01T20:25:14+09:00",
    "message_count": 382,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
@@ -22,7 +33,7 @@
    "started_at": "2026-12-01T12:17:20+09:00",
    "last_activity_at": "2026-12-01T20:24:22+09:00",
    "message_count": 851,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:473526ce-840a-4455-be7c-e594cf7cd43e",
@@ -33,7 +44,7 @@
    "started_at": "2026-11-27T15:38:47+09:00",
    "last_activity_at": "2026-12-01T20:24:17+09:00",
    "message_count": 110,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ce223a4c-55ca-4a5b-a681-d23a12736f98",
@@ -44,7 +55,7 @@
    "started_at": "2026-11-26T15:31:39+09:00",
    "last_activity_at": "2026-12-01T20:24:07+09:00",
    "message_count": 5591,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:c912a09b-efba-4428-8799-1c7472001eb6",
@@ -55,7 +66,7 @@
    "started_at": "2026-12-01T12:16:36+09:00",
    "last_activity_at": "2026-12-01T20:23:58+09:00",
    "message_count": 56,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
@@ -605,17 +616,6 @@
    "started_at": "2026-11-17T09:46:13+09:00",
    "last_activity_at": "2026-11-27T09:31:04+09:00",
    "message_count": 4117,
-   "status": "completed"
-  },
-  {
-   "id": "claude:13728a4e-ad2d-4d59-afee-fbe09df7134f",
-   "agent": "claude",
-   "title": "日程調整WebアプリをSonnetを中心に構築している。本番環境に出す直前のところまできているので、一度このセッションのOpusでセキュリティ面や使い勝手、永続",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-27T08:35:54+09:00",
-   "last_activity_at": "2026-11-27T08:50:09+09:00",
-   "message_count": 239,
    "status": "completed"
   },
   {
