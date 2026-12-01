@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T17:43:58+09:00",
+ "generated_at": "2026-12-01T17:48:58+09:00",
  "sessions": [
+  {
+   "id": "claude:547299e6-3a6b-4e24-b8f2-e6dcc548ab28",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T17:31:27+09:00",
+   "last_activity_at": "2026-12-01T17:48:52+09:00",
+   "message_count": 244,
+   "status": "running"
+  },
   {
    "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-01T12:12:59+09:00",
    "last_activity_at": "2026-12-01T17:43:40+09:00",
    "message_count": 778,
-   "status": "running"
-  },
-  {
-   "id": "claude:547299e6-3a6b-4e24-b8f2-e6dcc548ab28",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T17:31:27+09:00",
-   "last_activity_at": "2026-12-01T17:42:14+09:00",
-   "message_count": 211,
    "status": "running"
   },
   {
