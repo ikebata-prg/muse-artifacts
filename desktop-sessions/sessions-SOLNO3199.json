@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T10:08:57+09:00",
+ "generated_at": "2026-12-01T10:13:57+09:00",
  "sessions": [
   {
    "id": "claude:6dcc0163-0ba4-4676-b39c-39ae43a864cf",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T09:23:43+09:00",
-   "last_activity_at": "2026-12-01T10:08:53+09:00",
-   "message_count": 285,
+   "last_activity_at": "2026-12-01T10:11:39+09:00",
+   "message_count": 339,
+   "status": "running"
+  },
+  {
+   "id": "claude:7c8b62a9-f57d-48f6-ab03-2ecea5fae903",
+   "agent": "claude",
+   "title": "OKとだけ返して",
+   "project": "tokaudit",
+   "workdir": "C:\\Users\\0001375\\AppData\\Local\\Temp\\tokaudit",
+   "started_at": "2026-12-01T10:10:17+09:00",
+   "last_activity_at": "2026-12-01T10:10:19+09:00",
+   "message_count": 26,
    "status": "running"
   },
   {
@@ -605,17 +616,6 @@
    "started_at": "2026-11-25T07:00:14+09:00",
    "last_activity_at": "2026-11-25T07:04:52+09:00",
    "message_count": 165,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8337e2cf-6dcc-46f3-8dfd-e176a64a4948",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261124_Eleonaモニター打ち合わせ_202611",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T20:46:21+09:00",
-   "last_activity_at": "2026-11-24T20:53:56+09:00",
-   "message_count": 14,
    "status": "completed"
   },
   {
