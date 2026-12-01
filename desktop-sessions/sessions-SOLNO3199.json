@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T06:58:57+09:00",
+ "generated_at": "2026-12-02T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:9e37a4ab-f729-4fa5-b281-cc47419e0709",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-02 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T07:00:44+09:00",
+   "last_activity_at": "2026-12-02T07:03:54+09:00",
+   "message_count": 130,
+   "status": "running"
+  },
   {
    "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-11-24T23:19:37+09:00",
    "last_activity_at": "2026-11-27T15:46:37+09:00",
    "message_count": 404,
-   "status": "completed"
-  },
-  {
-   "id": "claude:89dc69db-4b06-45e0-aa75-328e146ed8e8",
-   "agent": "claude",
-   "title": "現在会社のYouTubeアカウントでお客様向けの操作説明動画やプロモーション動画を公開している。これ以外に社内向けの営業研修動画やFE向けの技術的に詳しい操作説",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T11:04:34+09:00",
-   "last_activity_at": "2026-11-27T14:13:45+09:00",
-   "message_count": 269,
    "status": "completed"
   },
   {
