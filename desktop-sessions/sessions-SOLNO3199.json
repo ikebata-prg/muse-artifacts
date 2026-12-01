@@ -1,7 +1,51 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-01T14:33:57+09:00",
+ "generated_at": "2026-12-01T14:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:0efbe32f-1a54-47ee-b176-a9d0366752f7",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T14:35:18+09:00",
+   "last_activity_at": "2026-12-01T14:36:12+09:00",
+   "message_count": 68,
+   "status": "running"
+  },
+  {
+   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
+   "agent": "claude",
+   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-23T15:27:21+09:00",
+   "last_activity_at": "2026-12-01T14:36:08+09:00",
+   "message_count": 6429,
+   "status": "running"
+  },
+  {
+   "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T12:12:59+09:00",
+   "last_activity_at": "2026-12-01T14:35:58+09:00",
+   "message_count": 183,
+   "status": "running"
+  },
+  {
+   "id": "claude:c912a09b-efba-4428-8799-1c7472001eb6",
+   "agent": "claude",
+   "title": "全セッションのスタートとストップhookでこれが出るようになった。出ないようにして。",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T12:16:36+09:00",
+   "last_activity_at": "2026-12-01T14:34:13+09:00",
+   "message_count": 55,
+   "status": "running"
+  },
   {
    "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
    "agent": "claude",
@@ -9,8 +53,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T11:16:17+09:00",
-   "last_activity_at": "2026-12-01T14:33:51+09:00",
-   "message_count": 840,
+   "last_activity_at": "2026-12-01T14:34:12+09:00",
+   "message_count": 849,
    "status": "running"
   },
   {
@@ -33,39 +77,6 @@
    "started_at": "2026-11-26T15:31:39+09:00",
    "last_activity_at": "2026-12-01T13:11:56+09:00",
    "message_count": 5590,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6792c63d-cc65-48db-96da-7af95d71d493",
-   "agent": "claude",
-   "title": "展示会の際に展示ブースに来てくださいったお客様の情報提供カードを紙で起票している。たくさんのお客様対応をしているときには起票が難しかったり、走り書きが後から読め",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-23T15:27:21+09:00",
-   "last_activity_at": "2026-12-01T13:06:49+09:00",
-   "message_count": 6428,
-   "status": "completed"
-  },
-  {
-   "id": "claude:01086d2d-e269-4d93-b61d-ba61441330ec",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:12:59+09:00",
-   "last_activity_at": "2026-12-01T12:18:23+09:00",
-   "message_count": 125,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c912a09b-efba-4428-8799-1c7472001eb6",
-   "agent": "claude",
-   "title": "全セッションのスタートとストップhookでこれが出るようになった。出ないようにして。",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:16:36+09:00",
-   "last_activity_at": "2026-12-01T12:17:55+09:00",
-   "message_count": 53,
    "status": "completed"
   },
   {
@@ -605,17 +616,6 @@
    "started_at": "2026-11-26T15:59:13+09:00",
    "last_activity_at": "2026-11-26T16:13:52+09:00",
    "message_count": 14,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8dbb31d0-8d51-49a2-8cc8-685f21bb57d4",
-   "agent": "claude",
-   "title": "今日の日付は 2026-11-26 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-26T07:00:23+09:00",
-   "last_activity_at": "2026-11-26T07:05:31+09:00",
-   "message_count": 143,
    "status": "completed"
   },
   {
