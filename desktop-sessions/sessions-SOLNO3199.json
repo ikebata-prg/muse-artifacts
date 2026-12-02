@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T23:18:57+09:00",
+ "generated_at": "2026-12-02T23:23:57+09:00",
  "sessions": [
-  {
-   "id": "claude:c2d1712f-c354-40db-8f45-2f2b866d9adb",
-   "agent": "claude",
-   "title": "自動化の通知をZoomのWebhookで送っている。自分宛に送っているが、専用チャネルに変更したい。 あとPC画面のポップアップ通知がIncoming Webh",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T23:12:52+09:00",
-   "last_activity_at": "2026-12-02T23:18:57+09:00",
-   "message_count": 61,
-   "status": "running"
-  },
   {
    "id": "claude:2fd34e90-4b80-4987-b58f-6fd3c7ecd0be",
    "agent": "claude",
@@ -20,8 +9,19 @@
    "project": "C--Users-0001375-Documents-Obsidian-Vault",
    "workdir": "",
    "started_at": "2026-12-02T23:18:17+09:00",
-   "last_activity_at": "2026-12-02T23:18:33+09:00",
-   "message_count": 4,
+   "last_activity_at": "2026-12-02T23:20:42+09:00",
+   "message_count": 6,
+   "status": "running"
+  },
+  {
+   "id": "claude:c2d1712f-c354-40db-8f45-2f2b866d9adb",
+   "agent": "claude",
+   "title": "自動化の通知をZoomのWebhookで送っている。自分宛に送っているが、専用チャネルに変更したい。 あとPC画面のポップアップ通知がIncoming Webh",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T23:12:52+09:00",
+   "last_activity_at": "2026-12-02T23:20:24+09:00",
+   "message_count": 97,
    "status": "running"
   },
   {
@@ -44,7 +44,7 @@
    "started_at": "2026-12-02T18:54:29+09:00",
    "last_activity_at": "2026-12-02T23:11:13+09:00",
    "message_count": 884,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
@@ -55,7 +55,7 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-02T23:09:30+09:00",
    "message_count": 20,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
