@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T10:48:57+09:00",
+ "generated_at": "2026-12-02T10:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:530ce7bd-db3d-4ac2-8ff5-65f5459c3c23",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T09:34:22+09:00",
+   "last_activity_at": "2026-12-02T10:51:01+09:00",
+   "message_count": 591,
+   "status": "running"
+  },
+  {
+   "id": "claude:2f2f79c9-7206-4724-8b04-a6a9d557b36c",
+   "agent": "claude",
+   "title": "あなたは、Windows Server 2022 のサーバー管理者（私）の作業を、1手順ずつ案内する係です。 私は、サーバー STRATEGYSVR（192.1",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T10:37:09+09:00",
+   "last_activity_at": "2026-12-02T10:49:40+09:00",
+   "message_count": 175,
+   "status": "running"
+  },
   {
    "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
    "agent": "claude",
@@ -12,28 +34,6 @@
    "last_activity_at": "2026-12-02T10:48:26+09:00",
    "message_count": 1137,
    "status": "running"
-  },
-  {
-   "id": "claude:2f2f79c9-7206-4724-8b04-a6a9d557b36c",
-   "agent": "claude",
-   "title": "あなたは、Windows Server 2022 のサーバー管理者（私）の作業を、1手順ずつ案内する係です。 私は、サーバー STRATEGYSVR（192.1",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T10:37:09+09:00",
-   "last_activity_at": "2026-12-02T10:47:47+09:00",
-   "message_count": 153,
-   "status": "running"
-  },
-  {
-   "id": "claude:530ce7bd-db3d-4ac2-8ff5-65f5459c3c23",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T09:34:22+09:00",
-   "last_activity_at": "2026-12-02T10:32:35+09:00",
-   "message_count": 573,
-   "status": "completed"
   },
   {
    "id": "claude:9e8498c7-fd32-47d1-9c53-7d0a72502b87",
