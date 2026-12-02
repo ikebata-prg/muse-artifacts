@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T09:28:57+09:00",
+ "generated_at": "2026-12-02T09:33:57+09:00",
  "sessions": [
+  {
+   "id": "claude:9e8498c7-fd32-47d1-9c53-7d0a72502b87",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T09:33:30+09:00",
+   "last_activity_at": "2026-12-02T09:33:46+09:00",
+   "message_count": 51,
+   "status": "running"
+  },
+  {
+   "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
+   "agent": "claude",
+   "title": "デイリーノートのタスクをPlannerに統一したいと思っている。どのように進めるか計画して。 <linked_content path=\"9_DailyNote",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-11-30T14:25:47+09:00",
+   "last_activity_at": "2026-12-02T09:33:21+09:00",
+   "message_count": 220,
+   "status": "running"
+  },
   {
    "id": "claude:45a53163-92ab-49a8-abc2-736aa8ebbf44",
    "agent": "claude",
@@ -99,17 +121,6 @@
    "started_at": "2026-11-23T15:27:21+09:00",
    "last_activity_at": "2026-12-01T20:23:54+09:00",
    "message_count": 6430,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
-   "agent": "claude",
-   "title": "デイリーノートのタスクをPlannerに統一したいと思っている。どのように進めるか計画して。 <linked_content path=\"9_DailyNote",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T14:25:47+09:00",
-   "last_activity_at": "2026-12-01T20:16:49+09:00",
-   "message_count": 206,
    "status": "completed"
   },
   {
@@ -583,17 +594,6 @@
    "started_at": "2026-11-24T09:30:22+09:00",
    "last_activity_at": "2026-11-27T15:50:28+09:00",
    "message_count": 3915,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8358cab4-9f47-4447-9a51-5e32c943ed4c",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_Eleonaモニター打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T23:19:37+09:00",
-   "last_activity_at": "2026-11-27T15:46:37+09:00",
-   "message_count": 404,
    "status": "completed"
   },
   {
