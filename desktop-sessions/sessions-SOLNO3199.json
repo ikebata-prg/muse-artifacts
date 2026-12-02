@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T17:38:57+09:00",
+ "generated_at": "2026-12-02T17:43:57+09:00",
  "sessions": [
   {
-   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
+   "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
    "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T20:50:54+09:00",
-   "last_activity_at": "2026-12-02T17:32:39+09:00",
-   "message_count": 2349,
+   "started_at": "2026-12-02T17:40:22+09:00",
+   "last_activity_at": "2026-12-02T17:40:39+09:00",
+   "message_count": 46,
    "status": "running"
   },
   {
@@ -20,8 +20,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T09:34:22+09:00",
-   "last_activity_at": "2026-12-02T12:50:48+09:00",
-   "message_count": 1080,
+   "last_activity_at": "2026-12-02T17:40:09+09:00",
+   "message_count": 1081,
+   "status": "running"
+  },
+  {
+   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T20:50:54+09:00",
+   "last_activity_at": "2026-12-02T17:32:39+09:00",
+   "message_count": 2349,
    "status": "completed"
   },
   {
@@ -583,17 +594,6 @@
    "started_at": "2026-11-25T13:58:52+09:00",
    "last_activity_at": "2026-11-27T16:46:19+09:00",
    "message_count": 451,
-   "status": "completed"
-  },
-  {
-   "id": "claude:34e3b1e7-f70e-430c-9c5b-63bc8d06fb81",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261125_展示会向け顧客情報カードアプリレビュー.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-25T14:35:37+09:00",
-   "last_activity_at": "2026-11-27T15:59:13+09:00",
-   "message_count": 385,
    "status": "completed"
   },
   {
