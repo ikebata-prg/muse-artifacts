@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T23:08:57+09:00",
+ "generated_at": "2026-12-02T23:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:c2d1712f-c354-40db-8f45-2f2b866d9adb",
+   "agent": "claude",
+   "title": "自動化の通知をZoomのWebhookで送っている。自分宛に送っているが、専用チャネルに変更したい。 あとPC画面のポップアップ通知がIncoming Webh",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T23:12:52+09:00",
+   "last_activity_at": "2026-12-02T23:13:35+09:00",
+   "message_count": 50,
+   "status": "running"
+  },
   {
    "id": "claude:1541d0da-1e39-457d-a10d-5c0f95355130",
    "agent": "claude",
@@ -9,19 +20,8 @@
    "project": "C--Users-0001375-Documents-Obsidian-Vault",
    "workdir": "",
    "started_at": "2026-12-02T23:06:15+09:00",
-   "last_activity_at": "2026-12-02T23:08:16+09:00",
-   "message_count": 5,
-   "status": "running"
-  },
-  {
-   "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
-   "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
-   "started_at": "2026-12-02T23:01:52+09:00",
-   "last_activity_at": "2026-12-02T23:07:29+09:00",
-   "message_count": 11,
+   "last_activity_at": "2026-12-02T23:11:24+09:00",
+   "message_count": 7,
    "status": "running"
   },
   {
@@ -31,9 +31,20 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T18:54:29+09:00",
-   "last_activity_at": "2026-12-02T22:43:54+09:00",
-   "message_count": 882,
-   "status": "completed"
+   "last_activity_at": "2026-12-02T23:11:13+09:00",
+   "message_count": 884,
+   "status": "running"
+  },
+  {
+   "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_USEN打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T23:01:52+09:00",
+   "last_activity_at": "2026-12-02T23:09:30+09:00",
+   "message_count": 20,
+   "status": "running"
   },
   {
    "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
@@ -627,17 +638,6 @@
    "started_at": "2026-11-29T16:48:39+09:00",
    "last_activity_at": "2026-11-29T16:48:39+09:00",
    "message_count": 42,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5b272d8e-003d-4e01-a28e-6eb0fe7bc0e3",
-   "agent": "claude",
-   "title": "今日の日付は 2026-11-29 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-29T07:01:10+09:00",
-   "last_activity_at": "2026-11-29T07:05:32+09:00",
-   "message_count": 129,
    "status": "completed"
   },
   {
