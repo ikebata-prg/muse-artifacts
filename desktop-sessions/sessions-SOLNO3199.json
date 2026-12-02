@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T10:03:57+09:00",
+ "generated_at": "2026-12-02T10:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T20:50:54+09:00",
+   "last_activity_at": "2026-12-02T10:08:53+09:00",
+   "message_count": 974,
+   "status": "running"
+  },
+  {
+   "id": "claude:530ce7bd-db3d-4ac2-8ff5-65f5459c3c23",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T09:34:22+09:00",
+   "last_activity_at": "2026-12-02T10:08:17+09:00",
+   "message_count": 226,
+   "status": "running"
+  },
   {
    "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
    "agent": "claude",
@@ -12,28 +34,6 @@
    "last_activity_at": "2026-12-02T10:03:21+09:00",
    "message_count": 222,
    "status": "running"
-  },
-  {
-   "id": "claude:530ce7bd-db3d-4ac2-8ff5-65f5459c3c23",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T09:34:22+09:00",
-   "last_activity_at": "2026-12-02T10:02:57+09:00",
-   "message_count": 207,
-   "status": "running"
-  },
-  {
-   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T20:50:54+09:00",
-   "last_activity_at": "2026-12-02T09:42:21+09:00",
-   "message_count": 957,
-   "status": "completed"
   },
   {
    "id": "claude:9e8498c7-fd32-47d1-9c53-7d0a72502b87",
