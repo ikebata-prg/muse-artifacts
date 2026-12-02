@@ -1,7 +1,40 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T22:18:58+09:00",
+ "generated_at": "2026-12-02T22:23:58+09:00",
  "sessions": [
+  {
+   "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T17:40:22+09:00",
+   "last_activity_at": "2026-12-02T22:22:48+09:00",
+   "message_count": 626,
+   "status": "running"
+  },
+  {
+   "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
+   "agent": "claude",
+   "title": "[@Plan - 認知症官民協議会セミナー発表（12月9日）.md](file:///C:/Users/0001375/Documents/Obsidian V",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T18:54:29+09:00",
+   "last_activity_at": "2026-12-02T22:22:47+09:00",
+   "message_count": 762,
+   "status": "running"
+  },
+  {
+   "id": "claude:9e8498c7-fd32-47d1-9c53-7d0a72502b87",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T09:33:30+09:00",
+   "last_activity_at": "2026-12-02T22:22:10+09:00",
+   "message_count": 258,
+   "status": "running"
+  },
   {
    "id": "claude:c43bf539-1c4d-4549-b2ca-9a2d4f939213",
    "agent": "claude",
@@ -9,8 +42,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T21:09:31+09:00",
-   "last_activity_at": "2026-12-02T22:18:48+09:00",
-   "message_count": 644,
+   "last_activity_at": "2026-12-02T22:21:40+09:00",
+   "message_count": 728,
    "status": "running"
   },
   {
@@ -23,28 +56,6 @@
    "last_activity_at": "2026-12-02T22:14:57+09:00",
    "message_count": 578,
    "status": "running"
-  },
-  {
-   "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
-   "agent": "claude",
-   "title": "[@Plan - 認知症官民協議会セミナー発表（12月9日）.md](file:///C:/Users/0001375/Documents/Obsidian V",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T18:54:29+09:00",
-   "last_activity_at": "2026-12-02T21:40:49+09:00",
-   "message_count": 684,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T17:40:22+09:00",
-   "last_activity_at": "2026-12-02T20:37:28+09:00",
-   "message_count": 624,
-   "status": "completed"
   },
   {
    "id": "codex:01a2368a-4794-7f01-8a4b-2f61d2378349",
@@ -121,17 +132,6 @@
    "started_at": "2026-12-02T10:37:09+09:00",
    "last_activity_at": "2026-12-02T10:59:19+09:00",
    "message_count": 232,
-   "status": "completed"
-  },
-  {
-   "id": "claude:9e8498c7-fd32-47d1-9c53-7d0a72502b87",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T09:33:30+09:00",
-   "last_activity_at": "2026-12-02T10:57:15+09:00",
-   "message_count": 257,
    "status": "completed"
   },
   {
