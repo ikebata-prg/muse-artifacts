@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T09:23:57+09:00",
+ "generated_at": "2026-12-02T09:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:45a53163-92ab-49a8-abc2-736aa8ebbf44",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T19:47:05+09:00",
+   "last_activity_at": "2026-12-02T09:28:39+09:00",
+   "message_count": 385,
+   "status": "running"
+  },
+  {
+   "id": "claude:af6d7732-c67d-4ab9-948b-d67ffcf43bf6",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T20:34:58+09:00",
+   "last_activity_at": "2026-12-02T09:28:11+09:00",
+   "message_count": 652,
+   "status": "running"
+  },
   {
    "id": "claude:9e37a4ab-f729-4fa5-b281-cc47419e0709",
    "agent": "claude",
@@ -22,28 +44,6 @@
    "started_at": "2026-12-01T20:50:54+09:00",
    "last_activity_at": "2026-12-02T00:59:02+09:00",
    "message_count": 850,
-   "status": "completed"
-  },
-  {
-   "id": "claude:af6d7732-c67d-4ab9-948b-d67ffcf43bf6",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T20:34:58+09:00",
-   "last_activity_at": "2026-12-01T23:23:48+09:00",
-   "message_count": 651,
-   "status": "completed"
-  },
-  {
-   "id": "claude:45a53163-92ab-49a8-abc2-736aa8ebbf44",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_WG説明資料トークン消費.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T19:47:05+09:00",
-   "last_activity_at": "2026-12-01T20:50:47+09:00",
-   "message_count": 384,
    "status": "completed"
   },
   {
