@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T23:13:57+09:00",
+ "generated_at": "2026-12-02T23:18:57+09:00",
  "sessions": [
   {
    "id": "claude:c2d1712f-c354-40db-8f45-2f2b866d9adb",
@@ -9,19 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T23:12:52+09:00",
-   "last_activity_at": "2026-12-02T23:13:35+09:00",
-   "message_count": 50,
+   "last_activity_at": "2026-12-02T23:18:57+09:00",
+   "message_count": 61,
+   "status": "running"
+  },
+  {
+   "id": "claude:2fd34e90-4b80-4987-b58f-6fd3c7ecd0be",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-02T23:18:17+09:00",
+   "last_activity_at": "2026-12-02T23:18:33+09:00",
+   "message_count": 4,
    "status": "running"
   },
   {
    "id": "claude:1541d0da-1e39-457d-a10d-5c0f95355130",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261202_Chimaki打ち合わせ_202612022",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T23:06:15+09:00",
-   "last_activity_at": "2026-12-02T23:11:24+09:00",
-   "message_count": 7,
+   "last_activity_at": "2026-12-02T23:17:04+09:00",
+   "message_count": 14,
    "status": "running"
   },
   {
@@ -605,17 +616,6 @@
    "started_at": "2026-11-29T17:27:52+09:00",
    "last_activity_at": "2026-11-29T17:31:38+09:00",
    "message_count": 159,
-   "status": "completed"
-  },
-  {
-   "id": "claude:23a51c3c-1f76-4359-a2d6-0ebaee2c9300",
-   "agent": "claude",
-   "title": "C:\\Users\\0001375\\Documents\\DT］ちょい置きフォルダ\\261124_モリタ様打ち合わせ.txt 私は出席していないが、モリタ社と滅菌器",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-29T14:44:28+09:00",
-   "last_activity_at": "2026-11-29T17:11:47+09:00",
-   "message_count": 364,
    "status": "completed"
   },
   {
