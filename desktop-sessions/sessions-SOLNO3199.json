@@ -1,16 +1,27 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T23:53:57+09:00",
+ "generated_at": "2026-12-02T23:58:57+09:00",
  "sessions": [
   {
-   "id": "claude:326680b4-8ec4-4f67-acbe-b7859f739f0e",
+   "id": "claude:bbda3c22-12ac-4fc6-bc1c-a337249a0f94",
    "agent": "claude",
    "title": "C--Users-0001375-Documents-Obsidian-Vault",
    "project": "C--Users-0001375-Documents-Obsidian-Vault",
    "workdir": "",
+   "started_at": "2026-12-02T23:58:49+09:00",
+   "last_activity_at": "2026-12-02T23:58:49+09:00",
+   "message_count": 2,
+   "status": "running"
+  },
+  {
+   "id": "claude:326680b4-8ec4-4f67-acbe-b7859f739f0e",
+   "agent": "claude",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261201_非エンジニア向けAI活用WG_12_木下発表",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T23:38:44+09:00",
-   "last_activity_at": "2026-12-02T23:52:48+09:00",
-   "message_count": 6,
+   "last_activity_at": "2026-12-02T23:57:36+09:00",
+   "message_count": 13,
    "status": "running"
   },
   {
@@ -605,17 +616,6 @@
    "started_at": "2026-11-29T19:00:06+09:00",
    "last_activity_at": "2026-11-29T19:00:26+09:00",
    "message_count": 77,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b905085c-0960-4788-866a-a8d477f41298",
-   "agent": "claude",
-   "title": "次の会議の Agenda ノートの本文案を作ってください（初版）。 - 会議名：Chimaki打ち合わせ - 日付：2026-12-02 14:00〜、場所：大",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-29T18:41:59+09:00",
-   "last_activity_at": "2026-11-29T18:44:07+09:00",
-   "message_count": 214,
    "status": "completed"
   },
   {
