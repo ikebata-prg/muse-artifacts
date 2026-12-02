@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T18:53:57+09:00",
+ "generated_at": "2026-12-02T18:58:57+09:00",
  "sessions": [
+  {
+   "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
+   "agent": "claude",
+   "title": "[@Plan - 認知症官民協議会セミナー発表（12月9日）.md](file:///C:/Users/0001375/Documents/Obsidian V",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T18:54:29+09:00",
+   "last_activity_at": "2026-12-02T18:58:52+09:00",
+   "message_count": 132,
+   "status": "running"
+  },
   {
    "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
    "agent": "claude",
@@ -9,8 +20,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T17:40:22+09:00",
-   "last_activity_at": "2026-12-02T18:49:45+09:00",
-   "message_count": 351,
+   "last_activity_at": "2026-12-02T18:58:51+09:00",
+   "message_count": 395,
+   "status": "running"
+  },
+  {
+   "id": "codex:01a23631-07f8-77c3-9f11-4966430632e1",
+   "agent": "codex",
+   "title": "認知症官民協議会セミナー発表",
+   "project": "認知症官民協議会セミナー発表",
+   "workdir": "E:\\b.Artifacts\\1.Projects\\TV70新事業PJ\\IGNITE\\認知症官民協議会セミナー発表",
+   "started_at": "2026-12-02T18:58:34+09:00",
+   "last_activity_at": "2026-12-02T18:58:34+09:00",
+   "message_count": 11,
+   "status": "running"
+  },
+  {
+   "id": "codex:01a23631-07f8-7232-bbcc-9ef233b7ec8c",
+   "agent": "codex",
+   "title": "認知症官民協議会セミナー発表",
+   "project": "認知症官民協議会セミナー発表",
+   "workdir": "E:\\b.Artifacts\\1.Projects\\TV70新事業PJ\\IGNITE\\認知症官民協議会セミナー発表",
+   "started_at": "2026-12-02T18:58:34+09:00",
+   "last_activity_at": "2026-12-02T18:58:34+09:00",
+   "message_count": 11,
    "status": "running"
   },
   {
@@ -20,8 +53,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T20:50:54+09:00",
-   "last_activity_at": "2026-12-02T18:49:25+09:00",
-   "message_count": 2447,
+   "last_activity_at": "2026-12-02T18:56:56+09:00",
+   "message_count": 2483,
    "status": "running"
   },
   {
@@ -586,17 +619,6 @@
    "status": "completed"
   },
   {
-   "id": "claude:8e76c71b-549f-406e-a558-a68fe962dde6",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261124_Lotus企画立案書レビュー.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-25T13:58:52+09:00",
-   "last_activity_at": "2026-11-27T16:46:19+09:00",
-   "message_count": 451,
-   "status": "completed"
-  },
-  {
    "id": "codex:01a21a79-013d-78e3-a028-b9a2d500480e",
    "agent": "codex",
    "title": "The following is the Codex agent history whose request action you are assessing.",
@@ -1078,28 +1100,6 @@
    "started_at": "2026-10-05T20:32:20+09:00",
    "last_activity_at": "2026-10-05T20:32:20+09:00",
    "message_count": 51,
-   "status": "completed"
-  },
-  {
-   "id": "codex:01a10aca-95bb-7823-af03-4d31af8f70dc",
-   "agent": "codex",
-   "title": "Web検索で『日本 保険薬局数 最新 厚生労働省 衛生行政報告例』を調べ、最新の薬局数・対象年度・出典URLを3件まで、各URLが一次情報(官公庁)か二次情報か",
-   "project": "Temp",
-   "workdir": "C:\\Users\\0001375\\AppData\\Local\\Temp",
-   "started_at": "2026-10-05T15:40:12+09:00",
-   "last_activity_at": "2026-10-05T15:40:12+09:00",
-   "message_count": 43,
-   "status": "completed"
-  },
-  {
-   "id": "codex:01a10ac2-b08e-7923-a3e3-cdaeb7d797f5",
-   "agent": "codex",
-   "title": "Web検索で『日本 保険薬局数 最新 厚生労働省 衛生行政報告例』を調べ、最新の薬局数・対象年度・出典URLを3件まで、各URLが一次情報(官公庁)か二次情報か",
-   "project": "Temp",
-   "workdir": "C:\\Users\\0001375\\AppData\\Local\\Temp",
-   "started_at": "2026-10-05T15:31:34+09:00",
-   "last_activity_at": "2026-10-05T15:31:34+09:00",
-   "message_count": 14,
    "status": "completed"
   }
  ]
