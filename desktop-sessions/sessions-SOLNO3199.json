@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T20:33:57+09:00",
+ "generated_at": "2026-12-02T20:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T17:40:22+09:00",
+   "last_activity_at": "2026-12-02T20:37:28+09:00",
+   "message_count": 624,
+   "status": "running"
+  },
   {
    "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
    "agent": "claude",
@@ -9,8 +20,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T18:54:29+09:00",
-   "last_activity_at": "2026-12-02T20:33:26+09:00",
-   "message_count": 468,
+   "last_activity_at": "2026-12-02T20:37:05+09:00",
+   "message_count": 513,
+   "status": "running"
+  },
+  {
+   "id": "codex:01a2368a-4794-7f01-8a4b-2f61d2378349",
+   "agent": "codex",
+   "title": "GPT image 2.0（画像生成ツール）を使って、以下の画像を1枚生成し、指定パスに保存してください。 ## 入力画像 1. 編集の元：E:/b.Artif",
+   "project": "認知症官民協議会セミナー発表",
+   "workdir": "E:\\b.Artifacts\\1.Projects\\TV70新事業PJ\\IGNITE\\認知症官民協議会セミナー発表",
+   "started_at": "2026-12-02T20:36:03+09:00",
+   "last_activity_at": "2026-12-02T20:36:03+09:00",
+   "message_count": 43,
+   "status": "running"
+  },
+  {
+   "id": "codex:01a2368a-4781-7793-aef3-e7a46fa86d11",
+   "agent": "codex",
+   "title": "GPT image 2.0（画像生成ツール）を使って、以下の画像を1枚生成し、指定パスに保存してください。 ## 入力画像 1. 編集の元：E:/b.Artif",
+   "project": "認知症官民協議会セミナー発表",
+   "workdir": "E:\\b.Artifacts\\1.Projects\\TV70新事業PJ\\IGNITE\\認知症官民協議会セミナー発表",
+   "started_at": "2026-12-02T20:36:03+09:00",
+   "last_activity_at": "2026-12-02T20:36:03+09:00",
+   "message_count": 56,
    "status": "running"
   },
   {
@@ -22,17 +55,6 @@
    "started_at": "2026-12-01T20:50:54+09:00",
    "last_activity_at": "2026-12-02T19:24:14+09:00",
    "message_count": 2618,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8b55d025-a21d-42c5-acbd-3336ee862170",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T17:40:22+09:00",
-   "last_activity_at": "2026-12-02T19:23:02+09:00",
-   "message_count": 575,
    "status": "completed"
   },
   {
@@ -1078,28 +1100,6 @@
    "started_at": "2026-10-09T17:22:35+09:00",
    "last_activity_at": "2026-10-09T17:22:35+09:00",
    "message_count": 114,
-   "status": "completed"
-  },
-  {
-   "id": "codex:01a10bd7-b547-7100-8176-1deda9d5aa47",
-   "agent": "codex",
-   "title": "Perplexity Agent API (docs.perplexity.ai/docs/getting-started/pricing と docs.per",
-   "project": "Temp",
-   "workdir": "C:\\Users\\0001375\\AppData\\Local\\Temp",
-   "started_at": "2026-10-05T20:34:08+09:00",
-   "last_activity_at": "2026-10-05T20:34:08+09:00",
-   "message_count": 75,
-   "status": "completed"
-  },
-  {
-   "id": "codex:01a10bd6-0782-7213-ba0b-d7874a82322f",
-   "agent": "codex",
-   "title": "Perplexity Sonar API の現在の料金を公式ドキュメント(docs.perplexity.ai)で調べて。モデル別(sonar, sonar-p",
-   "project": "Temp",
-   "workdir": "C:\\Users\\0001375\\AppData\\Local\\Temp",
-   "started_at": "2026-10-05T20:32:20+09:00",
-   "last_activity_at": "2026-10-05T20:32:20+09:00",
-   "message_count": 51,
    "status": "completed"
   }
  ]
