@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T09:33:57+09:00",
+ "generated_at": "2026-12-02T09:38:57+09:00",
  "sessions": [
   {
    "id": "claude:9e8498c7-fd32-47d1-9c53-7d0a72502b87",
@@ -9,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-02T09:33:30+09:00",
-   "last_activity_at": "2026-12-02T09:33:46+09:00",
-   "message_count": 51,
+   "last_activity_at": "2026-12-02T09:38:34+09:00",
+   "message_count": 96,
+   "status": "running"
+  },
+  {
+   "id": "claude:530ce7bd-db3d-4ac2-8ff5-65f5459c3c23",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T09:34:22+09:00",
+   "last_activity_at": "2026-12-02T09:38:28+09:00",
+   "message_count": 87,
+   "status": "running"
+  },
+  {
+   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T20:50:54+09:00",
+   "last_activity_at": "2026-12-02T09:37:17+09:00",
+   "message_count": 910,
    "status": "running"
   },
   {
@@ -33,7 +55,7 @@
    "started_at": "2026-12-01T19:47:05+09:00",
    "last_activity_at": "2026-12-02T09:28:39+09:00",
    "message_count": 385,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:af6d7732-c67d-4ab9-948b-d67ffcf43bf6",
@@ -44,7 +66,7 @@
    "started_at": "2026-12-01T20:34:58+09:00",
    "last_activity_at": "2026-12-02T09:28:11+09:00",
    "message_count": 652,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:9e37a4ab-f729-4fa5-b281-cc47419e0709",
@@ -55,17 +77,6 @@
    "started_at": "2026-12-02T07:00:44+09:00",
    "last_activity_at": "2026-12-02T07:04:14+09:00",
    "message_count": 149,
-   "status": "completed"
-  },
-  {
-   "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T20:50:54+09:00",
-   "last_activity_at": "2026-12-02T00:59:02+09:00",
-   "message_count": 850,
    "status": "completed"
   },
   {
@@ -583,17 +594,6 @@
    "started_at": "2026-11-25T14:53:18+09:00",
    "last_activity_at": "2026-11-27T15:57:49+09:00",
    "message_count": 436,
-   "status": "completed"
-  },
-  {
-   "id": "claude:3e0f164a-d253-4036-9fa9-964e44580ddb",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化 第1段階の実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-24T09:30:22+09:00",
-   "last_activity_at": "2026-11-27T15:50:28+09:00",
-   "message_count": 3915,
    "status": "completed"
   },
   {
