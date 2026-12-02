@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T22:58:57+09:00",
+ "generated_at": "2026-12-02T23:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-02T23:01:52+09:00",
+   "last_activity_at": "2026-12-02T23:03:45+09:00",
+   "message_count": 7,
+   "status": "running"
+  },
   {
    "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
    "agent": "claude",
@@ -627,17 +638,6 @@
    "started_at": "2026-11-28T07:00:31+09:00",
    "last_activity_at": "2026-11-28T07:04:40+09:00",
    "message_count": 118,
-   "status": "completed"
-  },
-  {
-   "id": "claude:793d21d9-fc92-40c7-8d97-d453c5593a1a",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261127_CADDi打ち合わせ_20261127190",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-27T19:04:17+09:00",
-   "last_activity_at": "2026-11-27T19:11:27+09:00",
-   "message_count": 14,
    "status": "completed"
   },
   {
