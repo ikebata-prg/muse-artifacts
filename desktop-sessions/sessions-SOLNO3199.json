@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-02T19:23:57+09:00",
+ "generated_at": "2026-12-02T19:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
+   "agent": "claude",
+   "title": "[@Plan - 認知症官民協議会セミナー発表（12月9日）.md](file:///C:/Users/0001375/Documents/Obsidian V",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T18:54:29+09:00",
+   "last_activity_at": "2026-12-02T19:26:51+09:00",
+   "message_count": 465,
+   "status": "running"
+  },
   {
    "id": "claude:814dd80b-049a-4dc5-9ea2-3c31134fa874",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-01T20:50:54+09:00",
-   "last_activity_at": "2026-12-02T19:23:44+09:00",
-   "message_count": 2607,
+   "last_activity_at": "2026-12-02T19:24:14+09:00",
+   "message_count": 2618,
    "status": "running"
   },
   {
@@ -22,17 +33,6 @@
    "started_at": "2026-12-02T17:40:22+09:00",
    "last_activity_at": "2026-12-02T19:23:02+09:00",
    "message_count": 575,
-   "status": "running"
-  },
-  {
-   "id": "claude:97dc37de-389f-4882-9282-d059f730ee7f",
-   "agent": "claude",
-   "title": "[@Plan - 認知症官民協議会セミナー発表（12月9日）.md](file:///C:/Users/0001375/Documents/Obsidian V",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T18:54:29+09:00",
-   "last_activity_at": "2026-12-02T19:15:54+09:00",
-   "message_count": 457,
    "status": "running"
   },
   {
