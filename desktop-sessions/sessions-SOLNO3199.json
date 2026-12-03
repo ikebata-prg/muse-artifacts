@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T22:28:57+09:00",
+ "generated_at": "2026-12-03T22:33:57+09:00",
  "sessions": [
-  {
-   "id": "claude:ed4f1d0b-9514-4123-a632-beeb5b2f9bad",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T20:39:35+09:00",
-   "last_activity_at": "2026-12-03T22:28:41+09:00",
-   "message_count": 742,
-   "status": "running"
-  },
   {
    "id": "claude:6bc345d5-e73a-406b-b9a0-a7f1d279aa8b",
    "agent": "claude",
@@ -20,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T22:27:19+09:00",
-   "last_activity_at": "2026-12-03T22:27:47+09:00",
-   "message_count": 49,
+   "last_activity_at": "2026-12-03T22:33:48+09:00",
+   "message_count": 123,
+   "status": "running"
+  },
+  {
+   "id": "claude:ed4f1d0b-9514-4123-a632-beeb5b2f9bad",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T20:39:35+09:00",
+   "last_activity_at": "2026-12-03T22:33:42+09:00",
+   "message_count": 810,
    "status": "running"
   },
   {
