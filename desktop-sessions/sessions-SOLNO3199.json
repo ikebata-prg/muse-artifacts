@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T11:18:57+09:00",
+ "generated_at": "2026-12-03T11:23:57+09:00",
  "sessions": [
   {
    "id": "claude:0704d90c-ce26-47e5-87c4-529d8fc2d3d7",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T10:46:40+09:00",
-   "last_activity_at": "2026-12-03T11:18:02+09:00",
-   "message_count": 224,
+   "last_activity_at": "2026-12-03T11:23:54+09:00",
+   "message_count": 326,
+   "status": "running"
+  },
+  {
+   "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_USEN打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T23:01:52+09:00",
+   "last_activity_at": "2026-12-03T11:20:21+09:00",
+   "message_count": 323,
    "status": "running"
   },
   {
@@ -22,7 +33,7 @@
    "started_at": "2026-12-01T00:10:50+09:00",
    "last_activity_at": "2026-12-03T11:11:06+09:00",
    "message_count": 476,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:68b65675-3f0c-4aba-ab85-6a65b7e58410",
@@ -33,7 +44,7 @@
    "started_at": "2026-12-03T09:21:56+09:00",
    "last_activity_at": "2026-12-03T11:10:19+09:00",
    "message_count": 541,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:cc303155-efd3-4e99-a7ea-139b9d10c615",
@@ -55,17 +66,6 @@
    "started_at": "2026-12-03T09:22:17+09:00",
    "last_activity_at": "2026-12-03T10:27:53+09:00",
    "message_count": 321,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_USEN打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T23:01:52+09:00",
-   "last_activity_at": "2026-12-03T10:20:21+09:00",
-   "message_count": 323,
    "status": "completed"
   },
   {
