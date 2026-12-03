@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T21:43:57+09:00",
+ "generated_at": "2026-12-03T21:48:57+09:00",
  "sessions": [
+  {
+   "id": "claude:ed4f1d0b-9514-4123-a632-beeb5b2f9bad",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T20:39:35+09:00",
+   "last_activity_at": "2026-12-03T21:47:43+09:00",
+   "message_count": 371,
+   "status": "running"
+  },
   {
    "id": "claude:45e335ff-9d45-40bd-8c18-52ec359b6b54",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2026-12-03T08:03:18+09:00",
    "last_activity_at": "2026-12-03T21:37:50+09:00",
    "message_count": 562,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
@@ -22,7 +33,7 @@
    "started_at": "2026-12-03T07:06:44+09:00",
    "last_activity_at": "2026-12-03T21:37:50+09:00",
    "message_count": 492,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
@@ -33,7 +44,7 @@
    "started_at": "2026-12-03T09:20:58+09:00",
    "last_activity_at": "2026-12-03T21:37:50+09:00",
    "message_count": 580,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:c1bfe81c-4afa-4a5b-94ba-04e5de63e4e8",
@@ -44,7 +55,7 @@
    "started_at": "2026-12-03T18:17:48+09:00",
    "last_activity_at": "2026-12-03T21:37:50+09:00",
    "message_count": 581,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:4eabf269-201c-4572-b208-e3f9c30531fc",
@@ -55,17 +66,6 @@
    "started_at": "2026-12-03T09:22:17+09:00",
    "last_activity_at": "2026-12-03T21:31:14+09:00",
    "message_count": 1061,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ed4f1d0b-9514-4123-a632-beeb5b2f9bad",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T20:39:35+09:00",
-   "last_activity_at": "2026-12-03T21:31:14+09:00",
-   "message_count": 370,
    "status": "completed"
   },
   {
