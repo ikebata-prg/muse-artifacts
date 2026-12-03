@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T12:23:57+09:00",
+ "generated_at": "2026-12-03T12:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:0704d90c-ce26-47e5-87c4-529d8fc2d3d7",
+   "agent": "claude",
+   "title": "[@タカゾノビジョン70（TV70）説明資料_20240419.pptx](file:///E:/01_方針・戦略/01_会社方針/長期経営計画（ビジョン）/1",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T10:46:40+09:00",
+   "last_activity_at": "2026-12-03T12:28:41+09:00",
+   "message_count": 728,
+   "status": "running"
+  },
   {
    "id": "claude:68b65675-3f0c-4aba-ab85-6a65b7e58410",
    "agent": "claude",
@@ -33,17 +44,6 @@
    "started_at": "2026-12-01T00:10:50+09:00",
    "last_activity_at": "2026-12-03T12:11:06+09:00",
    "message_count": 476,
-   "status": "completed"
-  },
-  {
-   "id": "claude:0704d90c-ce26-47e5-87c4-529d8fc2d3d7",
-   "agent": "claude",
-   "title": "[@タカゾノビジョン70（TV70）説明資料_20240419.pptx](file:///E:/01_方針・戦略/01_会社方針/長期経営計画（ビジョン）/1",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T10:46:40+09:00",
-   "last_activity_at": "2026-12-03T12:04:18+09:00",
-   "message_count": 724,
    "status": "completed"
   },
   {
