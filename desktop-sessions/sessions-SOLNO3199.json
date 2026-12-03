@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T15:08:57+09:00",
+ "generated_at": "2026-12-03T15:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:68b65675-3f0c-4aba-ab85-6a65b7e58410",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T09:21:56+09:00",
+   "last_activity_at": "2026-12-03T15:12:31+09:00",
+   "message_count": 1077,
+   "status": "running"
+  },
   {
    "id": "claude:bd4b6a5a-1b6b-48f5-a3da-69711b708ebe",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T12:36:32+09:00",
-   "last_activity_at": "2026-12-03T15:08:47+09:00",
-   "message_count": 734,
+   "last_activity_at": "2026-12-03T15:12:30+09:00",
+   "message_count": 814,
    "status": "running"
   },
   {
@@ -20,8 +31,41 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T09:22:17+09:00",
-   "last_activity_at": "2026-12-03T15:04:06+09:00",
-   "message_count": 769,
+   "last_activity_at": "2026-12-03T15:12:21+09:00",
+   "message_count": 791,
+   "status": "running"
+  },
+  {
+   "id": "claude:0704d90c-ce26-47e5-87c4-529d8fc2d3d7",
+   "agent": "claude",
+   "title": "[@タカゾノビジョン70（TV70）説明資料_20240419.pptx](file:///E:/01_方針・戦略/01_会社方針/長期経営計画（ビジョン）/1",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T10:46:40+09:00",
+   "last_activity_at": "2026-12-03T15:11:11+09:00",
+   "message_count": 819,
+   "status": "running"
+  },
+  {
+   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T00:10:50+09:00",
+   "last_activity_at": "2026-12-03T15:11:06+09:00",
+   "message_count": 476,
+   "status": "running"
+  },
+  {
+   "id": "claude:befbc0e3-5ef0-45fe-8019-c73fb9fbf30f",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-02T21:09:53+09:00",
+   "last_activity_at": "2026-12-03T15:10:50+09:00",
+   "message_count": 581,
    "status": "running"
   },
   {
@@ -36,17 +80,6 @@
    "status": "completed"
   },
   {
-   "id": "claude:68b65675-3f0c-4aba-ab85-6a65b7e58410",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T09:21:56+09:00",
-   "last_activity_at": "2026-12-03T14:38:44+09:00",
-   "message_count": 1073,
-   "status": "completed"
-  },
-  {
    "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
    "agent": "claude",
    "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_USEN打ち合わせ.md",
@@ -55,28 +88,6 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-03T14:20:21+09:00",
    "message_count": 323,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T00:10:50+09:00",
-   "last_activity_at": "2026-12-03T14:11:06+09:00",
-   "message_count": 476,
-   "status": "completed"
-  },
-  {
-   "id": "claude:0704d90c-ce26-47e5-87c4-529d8fc2d3d7",
-   "agent": "claude",
-   "title": "[@タカゾノビジョン70（TV70）説明資料_20240419.pptx](file:///E:/01_方針・戦略/01_会社方針/長期経営計画（ビジョン）/1",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T10:46:40+09:00",
-   "last_activity_at": "2026-12-03T13:28:28+09:00",
-   "message_count": 818,
    "status": "completed"
   },
   {
@@ -132,17 +143,6 @@
    "started_at": "2026-12-01T20:50:54+09:00",
    "last_activity_at": "2026-12-03T09:25:01+09:00",
    "message_count": 2620,
-   "status": "completed"
-  },
-  {
-   "id": "claude:befbc0e3-5ef0-45fe-8019-c73fb9fbf30f",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T21:09:53+09:00",
-   "last_activity_at": "2026-12-03T09:22:14+09:00",
-   "message_count": 580,
    "status": "completed"
   },
   {
