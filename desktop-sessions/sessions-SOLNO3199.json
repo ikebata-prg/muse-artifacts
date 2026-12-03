@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T20:08:57+09:00",
+ "generated_at": "2026-12-03T20:13:57+09:00",
  "sessions": [
   {
    "id": "claude:c1bfe81c-4afa-4a5b-94ba-04e5de63e4e8",
@@ -9,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T18:17:48+09:00",
-   "last_activity_at": "2026-12-03T20:08:57+09:00",
-   "message_count": 183,
+   "last_activity_at": "2026-12-03T20:13:55+09:00",
+   "message_count": 302,
+   "status": "running"
+  },
+  {
+   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T14:41:52+09:00",
+   "last_activity_at": "2026-12-03T20:11:15+09:00",
+   "message_count": 1174,
+   "status": "running"
+  },
+  {
+   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T00:10:50+09:00",
+   "last_activity_at": "2026-12-03T20:11:06+09:00",
+   "message_count": 476,
    "status": "running"
   },
   {
@@ -25,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T20:07:22+09:00",
-   "message_count": 1152,
-   "status": "running"
-  },
-  {
    "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
    "agent": "claude",
    "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Eleonaモニター状況報告.md",
@@ -44,7 +55,7 @@
    "started_at": "2026-12-03T07:06:44+09:00",
    "last_activity_at": "2026-12-03T20:03:33+09:00",
    "message_count": 490,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
@@ -77,17 +88,6 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-03T19:20:21+09:00",
    "message_count": 323,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T00:10:50+09:00",
-   "last_activity_at": "2026-12-03T19:11:06+09:00",
-   "message_count": 476,
    "status": "completed"
   },
   {
