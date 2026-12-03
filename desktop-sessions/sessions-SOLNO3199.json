@@ -1,16 +1,27 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T21:03:57+09:00",
+ "generated_at": "2026-12-03T21:08:57+09:00",
  "sessions": [
   {
-   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
+   "id": "claude:c1bfe81c-4afa-4a5b-94ba-04e5de63e4e8",
    "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_非エンジニア向けAI活用WG_12_木下発表.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T21:03:48+09:00",
-   "message_count": 1564,
+   "started_at": "2026-12-03T18:17:48+09:00",
+   "last_activity_at": "2026-12-03T21:07:50+09:00",
+   "message_count": 510,
+   "status": "running"
+  },
+  {
+   "id": "claude:45e335ff-9d45-40bd-8c18-52ec359b6b54",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Chimaki打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T08:03:18+09:00",
+   "last_activity_at": "2026-12-03T21:07:39+09:00",
+   "message_count": 559,
    "status": "running"
   },
   {
@@ -20,8 +31,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T20:39:35+09:00",
-   "last_activity_at": "2026-12-03T21:03:38+09:00",
-   "message_count": 117,
+   "last_activity_at": "2026-12-03T21:06:53+09:00",
+   "message_count": 127,
+   "status": "running"
+  },
+  {
+   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T14:41:52+09:00",
+   "last_activity_at": "2026-12-03T21:06:09+09:00",
+   "message_count": 1589,
    "status": "running"
   },
   {
@@ -69,17 +91,6 @@
    "status": "completed"
   },
   {
-   "id": "claude:c1bfe81c-4afa-4a5b-94ba-04e5de63e4e8",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_非エンジニア向けAI活用WG_12_木下発表.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T18:17:48+09:00",
-   "last_activity_at": "2026-12-03T20:21:59+09:00",
-   "message_count": 510,
-   "status": "completed"
-  },
-  {
    "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
    "agent": "claude",
    "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_USEN打ち合わせ.md",
@@ -99,17 +110,6 @@
    "started_at": "2026-12-01T00:10:50+09:00",
    "last_activity_at": "2026-12-03T20:11:06+09:00",
    "message_count": 476,
-   "status": "completed"
-  },
-  {
-   "id": "claude:45e335ff-9d45-40bd-8c18-52ec359b6b54",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Chimaki打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T08:03:18+09:00",
-   "last_activity_at": "2026-12-03T20:07:39+09:00",
-   "message_count": 559,
    "status": "completed"
   },
   {
