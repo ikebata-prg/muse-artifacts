@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T22:03:57+09:00",
+ "generated_at": "2026-12-03T22:08:57+09:00",
  "sessions": [
   {
    "id": "claude:ed4f1d0b-9514-4123-a632-beeb5b2f9bad",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T20:39:35+09:00",
-   "last_activity_at": "2026-12-03T22:02:15+09:00",
-   "message_count": 609,
+   "last_activity_at": "2026-12-03T22:08:04+09:00",
+   "message_count": 625,
+   "status": "running"
+  },
+  {
+   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T14:41:52+09:00",
+   "last_activity_at": "2026-12-03T22:07:11+09:00",
+   "message_count": 1606,
    "status": "running"
   },
   {
@@ -66,17 +77,6 @@
    "started_at": "2026-12-03T09:22:17+09:00",
    "last_activity_at": "2026-12-03T21:31:14+09:00",
    "message_count": 1061,
-   "status": "completed"
-  },
-  {
-   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T21:30:36+09:00",
-   "message_count": 1605,
    "status": "completed"
   },
   {
