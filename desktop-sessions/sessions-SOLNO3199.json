@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T16:53:58+09:00",
+ "generated_at": "2026-12-03T16:58:58+09:00",
  "sessions": [
+  {
+   "id": "claude:bd4b6a5a-1b6b-48f5-a3da-69711b708ebe",
+   "agent": "claude",
+   "title": "@0_Inbox/20261203_handoff_TV70説明資料の多言語化.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T12:36:32+09:00",
+   "last_activity_at": "2026-12-03T16:55:51+09:00",
+   "message_count": 1009,
+   "status": "running"
+  },
   {
    "id": "claude:4eabf269-201c-4572-b208-e3f9c30531fc",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T09:22:17+09:00",
-   "last_activity_at": "2026-12-03T16:53:04+09:00",
-   "message_count": 1030,
+   "last_activity_at": "2026-12-03T16:54:13+09:00",
+   "message_count": 1057,
    "status": "running"
   },
   {
@@ -44,17 +55,6 @@
    "started_at": "2026-12-03T14:41:52+09:00",
    "last_activity_at": "2026-12-03T16:09:05+09:00",
    "message_count": 522,
-   "status": "completed"
-  },
-  {
-   "id": "claude:bd4b6a5a-1b6b-48f5-a3da-69711b708ebe",
-   "agent": "claude",
-   "title": "@0_Inbox/20261203_handoff_TV70説明資料の多言語化.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T12:36:32+09:00",
-   "last_activity_at": "2026-12-03T16:00:58+09:00",
-   "message_count": 982,
    "status": "completed"
   },
   {
