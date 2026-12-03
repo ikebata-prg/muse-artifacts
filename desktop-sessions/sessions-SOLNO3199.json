@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T19:13:57+09:00",
+ "generated_at": "2026-12-03T19:18:57+09:00",
  "sessions": [
+  {
+   "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_セキュリティ専門組織検討.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T09:20:58+09:00",
+   "last_activity_at": "2026-12-03T19:17:49+09:00",
+   "message_count": 456,
+   "status": "running"
+  },
   {
    "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T19:13:53+09:00",
-   "message_count": 739,
+   "last_activity_at": "2026-12-03T19:17:38+09:00",
+   "message_count": 785,
    "status": "running"
   },
   {
@@ -33,7 +44,7 @@
    "started_at": "2026-12-03T08:03:18+09:00",
    "last_activity_at": "2026-12-03T19:07:39+09:00",
    "message_count": 455,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
@@ -44,7 +55,7 @@
    "started_at": "2026-12-03T07:06:44+09:00",
    "last_activity_at": "2026-12-03T19:07:01+09:00",
    "message_count": 490,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:4eabf269-201c-4572-b208-e3f9c30531fc",
@@ -66,17 +77,6 @@
    "started_at": "2026-12-03T18:17:48+09:00",
    "last_activity_at": "2026-12-03T18:28:50+09:00",
    "message_count": 19,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_セキュリティ専門組織検討.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T09:20:58+09:00",
-   "last_activity_at": "2026-12-03T18:28:43+09:00",
-   "message_count": 456,
    "status": "completed"
   },
   {
