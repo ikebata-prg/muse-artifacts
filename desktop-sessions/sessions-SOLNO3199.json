@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T18:58:57+09:00",
+ "generated_at": "2026-12-03T19:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Eleonaモニター状況報告.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T07:06:44+09:00",
+   "last_activity_at": "2026-12-03T19:03:33+09:00",
+   "message_count": 462,
+   "status": "running"
+  },
   {
    "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T18:55:33+09:00",
-   "message_count": 637,
+   "last_activity_at": "2026-12-03T19:00:48+09:00",
+   "message_count": 654,
    "status": "running"
   },
   {
@@ -77,17 +88,6 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-03T18:20:21+09:00",
    "message_count": 323,
-   "status": "completed"
-  },
-  {
-   "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Eleonaモニター状況報告.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T07:06:44+09:00",
-   "last_activity_at": "2026-12-03T18:15:29+09:00",
-   "message_count": 462,
    "status": "completed"
   },
   {
