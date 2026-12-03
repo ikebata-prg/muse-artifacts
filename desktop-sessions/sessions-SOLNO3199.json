@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T19:58:57+09:00",
+ "generated_at": "2026-12-03T20:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T14:41:52+09:00",
+   "last_activity_at": "2026-12-03T20:03:54+09:00",
+   "message_count": 1119,
+   "status": "running"
+  },
+  {
+   "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Eleonaモニター状況報告.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T07:06:44+09:00",
+   "last_activity_at": "2026-12-03T20:03:33+09:00",
+   "message_count": 490,
+   "status": "running"
+  },
   {
    "id": "claude:45e335ff-9d45-40bd-8c18-52ec359b6b54",
    "agent": "claude",
@@ -25,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T19:57:19+09:00",
-   "message_count": 1083,
-   "status": "running"
-  },
-  {
    "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
    "agent": "claude",
    "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_セキュリティ専門組織検討.md",
@@ -55,7 +66,7 @@
    "started_at": "2026-12-03T09:22:17+09:00",
    "last_activity_at": "2026-12-03T19:53:54+09:00",
    "message_count": 1060,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:5d120815-4653-40df-bd07-244d36bd8e83",
@@ -77,17 +88,6 @@
    "started_at": "2026-12-01T00:10:50+09:00",
    "last_activity_at": "2026-12-03T19:11:06+09:00",
    "message_count": 476,
-   "status": "completed"
-  },
-  {
-   "id": "claude:4900c600-e828-487b-b125-68cc0466e6de",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261202_Eleonaモニター状況報告.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T07:06:44+09:00",
-   "last_activity_at": "2026-12-03T19:07:01+09:00",
-   "message_count": 490,
    "status": "completed"
   },
   {
