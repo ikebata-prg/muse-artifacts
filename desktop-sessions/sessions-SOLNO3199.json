@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T20:43:57+09:00",
+ "generated_at": "2026-12-03T20:48:57+09:00",
  "sessions": [
+  {
+   "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_セキュリティ専門組織検討.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T09:20:58+09:00",
+   "last_activity_at": "2026-12-03T20:46:00+09:00",
+   "message_count": 578,
+   "status": "running"
+  },
   {
    "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
    "agent": "claude",
@@ -44,7 +55,7 @@
    "started_at": "2026-12-03T09:22:17+09:00",
    "last_activity_at": "2026-12-03T20:37:51+09:00",
    "message_count": 1060,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:c1bfe81c-4afa-4a5b-94ba-04e5de63e4e8",
@@ -66,17 +77,6 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-03T20:20:21+09:00",
    "message_count": 323,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8ed92e9f-1f55-490f-b311-cd666a1bfc1a",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261201_セキュリティ専門組織検討.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T09:20:58+09:00",
-   "last_activity_at": "2026-12-03T20:17:49+09:00",
-   "message_count": 550,
    "status": "completed"
   },
   {
