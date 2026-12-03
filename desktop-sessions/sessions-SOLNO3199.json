@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T14:08:57+09:00",
+ "generated_at": "2026-12-03T14:13:57+09:00",
  "sessions": [
   {
-   "id": "claude:bd4b6a5a-1b6b-48f5-a3da-69711b708ebe",
+   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
    "agent": "claude",
-   "title": "@0_Inbox/20261203_handoff_TV70説明資料の多言語化.md を読んで、0章から続けて",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T12:36:32+09:00",
-   "last_activity_at": "2026-12-03T14:08:50+09:00",
-   "message_count": 199,
+   "started_at": "2026-12-01T00:10:50+09:00",
+   "last_activity_at": "2026-12-03T14:11:06+09:00",
+   "message_count": 476,
    "status": "running"
   },
   {
@@ -20,8 +20,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T09:21:56+09:00",
-   "last_activity_at": "2026-12-03T14:08:46+09:00",
-   "message_count": 963,
+   "last_activity_at": "2026-12-03T14:09:23+09:00",
+   "message_count": 975,
+   "status": "running"
+  },
+  {
+   "id": "claude:bd4b6a5a-1b6b-48f5-a3da-69711b708ebe",
+   "agent": "claude",
+   "title": "@0_Inbox/20261203_handoff_TV70説明資料の多言語化.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-03T12:36:32+09:00",
+   "last_activity_at": "2026-12-03T14:08:50+09:00",
+   "message_count": 199,
    "status": "running"
   },
   {
@@ -55,17 +66,6 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-03T13:20:21+09:00",
    "message_count": 323,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T00:10:50+09:00",
-   "last_activity_at": "2026-12-03T13:11:06+09:00",
-   "message_count": 476,
    "status": "completed"
   },
   {
