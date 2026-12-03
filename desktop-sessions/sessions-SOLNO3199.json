@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-03T19:08:57+09:00",
+ "generated_at": "2026-12-03T19:13:57+09:00",
  "sessions": [
   {
    "id": "claude:fbc232ce-f73f-487c-8d58-c54565aba670",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-03T14:41:52+09:00",
-   "last_activity_at": "2026-12-03T19:08:28+09:00",
-   "message_count": 689,
+   "last_activity_at": "2026-12-03T19:13:53+09:00",
+   "message_count": 739,
+   "status": "running"
+  },
+  {
+   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-01T00:10:50+09:00",
+   "last_activity_at": "2026-12-03T19:11:06+09:00",
+   "message_count": 476,
    "status": "running"
   },
   {
@@ -88,17 +99,6 @@
    "started_at": "2026-12-02T23:01:52+09:00",
    "last_activity_at": "2026-12-03T18:20:21+09:00",
    "message_count": 323,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79c8ae1f-a3a3-42bf-8d5d-66d1c20c3eda",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261130_Miggy企画書レビュー.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T00:10:50+09:00",
-   "last_activity_at": "2026-12-03T18:11:06+09:00",
-   "message_count": 476,
    "status": "completed"
   },
   {
