@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-04T10:28:57+09:00",
+ "generated_at": "2026-12-04T10:33:57+09:00",
  "sessions": [
+  {
+   "id": "claude:35f0af2f-45b9-4f54-ab05-e176a4aa0eb3",
+   "agent": "claude",
+   "title": "E:\\01_方針・戦略\\02_自部門方針\\FY2027\\03_予算\\ 企画戦略本部の各部門から出てきた来期の予算申請です。今からチェックしますが、バラバラなので",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-04T10:31:51+09:00",
+   "last_activity_at": "2026-12-04T10:32:56+09:00",
+   "message_count": 70,
+   "status": "running"
+  },
   {
    "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-12-01T09:23:43+09:00",
    "last_activity_at": "2026-12-01T17:12:35+09:00",
    "message_count": 614,
-   "status": "completed"
-  },
-  {
-   "id": "claude:da3638bf-537f-4b92-a4e0-2fd8092134d5",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261201_USEN打ち合わせ_202612011650",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T16:51:06+09:00",
-   "last_activity_at": "2026-12-01T17:02:03+09:00",
-   "message_count": 12,
    "status": "completed"
   },
   {
