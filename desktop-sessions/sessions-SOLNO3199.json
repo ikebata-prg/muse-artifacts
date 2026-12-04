@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-04T11:48:57+09:00",
+ "generated_at": "2026-12-04T11:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
+   "agent": "claude",
+   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-04T09:03:10+09:00",
+   "last_activity_at": "2026-12-04T11:49:07+09:00",
+   "message_count": 701,
+   "status": "running"
+  },
   {
    "id": "claude:82b8123d-9257-4950-ab96-c0a876648571",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-04T09:00:42+09:00",
    "last_activity_at": "2026-12-04T11:44:22+09:00",
    "message_count": 380,
-   "status": "running"
-  },
-  {
-   "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
-   "agent": "claude",
-   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-04T09:03:10+09:00",
-   "last_activity_at": "2026-12-04T11:41:12+09:00",
-   "message_count": 690,
    "status": "running"
   },
   {
