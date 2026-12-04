@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-04T21:18:57+09:00",
+ "generated_at": "2026-12-04T21:23:57+09:00",
  "sessions": [
-  {
-   "id": "claude:b02ae216-2756-4d28-83e2-55eaf0881e8b",
-   "agent": "claude",
-   "title": "[@会議運営自動化_AIレコーダー候補.md](file:///C:/Users/0001375/Downloads/会議運営自動化_AIレコーダー候補.md)",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-04T20:59:57+09:00",
-   "last_activity_at": "2026-12-04T21:17:51+09:00",
-   "message_count": 165,
-   "status": "running"
-  },
   {
    "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
    "agent": "claude",
@@ -20,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-04T09:03:10+09:00",
-   "last_activity_at": "2026-12-04T21:16:26+09:00",
-   "message_count": 1965,
+   "last_activity_at": "2026-12-04T21:21:34+09:00",
+   "message_count": 2006,
+   "status": "running"
+  },
+  {
+   "id": "claude:b02ae216-2756-4d28-83e2-55eaf0881e8b",
+   "agent": "claude",
+   "title": "[@会議運営自動化_AIレコーダー候補.md](file:///C:/Users/0001375/Downloads/会議運営自動化_AIレコーダー候補.md)",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-04T20:59:57+09:00",
+   "last_activity_at": "2026-12-04T21:21:12+09:00",
+   "message_count": 175,
    "status": "running"
   },
   {
