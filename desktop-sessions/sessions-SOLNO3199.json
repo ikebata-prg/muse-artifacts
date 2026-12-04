@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-04T21:43:57+09:00",
+ "generated_at": "2026-12-04T21:48:57+09:00",
  "sessions": [
   {
-   "id": "claude:35f0af2f-45b9-4f54-ab05-e176a4aa0eb3",
+   "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
    "agent": "claude",
-   "title": "E:\\01_方針・戦略\\02_自部門方針\\FY2027\\03_予算\\ 企画戦略本部の各部門から出てきた来期の予算申請です。今からチェックしますが、バラバラなので",
+   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-04T10:31:51+09:00",
-   "last_activity_at": "2026-12-04T21:43:55+09:00",
-   "message_count": 283,
+   "started_at": "2026-12-04T09:03:10+09:00",
+   "last_activity_at": "2026-12-04T21:48:16+09:00",
+   "message_count": 2034,
    "status": "running"
   },
   {
@@ -20,20 +20,20 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-04T20:59:57+09:00",
-   "last_activity_at": "2026-12-04T21:41:39+09:00",
-   "message_count": 283,
+   "last_activity_at": "2026-12-04T21:47:16+09:00",
+   "message_count": 329,
    "status": "running"
   },
   {
-   "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
+   "id": "claude:35f0af2f-45b9-4f54-ab05-e176a4aa0eb3",
    "agent": "claude",
-   "title": "[@20261124_handoff_日程調整Webアプリ段階C以降.md](file:///C:/Users/0001375/Documents/Obsidi",
+   "title": "E:\\01_方針・戦略\\02_自部門方針\\FY2027\\03_予算\\ 企画戦略本部の各部門から出てきた来期の予算申請です。今からチェックしますが、バラバラなので",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-04T09:03:10+09:00",
-   "last_activity_at": "2026-12-04T21:21:34+09:00",
-   "message_count": 2006,
-   "status": "completed"
+   "started_at": "2026-12-04T10:31:51+09:00",
+   "last_activity_at": "2026-12-04T21:44:22+09:00",
+   "message_count": 305,
+   "status": "running"
   },
   {
    "id": "claude:82b8123d-9257-4950-ab96-c0a876648571",
