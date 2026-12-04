@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-05T06:58:57+09:00",
+ "generated_at": "2026-12-05T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:146a6a67-f729-49ca-8037-6dde431ec8b8",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-05 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-05T07:01:00+09:00",
+   "last_activity_at": "2026-12-05T07:03:51+09:00",
+   "message_count": 96,
+   "status": "running"
+  },
   {
    "id": "claude:b02ae216-2756-4d28-83e2-55eaf0881e8b",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-12-01T11:16:17+09:00",
    "last_activity_at": "2026-12-01T20:02:45+09:00",
    "message_count": 923,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5c9833af-2bfd-4d6b-9d9c-1db975f0001f",
-   "agent": "claude",
-   "title": "てすと",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T19:41:42+09:00",
-   "last_activity_at": "2026-12-01T20:01:46+09:00",
-   "message_count": 64,
    "status": "completed"
   },
   {
