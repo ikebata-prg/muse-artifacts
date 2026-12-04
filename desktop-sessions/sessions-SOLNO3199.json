@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-04T17:13:58+09:00",
+ "generated_at": "2026-12-04T17:18:57+09:00",
  "sessions": [
+  {
+   "id": "claude:94dffea0-cf52-43b8-9a41-39c568f5bbde",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-04T17:18:36+09:00",
+   "last_activity_at": "2026-12-04T17:18:58+09:00",
+   "message_count": 4,
+   "status": "running"
+  },
   {
    "id": "claude:104002c8-171c-45dc-aded-8b5c5bd3c4e1",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-11-29T16:22:31+09:00",
    "last_activity_at": "2026-12-01T17:31:17+09:00",
    "message_count": 1279,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6dcc0163-0ba4-4676-b39c-39ae43a864cf",
-   "agent": "claude",
-   "title": "\\\\sfl1\\share\\管理本部-MBA\\4-情シス部-MBA-100GB\\59_生成AI\\●池端常務案件\\検証環境\\使用トークン\\ 10/22以降の社内AI",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T09:23:43+09:00",
-   "last_activity_at": "2026-12-01T17:12:35+09:00",
-   "message_count": 614,
    "status": "completed"
   },
   {
