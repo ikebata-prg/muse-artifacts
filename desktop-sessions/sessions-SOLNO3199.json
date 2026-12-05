@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-05T21:58:57+09:00",
+ "generated_at": "2026-12-05T22:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:ea703197-34cc-493f-9c77-ecde7533b2b2",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-05T22:01:57+09:00",
+   "last_activity_at": "2026-12-05T22:03:16+09:00",
+   "message_count": 78,
+   "status": "running"
+  },
   {
    "id": "claude:146a6a67-f729-49ca-8037-6dde431ec8b8",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-12-01T17:31:27+09:00",
    "last_activity_at": "2026-12-01T20:04:20+09:00",
    "message_count": 294,
-   "status": "completed"
-  },
-  {
-   "id": "claude:25ff9d33-287e-497a-8f1d-f57caba4ac59",
-   "agent": "claude",
-   "title": "引き継ぎ文書：0_Inbox/20261201_handoff_WG説明資料トークン消費.md（本文 4,461 字） 決定メモ：4 件を追記（0_Inbox/",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T11:16:17+09:00",
-   "last_activity_at": "2026-12-01T20:02:45+09:00",
-   "message_count": 923,
    "status": "completed"
   },
   {
