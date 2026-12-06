@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-06T23:23:57+09:00",
+ "generated_at": "2026-12-06T23:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:e4044bfa-fa45-44fb-aa1f-49f3ce443413",
+   "agent": "claude",
+   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-06T22:51:17+09:00",
+   "last_activity_at": "2026-12-06T23:26:31+09:00",
+   "message_count": 454,
+   "status": "running"
+  },
   {
    "id": "claude:1197133c-c149-403a-8575-5cf580de2b11",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-06T21:38:23+09:00",
-   "last_activity_at": "2026-12-06T23:23:47+09:00",
-   "message_count": 801,
+   "last_activity_at": "2026-12-06T23:24:40+09:00",
+   "message_count": 818,
    "status": "running"
   },
   {
@@ -22,17 +33,6 @@
    "started_at": "2026-12-06T18:49:53+09:00",
    "last_activity_at": "2026-12-06T23:13:52+09:00",
    "message_count": 1457,
-   "status": "completed"
-  },
-  {
-   "id": "claude:e4044bfa-fa45-44fb-aa1f-49f3ce443413",
-   "agent": "claude",
-   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-06T22:51:17+09:00",
-   "last_activity_at": "2026-12-06T23:07:31+09:00",
-   "message_count": 431,
    "status": "completed"
   },
   {
