@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-07T01:43:57+09:00",
+ "generated_at": "2026-12-07T01:48:57+09:00",
  "sessions": [
   {
    "id": "claude:2e2c5409-d89f-48e4-b0e5-3a7aa5739914",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-07T00:41:29+09:00",
-   "last_activity_at": "2026-12-07T01:39:21+09:00",
-   "message_count": 622,
+   "last_activity_at": "2026-12-07T01:48:49+09:00",
+   "message_count": 730,
+   "status": "running"
+  },
+  {
+   "id": "claude:ea703197-34cc-493f-9c77-ecde7533b2b2",
+   "agent": "claude",
+   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-05T22:01:57+09:00",
+   "last_activity_at": "2026-12-07T01:47:20+09:00",
+   "message_count": 583,
    "status": "running"
   },
   {
@@ -22,7 +33,7 @@
    "started_at": "2026-12-07T01:15:28+09:00",
    "last_activity_at": "2026-12-07T01:34:03+09:00",
    "message_count": 350,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:6c1668bb-e19d-4210-9ac5-01ba30103079",
@@ -33,17 +44,6 @@
    "started_at": "2026-12-06T20:18:38+09:00",
    "last_activity_at": "2026-12-07T01:15:20+09:00",
    "message_count": 934,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ea703197-34cc-493f-9c77-ecde7533b2b2",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-05T22:01:57+09:00",
-   "last_activity_at": "2026-12-07T01:15:07+09:00",
-   "message_count": 581,
    "status": "completed"
   },
   {
