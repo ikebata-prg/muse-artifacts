@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-07T06:58:58+09:00",
+ "generated_at": "2026-12-07T07:03:58+09:00",
  "sessions": [
+  {
+   "id": "claude:c05c5de9-2ca5-47bc-96d8-01204caeda5c",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-07 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-07T07:01:08+09:00",
+   "last_activity_at": "2026-12-07T07:01:42+09:00",
+   "message_count": 97,
+   "status": "running"
+  },
   {
    "id": "claude:2e2c5409-d89f-48e4-b0e5-3a7aa5739914",
    "agent": "claude",
@@ -572,17 +583,6 @@
    "started_at": "2026-12-02T23:12:52+09:00",
    "last_activity_at": "2026-12-02T23:28:48+09:00",
    "message_count": 137,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1541d0da-1e39-457d-a10d-5c0f95355130",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261202_Chimaki打ち合わせ_202612022",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T23:06:15+09:00",
-   "last_activity_at": "2026-12-02T23:17:04+09:00",
-   "message_count": 14,
    "status": "completed"
   },
   {
