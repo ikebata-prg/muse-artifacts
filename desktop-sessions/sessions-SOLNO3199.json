@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-06T19:58:57+09:00",
+ "generated_at": "2026-12-06T20:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:0c202130-f7f4-43c7-9541-7b1808e3e670",
+   "agent": "claude",
+   "title": "対象週ラベルは 2026-W49-1130 です。 週開始日（月曜）は 2026-11-30、週終了日（日曜）は 2026-12-06 です。 対象週7日分の日",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-06T20:00:16+09:00",
+   "last_activity_at": "2026-12-06T20:03:31+09:00",
+   "message_count": 182,
+   "status": "running"
+  },
   {
    "id": "claude:63ec215a-0885-4ee8-a2f2-780b05515deb",
    "agent": "claude",
@@ -583,17 +594,6 @@
    "started_at": "2026-12-02T07:00:44+09:00",
    "last_activity_at": "2026-12-02T07:04:14+09:00",
    "message_count": 149,
-   "status": "completed"
-  },
-  {
-   "id": "claude:bc798ff9-96f6-4150-a5cb-c18900279949",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-01T12:17:20+09:00",
-   "last_activity_at": "2026-12-01T20:24:22+09:00",
-   "message_count": 851,
    "status": "completed"
   },
   {
