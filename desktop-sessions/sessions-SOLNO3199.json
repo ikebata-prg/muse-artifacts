@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-06T21:58:57+09:00",
+ "generated_at": "2026-12-06T22:03:57+09:00",
  "sessions": [
   {
    "id": "claude:1197133c-c149-403a-8575-5cf580de2b11",
@@ -9,8 +9,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-06T21:38:23+09:00",
-   "last_activity_at": "2026-12-06T21:58:57+09:00",
-   "message_count": 435,
+   "last_activity_at": "2026-12-06T21:59:53+09:00",
+   "message_count": 469,
    "status": "running"
   },
   {
@@ -22,7 +22,7 @@
    "started_at": "2026-12-06T18:49:53+09:00",
    "last_activity_at": "2026-12-06T21:49:32+09:00",
    "message_count": 1367,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:6c1668bb-e19d-4210-9ac5-01ba30103079",
