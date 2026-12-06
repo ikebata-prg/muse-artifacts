@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-06T22:13:57+09:00",
+ "generated_at": "2026-12-06T22:18:57+09:00",
  "sessions": [
+  {
+   "id": "claude:38c92703-bb9a-4d2d-b827-441fbd5fd5d7",
+   "agent": "claude",
+   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-06T18:49:53+09:00",
+   "last_activity_at": "2026-12-06T22:18:49+09:00",
+   "message_count": 1428,
+   "status": "running"
+  },
   {
    "id": "claude:1197133c-c149-403a-8575-5cf580de2b11",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-06T21:38:23+09:00",
    "last_activity_at": "2026-12-06T21:59:53+09:00",
    "message_count": 469,
-   "status": "completed"
-  },
-  {
-   "id": "claude:38c92703-bb9a-4d2d-b827-441fbd5fd5d7",
-   "agent": "claude",
-   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-06T18:49:53+09:00",
-   "last_activity_at": "2026-12-06T21:49:32+09:00",
-   "message_count": 1367,
    "status": "completed"
   },
   {
