@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-06T22:48:57+09:00",
+ "generated_at": "2026-12-06T22:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:e4044bfa-fa45-44fb-aa1f-49f3ce443413",
+   "agent": "claude",
+   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-06T22:51:17+09:00",
+   "last_activity_at": "2026-12-06T22:53:31+09:00",
+   "message_count": 162,
+   "status": "running"
+  },
+  {
+   "id": "claude:1197133c-c149-403a-8575-5cf580de2b11",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-06T21:38:23+09:00",
+   "last_activity_at": "2026-12-06T22:52:02+09:00",
+   "message_count": 573,
+   "status": "running"
+  },
   {
    "id": "claude:6c1668bb-e19d-4210-9ac5-01ba30103079",
    "agent": "claude",
@@ -11,17 +33,6 @@
    "started_at": "2026-12-06T20:18:38+09:00",
    "last_activity_at": "2026-12-06T22:32:54+09:00",
    "message_count": 933,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1197133c-c149-403a-8575-5cf580de2b11",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-06T21:38:23+09:00",
-   "last_activity_at": "2026-12-06T22:22:20+09:00",
-   "message_count": 507,
    "status": "completed"
   },
   {
@@ -583,17 +594,6 @@
    "started_at": "2026-12-02T10:37:09+09:00",
    "last_activity_at": "2026-12-02T10:59:19+09:00",
    "message_count": 232,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c9651a62-d508-4f1a-81c4-17a86f4d3d96",
-   "agent": "claude",
-   "title": "デイリーノートのタスクをPlannerに統一したいと思っている。どのように進めるか計画して。 <linked_content path=\"9_DailyNote",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-11-30T14:25:47+09:00",
-   "last_activity_at": "2026-12-02T10:03:21+09:00",
-   "message_count": 222,
    "status": "completed"
   },
   {
