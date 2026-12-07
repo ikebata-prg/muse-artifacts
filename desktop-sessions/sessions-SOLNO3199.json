@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-08T00:23:57+09:00",
+ "generated_at": "2026-12-08T00:28:57+09:00",
  "sessions": [
   {
    "id": "claude:d678be76-2909-451f-9ac7-a845fcfeed0a",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261204_Rewloola打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-08T00:13:35+09:00",
-   "last_activity_at": "2026-12-08T00:22:38+09:00",
-   "message_count": 10,
+   "last_activity_at": "2026-12-08T00:25:11+09:00",
+   "message_count": 19,
    "status": "running"
   },
   {
