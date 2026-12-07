@@ -1,7 +1,40 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-08T07:08:57+09:00",
+ "generated_at": "2026-12-08T07:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-07T12:21:01+09:00",
+   "last_activity_at": "2026-12-08T07:13:56+09:00",
+   "message_count": 2893,
+   "status": "running"
+  },
+  {
+   "id": "claude:4df6337a-d79b-47a3-9e09-765066f6b919",
+   "agent": "claude",
+   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-08T07:11:14+09:00",
+   "last_activity_at": "2026-12-08T07:12:07+09:00",
+   "message_count": 131,
+   "status": "running"
+  },
+  {
+   "id": "claude:620246ba-c218-4aae-b00f-5e722f9bb0f7",
+   "agent": "claude",
+   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-07T22:27:43+09:00",
+   "last_activity_at": "2026-12-08T07:10:56+09:00",
+   "message_count": 1268,
+   "status": "running"
+  },
   {
    "id": "claude:e0b9aaaa-f8d8-44ae-add7-114abb02c11d",
    "agent": "claude",
@@ -12,28 +45,6 @@
    "last_activity_at": "2026-12-08T07:05:50+09:00",
    "message_count": 149,
    "status": "running"
-  },
-  {
-   "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-07T12:21:01+09:00",
-   "last_activity_at": "2026-12-08T01:16:45+09:00",
-   "message_count": 2774,
-   "status": "completed"
-  },
-  {
-   "id": "claude:620246ba-c218-4aae-b00f-5e722f9bb0f7",
-   "agent": "claude",
-   "title": "@0_Inbox/20261206_handoff_会議運営自動化後工程の要件整理.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-07T22:27:43+09:00",
-   "last_activity_at": "2026-12-08T01:14:51+09:00",
-   "message_count": 1176,
-   "status": "completed"
   },
   {
    "id": "claude:d678be76-2909-451f-9ac7-a845fcfeed0a",
@@ -572,17 +583,6 @@
    "started_at": "2026-12-01T19:47:05+09:00",
    "last_activity_at": "2026-12-03T12:36:20+09:00",
    "message_count": 387,
-   "status": "completed"
-  },
-  {
-   "id": "claude:cc303155-efd3-4e99-a7ea-139b9d10c615",
-   "agent": "claude",
-   "title": "Zedのレイアウトで現状は左ペインにファイルツリー右ペインにACPの履歴一覧左側にファイル、右にACPという形にしている。デスクトップPCのディスプレイはスーパ",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-03T09:08:44+09:00",
-   "last_activity_at": "2026-12-03T10:45:24+09:00",
-   "message_count": 233,
    "status": "completed"
   },
   {
