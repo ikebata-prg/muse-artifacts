@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-08T06:58:57+09:00",
+ "generated_at": "2026-12-08T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:e0b9aaaa-f8d8-44ae-add7-114abb02c11d",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-08 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-08T07:01:09+09:00",
+   "last_activity_at": "2026-12-08T07:02:30+09:00",
+   "message_count": 114,
+   "status": "running"
+  },
   {
    "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
    "agent": "claude",
@@ -572,17 +583,6 @@
    "started_at": "2026-12-03T09:08:44+09:00",
    "last_activity_at": "2026-12-03T10:45:24+09:00",
    "message_count": 233,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c43bf539-1c4d-4549-b2ca-9a2d4f939213",
-   "agent": "claude",
-   "title": "@0_Inbox/20261124_handoff_日程調整Webアプリ段階C以降.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-02T21:09:31+09:00",
-   "last_activity_at": "2026-12-03T10:05:52+09:00",
-   "message_count": 733,
    "status": "completed"
   },
   {
