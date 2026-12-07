@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-07T17:53:57+09:00",
+ "generated_at": "2026-12-07T17:58:57+09:00",
  "sessions": [
   {
-   "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
+   "id": "claude:c9053623-690b-42e8-a9ae-b376c01e1636",
    "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "title": "日程調整アプリのテストで全員回答済みを待っていたテストで回答が揃った。 通知のメールはちゃんと届いている。 あとの残件は",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-07T12:21:01+09:00",
-   "last_activity_at": "2026-12-07T17:53:50+09:00",
-   "message_count": 1003,
+   "started_at": "2026-12-07T17:38:35+09:00",
+   "last_activity_at": "2026-12-07T17:58:27+09:00",
+   "message_count": 167,
    "status": "running"
   },
   {
@@ -20,20 +20,20 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-07T12:22:31+09:00",
-   "last_activity_at": "2026-12-07T17:53:17+09:00",
-   "message_count": 1732,
+   "last_activity_at": "2026-12-07T17:58:02+09:00",
+   "message_count": 1783,
    "status": "running"
   },
   {
-   "id": "claude:c9053623-690b-42e8-a9ae-b376c01e1636",
+   "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
    "agent": "claude",
-   "title": "日程調整アプリのテストで全員回答済みを待っていたテストで回答が揃った。 通知のメールはちゃんと届いている。 あとの残件は",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-07T17:38:35+09:00",
-   "last_activity_at": "2026-12-07T17:39:02+09:00",
-   "message_count": 75,
-   "status": "completed"
+   "started_at": "2026-12-07T12:21:01+09:00",
+   "last_activity_at": "2026-12-07T17:56:40+09:00",
+   "message_count": 1048,
+   "status": "running"
   },
   {
    "id": "claude:e3f64409-302b-4f75-975b-ff447226b5fb",
