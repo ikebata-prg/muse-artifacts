@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-08T13:03:57+09:00",
+ "generated_at": "2026-12-08T13:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
+   "agent": "claude",
+   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-07T12:21:01+09:00",
+   "last_activity_at": "2026-12-08T13:07:27+09:00",
+   "message_count": 4363,
+   "status": "running"
+  },
+  {
+   "id": "claude:8f128af8-7250-43cd-843e-42f32dce0565",
+   "agent": "claude",
+   "title": "E:\\a.Apps\\20_議事録Web\\docs\\日程調整アプリ連携API.md を読んで実装して。",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-08T10:22:02+09:00",
+   "last_activity_at": "2026-12-08T13:06:10+09:00",
+   "message_count": 151,
+   "status": "running"
+  },
   {
    "id": "claude:d2a78678-574c-4660-bc80-0173bc87d526",
    "agent": "claude",
@@ -11,28 +33,6 @@
    "started_at": "2026-12-08T10:53:55+09:00",
    "last_activity_at": "2026-12-08T12:56:54+09:00",
    "message_count": 1458,
-   "status": "running"
-  },
-  {
-   "id": "claude:dddef3b3-25b2-4c59-b610-f672f41bdd14",
-   "agent": "claude",
-   "title": "@0_Inbox/20261201_handoff_展示会情報提供アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-07T12:21:01+09:00",
-   "last_activity_at": "2026-12-08T12:08:53+09:00",
-   "message_count": 4155,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8f128af8-7250-43cd-843e-42f32dce0565",
-   "agent": "claude",
-   "title": "E:\\a.Apps\\20_議事録Web\\docs\\日程調整アプリ連携API.md を読んで実装して。",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-08T10:22:02+09:00",
-   "last_activity_at": "2026-12-08T12:01:01+09:00",
-   "message_count": 124,
    "status": "completed"
   },
   {
