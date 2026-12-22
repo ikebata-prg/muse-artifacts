@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-22T16:48:57+09:00",
+ "generated_at": "2026-12-22T16:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:cadd2e17-ac97-4157-b27e-f9f3abdf89f9",
+   "agent": "claude",
+   "title": "Windows formsde",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-22T16:52:39+09:00",
+   "last_activity_at": "2026-12-22T16:53:54+09:00",
+   "message_count": 49,
+   "status": "running"
+  },
   {
    "id": "claude:c8dbdb96-868a-4af7-a0fb-18943e9b13e8",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-22T16:14:40+09:00",
-   "last_activity_at": "2026-12-22T16:46:33+09:00",
-   "message_count": 277,
+   "last_activity_at": "2026-12-22T16:51:33+09:00",
+   "message_count": 298,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-15T23:45:10+09:00",
    "last_activity_at": "2026-12-16T11:55:21+09:00",
    "message_count": 508,
-   "status": "completed"
-  },
-  {
-   "id": "claude:0a82bf14-48a4-4a68-bf0a-910b10652b0d",
-   "agent": "claude",
-   "title": "明日の非エンジニア向けAI活用WG_14_横山発表の本人からの事前報告 横山 正太朗（知的財産課） （16:18） お疲れさまです。 明日のWGでの発表に先立ち",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-14T16:21:35+09:00",
-   "last_activity_at": "2026-12-16T11:55:21+09:00",
-   "message_count": 232,
    "status": "completed"
   },
   {
