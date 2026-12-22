@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-22T11:13:58+09:00",
+ "generated_at": "2026-12-22T11:18:58+09:00",
  "sessions": [
+  {
+   "id": "claude:584b0a96-7282-4615-8f0d-7ffd63b88613",
+   "agent": "claude",
+   "title": "本部間の課題共有と取り組みの進捗報告 を目的として毎月定例で行われる本部長会議の（Meetly Scribe用の）プロジェクトカードの元ネタを作りたい。",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-22T11:18:33+09:00",
+   "last_activity_at": "2026-12-22T11:18:55+09:00",
+   "message_count": 103,
+   "status": "running"
+  },
   {
    "id": "claude:d31580ca-7cff-4911-9dba-9510d3f8e5da",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-22T10:09:55+09:00",
-   "last_activity_at": "2026-12-22T11:13:45+09:00",
-   "message_count": 381,
+   "last_activity_at": "2026-12-22T11:14:21+09:00",
+   "message_count": 406,
    "status": "running"
   },
   {
@@ -561,17 +572,6 @@
    "started_at": "2026-12-15T19:31:38+09:00",
    "last_activity_at": "2026-12-15T19:41:20+09:00",
    "message_count": 14,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6f49c51e-2cc8-4d6c-b190-b5896f570601",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261215_TVN2027予算打ち合わせ_2026121",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-15T19:20:48+09:00",
-   "last_activity_at": "2026-12-15T19:30:25+09:00",
-   "message_count": 15,
    "status": "completed"
   },
   {
