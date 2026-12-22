@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-22T17:48:57+09:00",
+ "generated_at": "2026-12-22T17:53:57+09:00",
  "sessions": [
   {
    "id": "claude:da2351ab-0e25-4267-9d2b-8826fae0cf5e",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261222_HD経営会議_20261222173853.",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-22T17:39:00+09:00",
-   "last_activity_at": "2026-12-22T17:47:58+09:00",
-   "message_count": 7,
+   "last_activity_at": "2026-12-22T17:49:43+09:00",
+   "message_count": 15,
    "status": "running"
   },
   {
@@ -22,7 +22,7 @@
    "started_at": "2026-12-22T16:14:40+09:00",
    "last_activity_at": "2026-12-22T17:39:51+09:00",
    "message_count": 708,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:cadd2e17-ac97-4157-b27e-f9f3abdf89f9",
