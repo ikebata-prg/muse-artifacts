@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-23T06:58:57+09:00",
+ "generated_at": "2026-12-23T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:b6f1741d-0e1a-4044-a87f-328dad42237a",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-23 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-23T07:00:36+09:00",
+   "last_activity_at": "2026-12-23T07:01:04+09:00",
+   "message_count": 104,
+   "status": "running"
+  },
   {
    "id": "claude:c8dbdb96-868a-4af7-a0fb-18943e9b13e8",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-15T20:55:07+09:00",
    "last_activity_at": "2026-12-16T11:55:21+09:00",
    "message_count": 433,
-   "status": "completed"
-  },
-  {
-   "id": "claude:737db887-981c-4031-872d-8ca0695282eb",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261215_TVN2027予算打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-15T21:48:04+09:00",
-   "last_activity_at": "2026-12-16T11:55:21+09:00",
-   "message_count": 538,
    "status": "completed"
   },
   {
