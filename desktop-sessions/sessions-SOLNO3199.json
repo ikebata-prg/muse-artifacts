@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-22T17:38:57+09:00",
+ "generated_at": "2026-12-22T17:43:57+09:00",
  "sessions": [
+  {
+   "id": "claude:da2351ab-0e25-4267-9d2b-8826fae0cf5e",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-22T17:39:00+09:00",
+   "last_activity_at": "2026-12-22T17:40:48+09:00",
+   "message_count": 5,
+   "status": "running"
+  },
   {
    "id": "claude:c8dbdb96-868a-4af7-a0fb-18943e9b13e8",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-22T16:14:40+09:00",
-   "last_activity_at": "2026-12-22T17:38:54+09:00",
-   "message_count": 679,
+   "last_activity_at": "2026-12-22T17:39:51+09:00",
+   "message_count": 708,
    "status": "running"
   },
   {
@@ -22,7 +33,7 @@
    "started_at": "2026-12-22T16:52:39+09:00",
    "last_activity_at": "2026-12-22T17:32:25+09:00",
    "message_count": 79,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:c9a7f75c-344d-439f-be04-72382125ab21",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-15T21:48:04+09:00",
    "last_activity_at": "2026-12-16T11:55:21+09:00",
    "message_count": 538,
-   "status": "completed"
-  },
-  {
-   "id": "claude:74ad3359-a333-4630-9604-a4703fd565f4",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261215_非エンジニア向けAI活用WG_14_横山発表.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-15T23:45:10+09:00",
-   "last_activity_at": "2026-12-16T11:55:21+09:00",
-   "message_count": 508,
    "status": "completed"
   },
   {
