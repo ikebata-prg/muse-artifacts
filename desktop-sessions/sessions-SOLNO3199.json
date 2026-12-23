@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-23T10:33:57+09:00",
+ "generated_at": "2026-12-23T10:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:4ee8ea55-e235-4e81-bbfe-e5b472321941",
+   "agent": "claude",
+   "title": "https://ui.shadcn.com https://github.com/shadcn-ui/ui 日程調整アプリと議事録アプリを上記のデザインを使って",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-23T08:54:00+09:00",
+   "last_activity_at": "2026-12-23T10:37:03+09:00",
+   "message_count": 420,
+   "status": "running"
+  },
   {
    "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-23T10:10:56+09:00",
    "last_activity_at": "2026-12-23T10:17:47+09:00",
    "message_count": 21,
-   "status": "completed"
-  },
-  {
-   "id": "claude:4ee8ea55-e235-4e81-bbfe-e5b472321941",
-   "agent": "claude",
-   "title": "https://ui.shadcn.com https://github.com/shadcn-ui/ui 日程調整アプリと議事録アプリを上記のデザインを使って",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T08:54:00+09:00",
-   "last_activity_at": "2026-12-23T09:42:26+09:00",
-   "message_count": 392,
    "status": "completed"
   },
   {
