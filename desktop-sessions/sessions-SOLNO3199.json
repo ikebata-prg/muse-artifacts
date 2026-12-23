@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-23T13:38:57+09:00",
+ "generated_at": "2026-12-23T13:43:57+09:00",
  "sessions": [
-  {
-   "id": "claude:4ee8ea55-e235-4e81-bbfe-e5b472321941",
-   "agent": "claude",
-   "title": "https://ui.shadcn.com https://github.com/shadcn-ui/ui 日程調整アプリと議事録アプリを上記のデザインを使って",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T08:54:00+09:00",
-   "last_activity_at": "2026-12-23T13:38:23+09:00",
-   "message_count": 730,
-   "status": "running"
-  },
   {
    "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
    "agent": "claude",
@@ -20,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-23T13:30:22+09:00",
-   "last_activity_at": "2026-12-23T13:35:09+09:00",
-   "message_count": 120,
+   "last_activity_at": "2026-12-23T13:43:53+09:00",
+   "message_count": 189,
+   "status": "running"
+  },
+  {
+   "id": "claude:4ee8ea55-e235-4e81-bbfe-e5b472321941",
+   "agent": "claude",
+   "title": "https://ui.shadcn.com https://github.com/shadcn-ui/ui 日程調整アプリと議事録アプリを上記のデザインを使って",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-23T08:54:00+09:00",
+   "last_activity_at": "2026-12-23T13:41:42+09:00",
+   "message_count": 765,
+   "status": "running"
+  },
+  {
+   "id": "claude:c8dbdb96-868a-4af7-a0fb-18943e9b13e8",
+   "agent": "claude",
+   "title": "[@20261222_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_c9a7f75c.md](fi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-22T16:14:40+09:00",
+   "last_activity_at": "2026-12-23T13:39:21+09:00",
+   "message_count": 1906,
    "status": "running"
   },
   {
@@ -33,17 +44,6 @@
    "started_at": "2026-12-23T10:10:56+09:00",
    "last_activity_at": "2026-12-23T10:17:47+09:00",
    "message_count": 21,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c8dbdb96-868a-4af7-a0fb-18943e9b13e8",
-   "agent": "claude",
-   "title": "[@20261222_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_c9a7f75c.md](fi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T16:14:40+09:00",
-   "last_activity_at": "2026-12-23T09:24:00+09:00",
-   "message_count": 1903,
    "status": "completed"
   },
   {
