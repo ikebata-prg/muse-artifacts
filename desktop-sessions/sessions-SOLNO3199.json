@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-23T15:58:58+09:00",
+ "generated_at": "2026-12-23T16:03:58+09:00",
  "sessions": [
+  {
+   "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
+   "agent": "claude",
+   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-23T13:30:22+09:00",
+   "last_activity_at": "2026-12-23T16:02:45+09:00",
+   "message_count": 819,
+   "status": "running"
+  },
   {
    "id": "claude:4ee8ea55-e235-4e81-bbfe-e5b472321941",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-23T08:54:00+09:00",
    "last_activity_at": "2026-12-23T15:56:02+09:00",
    "message_count": 914,
-   "status": "running"
-  },
-  {
-   "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T13:30:22+09:00",
-   "last_activity_at": "2026-12-23T15:55:29+09:00",
-   "message_count": 708,
    "status": "running"
   },
   {
