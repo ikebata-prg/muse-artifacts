@@ -1,16 +1,27 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T20:38:57+09:00",
+ "generated_at": "2026-12-24T20:43:57+09:00",
  "sessions": [
+  {
+   "id": "claude:65bfbc6d-b63d-4fd8-a37a-dbfdf856f80b",
+   "agent": "claude",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画_20261224204101.tx",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T20:41:07+09:00",
+   "last_activity_at": "2026-12-24T20:42:35+09:00",
+   "message_count": 12,
+   "status": "running"
+  },
   {
    "id": "claude:2a9fbc68-50d6-4ccc-aae0-4f4a062b3d6f",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画_20261224203844.tx",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T20:38:52+09:00",
-   "last_activity_at": "2026-12-24T20:38:53+09:00",
-   "message_count": 2,
+   "last_activity_at": "2026-12-24T20:40:00+09:00",
+   "message_count": 12,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-19T07:00:20+09:00",
    "last_activity_at": "2026-12-19T07:04:07+09:00",
    "message_count": 138,
-   "status": "completed"
-  },
-  {
-   "id": "claude:a3fea969-d695-447a-b46e-03fb613a6f0b",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261218_海外向けビジネスPJキックオフ_202612",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-18T15:15:37+09:00",
-   "last_activity_at": "2026-12-18T15:25:58+09:00",
-   "message_count": 16,
    "status": "completed"
   },
   {
