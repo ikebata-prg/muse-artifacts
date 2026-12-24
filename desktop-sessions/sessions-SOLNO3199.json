@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T16:18:57+09:00",
+ "generated_at": "2026-12-24T16:23:57+09:00",
  "sessions": [
+  {
+   "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
+   "agent": "claude",
+   "title": "[@20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md](file:///C:/Users/0001375/Documents/O",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T16:22:38+09:00",
+   "last_activity_at": "2026-12-24T16:22:47+09:00",
+   "message_count": 34,
+   "status": "running"
+  },
   {
    "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-18T08:07:45+09:00",
    "last_activity_at": "2026-12-18T09:51:56+09:00",
    "message_count": 435,
-   "status": "completed"
-  },
-  {
-   "id": "claude:0fd3244b-825b-4422-a1f8-25c7ac4dea83",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-17T19:29:13+09:00",
-   "last_activity_at": "2026-12-18T08:07:21+09:00",
-   "message_count": 955,
    "status": "completed"
   },
   {
