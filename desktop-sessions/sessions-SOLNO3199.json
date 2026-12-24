@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T20:23:57+09:00",
+ "generated_at": "2026-12-24T20:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:19fef38f-5081-4c44-8f22-3250ac23875a",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-24T20:25:41+09:00",
+   "last_activity_at": "2026-12-24T20:26:50+09:00",
+   "message_count": 6,
+   "status": "running"
+  },
+  {
+   "id": "claude:25684afc-9c31-42b2-928d-aee2eb3a0677",
+   "agent": "claude",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261224_本部長会議_20261224200952.t",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T20:10:01+09:00",
+   "last_activity_at": "2026-12-24T20:24:27+09:00",
+   "message_count": 16,
+   "status": "running"
+  },
   {
    "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
    "agent": "claude",
@@ -11,17 +33,6 @@
    "started_at": "2026-12-24T16:22:38+09:00",
    "last_activity_at": "2026-12-24T20:20:41+09:00",
    "message_count": 1750,
-   "status": "running"
-  },
-  {
-   "id": "claude:25684afc-9c31-42b2-928d-aee2eb3a0677",
-   "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
-   "started_at": "2026-12-24T20:10:01+09:00",
-   "last_activity_at": "2026-12-24T20:19:04+09:00",
-   "message_count": 8,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-18T12:47:55+09:00",
    "last_activity_at": "2026-12-18T12:58:40+09:00",
    "message_count": 16,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ec0bd8fa-0633-4f9d-915d-06646b801a22",
-   "agent": "claude",
-   "title": "[@Strategy - TV70海外向けPJの方針転換（普及主体と組む型へ）.md](file:///C:/Users/0001375/Documents/O",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-18T12:04:42+09:00",
-   "last_activity_at": "2026-12-18T12:39:09+09:00",
-   "message_count": 289,
    "status": "completed"
   },
   {
