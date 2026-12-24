@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T01:18:57+09:00",
+ "generated_at": "2026-12-25T01:23:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
+   "agent": "claude",
+   "title": "@0_Inbox/20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T21:16:59+09:00",
+   "last_activity_at": "2026-12-25T01:23:34+09:00",
+   "message_count": 847,
+   "status": "running"
+  },
   {
    "id": "claude:26f55e93-6aca-4971-b0e6-7a4dfd7be128",
    "agent": "claude",
@@ -33,17 +44,6 @@
    "started_at": "2026-12-24T16:22:38+09:00",
    "last_activity_at": "2026-12-25T00:29:04+09:00",
    "message_count": 1851,
-   "status": "completed"
-  },
-  {
-   "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
-   "agent": "claude",
-   "title": "@0_Inbox/20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T21:16:59+09:00",
-   "last_activity_at": "2026-12-25T00:28:39+09:00",
-   "message_count": 819,
    "status": "completed"
   },
   {
