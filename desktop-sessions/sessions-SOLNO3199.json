@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T17:13:57+09:00",
+ "generated_at": "2026-12-24T17:18:57+09:00",
  "sessions": [
   {
    "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
@@ -11,7 +11,7 @@
    "started_at": "2026-12-24T16:22:38+09:00",
    "last_activity_at": "2026-12-24T17:07:04+09:00",
    "message_count": 512,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
