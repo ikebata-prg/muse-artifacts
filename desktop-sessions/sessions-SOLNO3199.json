@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T23:33:57+09:00",
+ "generated_at": "2026-12-24T23:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
+   "agent": "claude",
+   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T23:38:30+09:00",
+   "last_activity_at": "2026-12-24T23:38:56+09:00",
+   "message_count": 107,
+   "status": "running"
+  },
   {
    "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T21:16:59+09:00",
-   "last_activity_at": "2026-12-24T23:33:37+09:00",
-   "message_count": 389,
+   "last_activity_at": "2026-12-24T23:36:05+09:00",
+   "message_count": 411,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-18T16:21:36+09:00",
    "last_activity_at": "2026-12-20T13:47:14+09:00",
    "message_count": 237,
-   "status": "completed"
-  },
-  {
-   "id": "claude:08b2dde4-568e-45fe-be55-22ab8d0a8c72",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261216_役員会.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-17T22:04:14+09:00",
-   "last_activity_at": "2026-12-20T13:00:24+09:00",
-   "message_count": 436,
    "status": "completed"
   },
   {
