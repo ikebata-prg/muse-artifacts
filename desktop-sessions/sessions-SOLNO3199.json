@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T22:13:58+09:00",
+ "generated_at": "2026-12-24T22:18:58+09:00",
  "sessions": [
+  {
+   "id": "claude:1a834e7b-c008-47bc-8ba9-e61270b6ca64",
+   "agent": "claude",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画kaigi _20261224221",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T22:16:13+09:00",
+   "last_activity_at": "2026-12-24T22:18:00+09:00",
+   "message_count": 12,
+   "status": "running"
+  },
   {
    "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-17T22:04:14+09:00",
    "last_activity_at": "2026-12-20T13:00:24+09:00",
    "message_count": 436,
-   "status": "completed"
-  },
-  {
-   "id": "claude:f6408a1d-ef06-4969-b311-60a9cf2a1e14",
-   "agent": "claude",
-   "title": "今日の日付は 2026-12-20 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-20T07:00:38+09:00",
-   "last_activity_at": "2026-12-20T07:05:47+09:00",
-   "message_count": 134,
    "status": "completed"
   },
   {
