@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T00:58:57+09:00",
+ "generated_at": "2026-12-25T01:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:26f55e93-6aca-4971-b0e6-7a4dfd7be128",
+   "agent": "claude",
+   "title": "出席者の変更を日程調整アプリでOutlook予定を取り直すボタンを付けて対応しようとしたが、定例会議についてはほとんどグループの予定で入れているため、出席者を追",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T00:27:42+09:00",
+   "last_activity_at": "2026-12-25T01:03:34+09:00",
+   "message_count": 464,
+   "status": "running"
+  },
   {
    "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-24T23:38:30+09:00",
    "last_activity_at": "2026-12-25T00:58:51+09:00",
    "message_count": 532,
-   "status": "running"
-  },
-  {
-   "id": "claude:26f55e93-6aca-4971-b0e6-7a4dfd7be128",
-   "agent": "claude",
-   "title": "出席者の変更を日程調整アプリでOutlook予定を取り直すボタンを付けて対応しようとしたが、定例会議についてはほとんどグループの予定で入れているため、出席者を追",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T00:27:42+09:00",
-   "last_activity_at": "2026-12-25T00:56:10+09:00",
-   "message_count": 409,
    "status": "running"
   },
   {
