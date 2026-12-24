@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T21:13:57+09:00",
+ "generated_at": "2026-12-24T21:18:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
+   "agent": "claude",
+   "title": "@0_Inbox/20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T21:16:59+09:00",
+   "last_activity_at": "2026-12-24T21:18:52+09:00",
+   "message_count": 96,
+   "status": "running"
+  },
   {
    "id": "claude:65bfbc6d-b63d-4fd8-a37a-dbfdf856f80b",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-20T07:00:38+09:00",
    "last_activity_at": "2026-12-20T07:05:47+09:00",
    "message_count": 134,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79753d2f-8e8b-4847-8d15-1ba67972f6b9",
-   "agent": "claude",
-   "title": "今日の日付は 2026-12-19 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-19T07:00:20+09:00",
-   "last_activity_at": "2026-12-19T07:04:07+09:00",
-   "message_count": 138,
    "status": "completed"
   },
   {
