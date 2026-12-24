@@ -1,7 +1,51 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T09:53:57+09:00",
+ "generated_at": "2026-12-24T09:58:57+09:00",
  "sessions": [
+  {
+   "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
+   "agent": "claude",
+   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-23T13:30:22+09:00",
+   "last_activity_at": "2026-12-24T09:58:51+09:00",
+   "message_count": 2087,
+   "status": "running"
+  },
+  {
+   "id": "claude:5ca32a51-4584-414e-8366-f10502ba9aba",
+   "agent": "claude",
+   "title": "meetly-scribe で、直近の議事録を検索して",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T09:57:50+09:00",
+   "last_activity_at": "2026-12-24T09:58:00+09:00",
+   "message_count": 53,
+   "status": "running"
+  },
+  {
+   "id": "claude:c8593341-c17c-4469-a554-f0bbd0218e1c",
+   "agent": "claude",
+   "title": "meetly-scribe で、直近の議事録を検索して",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T09:57:14+09:00",
+   "last_activity_at": "2026-12-24T09:57:45+09:00",
+   "message_count": 54,
+   "status": "running"
+  },
+  {
+   "id": "claude:c9a7f75c-344d-439f-be04-72382125ab21",
+   "agent": "claude",
+   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-22T13:45:07+09:00",
+   "last_activity_at": "2026-12-24T09:56:59+09:00",
+   "message_count": 330,
+   "status": "running"
+  },
   {
    "id": "claude:50ba3132-8f2f-45a0-a5bc-e921d1f5bfae",
    "agent": "claude",
@@ -9,8 +53,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T09:53:50+09:00",
-   "last_activity_at": "2026-12-24T09:53:55+09:00",
-   "message_count": 50,
+   "last_activity_at": "2026-12-24T09:54:00+09:00",
+   "message_count": 54,
    "status": "running"
   },
   {
@@ -22,17 +66,6 @@
    "started_at": "2026-12-22T11:18:33+09:00",
    "last_activity_at": "2026-12-24T09:53:43+09:00",
    "message_count": 400,
-   "status": "running"
-  },
-  {
-   "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T13:30:22+09:00",
-   "last_activity_at": "2026-12-24T09:52:59+09:00",
-   "message_count": 2044,
    "status": "running"
   },
   {
@@ -187,17 +220,6 @@
    "started_at": "2026-12-22T17:39:00+09:00",
    "last_activity_at": "2026-12-22T17:49:43+09:00",
    "message_count": 15,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c9a7f75c-344d-439f-be04-72382125ab21",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T13:45:07+09:00",
-   "last_activity_at": "2026-12-22T16:13:40+09:00",
-   "message_count": 327,
    "status": "completed"
   },
   {
@@ -528,28 +550,6 @@
    "started_at": "2026-12-17T19:29:13+09:00",
    "last_activity_at": "2026-12-18T08:07:21+09:00",
    "message_count": 955,
-   "status": "completed"
-  },
-  {
-   "id": "claude:e13c1487-a03c-4a5c-b925-69fd4a6757bc",
-   "agent": "claude",
-   "title": "今日の日付は 2026-12-18 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-18T07:00:16+09:00",
-   "last_activity_at": "2026-12-18T07:03:47+09:00",
-   "message_count": 182,
-   "status": "completed"
-  },
-  {
-   "id": "claude:94376bbb-3dd1-4646-9ac2-30cccc76738e",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261217_Salamis企画相談_2026121718",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-17T18:56:19+09:00",
-   "last_activity_at": "2026-12-17T19:02:54+09:00",
-   "message_count": 16,
    "status": "completed"
   },
   {
