@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T00:23:57+09:00",
+ "generated_at": "2026-12-25T00:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:26f55e93-6aca-4971-b0e6-7a4dfd7be128",
+   "agent": "claude",
+   "title": "出席者の変更を日程調整アプリでOutlook予定を取り直すボタンを付けて対応しようとしたが、定例会議についてはほとんどグループの予定で入れているため、出席者を追",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T00:27:42+09:00",
+   "last_activity_at": "2026-12-25T00:28:52+09:00",
+   "message_count": 90,
+   "status": "running"
+  },
   {
    "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T21:16:59+09:00",
-   "last_activity_at": "2026-12-25T00:22:56+09:00",
-   "message_count": 691,
+   "last_activity_at": "2026-12-25T00:28:39+09:00",
+   "message_count": 819,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-18T09:53:05+09:00",
    "last_activity_at": "2026-12-20T13:49:02+09:00",
    "message_count": 440,
-   "status": "completed"
-  },
-  {
-   "id": "claude:4b111aa7-c0dd-4fb2-ac21-1f861f76bd36",
-   "agent": "claude",
-   "title": "[@20261218_handoff_ログ下書き_a74b6743.md](file:///C:/Users/0001375/Documents/Obsidia",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-18T16:21:36+09:00",
-   "last_activity_at": "2026-12-20T13:47:14+09:00",
-   "message_count": 237,
    "status": "completed"
   },
   {
