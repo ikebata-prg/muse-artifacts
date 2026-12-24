@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-24T20:33:58+09:00",
+ "generated_at": "2026-12-24T20:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:2a9fbc68-50d6-4ccc-aae0-4f4a062b3d6f",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-24T20:38:52+09:00",
+   "last_activity_at": "2026-12-24T20:38:53+09:00",
+   "message_count": 2,
+   "status": "running"
+  },
+  {
+   "id": "claude:19fef38f-5081-4c44-8f22-3250ac23875a",
+   "agent": "claude",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画_20261224202533.tx",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T20:25:41+09:00",
+   "last_activity_at": "2026-12-24T20:37:43+09:00",
+   "message_count": 16,
+   "status": "running"
+  },
   {
    "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
    "agent": "claude",
@@ -9,19 +31,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T16:22:38+09:00",
-   "last_activity_at": "2026-12-24T20:33:58+09:00",
-   "message_count": 1753,
-   "status": "running"
-  },
-  {
-   "id": "claude:19fef38f-5081-4c44-8f22-3250ac23875a",
-   "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
-   "started_at": "2026-12-24T20:25:41+09:00",
-   "last_activity_at": "2026-12-24T20:31:46+09:00",
-   "message_count": 8,
+   "last_activity_at": "2026-12-24T20:36:07+09:00",
+   "message_count": 1823,
    "status": "running"
   },
   {
@@ -33,7 +44,7 @@
    "started_at": "2026-12-24T20:10:01+09:00",
    "last_activity_at": "2026-12-24T20:24:27+09:00",
    "message_count": 16,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:73ea956d-b088-41ee-af07-f8da5ba479db",
@@ -538,17 +549,6 @@
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-18T15:15:37+09:00",
    "last_activity_at": "2026-12-18T15:25:58+09:00",
-   "message_count": 16,
-   "status": "completed"
-  },
-  {
-   "id": "claude:76bd8e91-3cb1-43b7-9025-b7a97f867b09",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261218_企画戦略本部会議_2026121812474",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-18T12:47:55+09:00",
-   "last_activity_at": "2026-12-18T12:58:40+09:00",
    "message_count": 16,
    "status": "completed"
   },
