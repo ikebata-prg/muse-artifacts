@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T12:13:57+09:00",
+ "generated_at": "2026-12-25T12:18:57+09:00",
  "sessions": [
   {
    "id": "claude:89d9fcaa-0025-4d9f-b604-3f980ad76b75",
@@ -9,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T11:55:44+09:00",
-   "last_activity_at": "2026-12-25T12:11:10+09:00",
-   "message_count": 87,
+   "last_activity_at": "2026-12-25T12:18:52+09:00",
+   "message_count": 89,
+   "status": "running"
+  },
+  {
+   "id": "claude:ae96380d-212e-43da-861f-051f5eac581c",
+   "agent": "claude",
+   "title": "@0_Inbox/20261225_handoff_議事録アプリの出席者取り直し.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T08:49:56+09:00",
+   "last_activity_at": "2026-12-25T12:18:47+09:00",
+   "message_count": 125,
+   "status": "running"
+  },
+  {
+   "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
+   "agent": "claude",
+   "title": "議事録アプリを実際に使用してもらって議事録の下書きを生成してもらった結果、 [@mtg-20261224_本部長会議-1.txt](file:///E:/a.A",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T08:57:13+09:00",
+   "last_activity_at": "2026-12-25T12:17:59+09:00",
+   "message_count": 1013,
    "status": "running"
   },
   {
@@ -25,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
-   "agent": "claude",
-   "title": "議事録アプリを実際に使用してもらって議事録の下書きを生成してもらった結果、 [@mtg-20261224_本部長会議-1.txt](file:///E:/a.A",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T08:57:13+09:00",
-   "last_activity_at": "2026-12-25T12:10:26+09:00",
-   "message_count": 980,
-   "status": "running"
-  },
-  {
    "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
    "agent": "claude",
    "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
@@ -44,17 +55,6 @@
    "started_at": "2026-12-24T23:38:30+09:00",
    "last_activity_at": "2026-12-25T11:56:05+09:00",
    "message_count": 533,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ae96380d-212e-43da-861f-051f5eac581c",
-   "agent": "claude",
-   "title": "@0_Inbox/20261225_handoff_議事録アプリの出席者取り直し.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T08:49:56+09:00",
-   "last_activity_at": "2026-12-25T09:09:22+09:00",
-   "message_count": 122,
    "status": "completed"
   },
   {
