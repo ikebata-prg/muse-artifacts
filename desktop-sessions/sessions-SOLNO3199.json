@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T21:13:57+09:00",
+ "generated_at": "2026-12-25T21:18:57+09:00",
  "sessions": [
   {
    "id": "claude:2da0424c-8341-487e-90dc-6cef3d911478",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T18:25:42+09:00",
-   "last_activity_at": "2026-12-25T21:13:53+09:00",
-   "message_count": 1144,
+   "last_activity_at": "2026-12-25T21:18:51+09:00",
+   "message_count": 1218,
+   "status": "running"
+  },
+  {
+   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-25T21:17:41+09:00",
+   "last_activity_at": "2026-12-25T21:18:02+09:00",
+   "message_count": 7,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-21T07:00:18+09:00",
    "last_activity_at": "2026-12-21T07:05:36+09:00",
    "message_count": 155,
-   "status": "completed"
-  },
-  {
-   "id": "claude:835bccd6-5cdd-479a-a6d7-9ed1174b92b0",
-   "agent": "claude",
-   "title": "E:\\b.Artifacts\\2.Areas\\TV70説明資料\\TV70説明資料_20240419_EN.html パスワード：4L!wEd0+oW1n これで",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-20T17:58:06+09:00",
-   "last_activity_at": "2026-12-20T23:07:01+09:00",
-   "message_count": 1143,
    "status": "completed"
   },
   {
