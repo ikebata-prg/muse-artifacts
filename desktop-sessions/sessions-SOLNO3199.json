@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T22:13:57+09:00",
+ "generated_at": "2026-12-25T22:18:57+09:00",
  "sessions": [
-  {
-   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:17:41+09:00",
-   "last_activity_at": "2026-12-25T22:13:37+09:00",
-   "message_count": 544,
-   "status": "running"
-  },
   {
    "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
    "agent": "claude",
@@ -20,8 +9,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-25T22:13:32+09:00",
-   "message_count": 20,
+   "last_activity_at": "2026-12-25T22:18:55+09:00",
+   "message_count": 136,
    "status": "running"
   },
   {
@@ -31,8 +20,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T21:48:15+09:00",
-   "last_activity_at": "2026-12-25T22:04:22+09:00",
-   "message_count": 21,
+   "last_activity_at": "2026-12-25T22:18:19+09:00",
+   "message_count": 216,
+   "status": "running"
+  },
+  {
+   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:17:41+09:00",
+   "last_activity_at": "2026-12-25T22:13:37+09:00",
+   "message_count": 544,
    "status": "running"
   },
   {
