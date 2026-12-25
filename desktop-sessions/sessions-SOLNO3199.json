@@ -1,16 +1,38 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T21:48:57+09:00",
+ "generated_at": "2026-12-25T21:53:57+09:00",
  "sessions": [
   {
-   "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
+   "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
-   "started_at": "2026-12-25T21:48:15+09:00",
-   "last_activity_at": "2026-12-25T21:48:53+09:00",
-   "message_count": 7,
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_中国向けEser320開発打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T20:50:23+09:00",
+   "last_activity_at": "2026-12-25T21:53:52+09:00",
+   "message_count": 192,
+   "status": "running"
+  },
+  {
+   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:17:41+09:00",
+   "last_activity_at": "2026-12-25T21:52:46+09:00",
+   "message_count": 24,
+   "status": "running"
+  },
+  {
+   "id": "claude:ed3c30db-3867-4a2c-be03-a1f3fb709cc6",
+   "agent": "claude",
+   "title": "Meetly - Schedulerの定例会議画面で、年度ごとに横軸に月、縦軸に日と曜日をとったマトリクスで見られる画面が欲しい。 年度を指定 表示する定例会議",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T15:12:21+09:00",
+   "last_activity_at": "2026-12-25T21:52:01+09:00",
+   "message_count": 352,
    "status": "running"
   },
   {
@@ -20,8 +42,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T18:25:42+09:00",
-   "last_activity_at": "2026-12-25T21:44:48+09:00",
-   "message_count": 1298,
+   "last_activity_at": "2026-12-25T21:52:01+09:00",
+   "message_count": 1308,
+   "status": "running"
+  },
+  {
+   "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-25T21:48:15+09:00",
+   "last_activity_at": "2026-12-25T21:50:47+09:00",
+   "message_count": 10,
    "status": "running"
   },
   {
@@ -36,28 +69,6 @@
    "status": "completed"
   },
   {
-   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:17:41+09:00",
-   "last_activity_at": "2026-12-25T21:25:34+09:00",
-   "message_count": 21,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_中国向けEser320開発打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T20:50:23+09:00",
-   "last_activity_at": "2026-12-25T20:58:03+09:00",
-   "message_count": 20,
-   "status": "completed"
-  },
-  {
    "id": "claude:b4a79f8f-6468-4699-8d18-db0181f07828",
    "agent": "claude",
    "title": "Meetly - Scribeで文字起こしテキストなどファイルを取り込むところで、ダイアログからの選択しかできないが、エクスプローラーからドラッグアンドドロップ",
@@ -66,17 +77,6 @@
    "started_at": "2026-12-25T15:25:02+09:00",
    "last_activity_at": "2026-12-25T18:25:30+09:00",
    "message_count": 131,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ed3c30db-3867-4a2c-be03-a1f3fb709cc6",
-   "agent": "claude",
-   "title": "Meetly - Schedulerの定例会議画面で、年度ごとに横軸に月、縦軸に日と曜日をとったマトリクスで見られる画面が欲しい。 年度を指定 表示する定例会議",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T15:12:21+09:00",
-   "last_activity_at": "2026-12-25T18:24:55+09:00",
-   "message_count": 349,
    "status": "completed"
   },
   {
