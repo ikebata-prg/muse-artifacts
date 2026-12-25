@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T22:18:57+09:00",
+ "generated_at": "2026-12-25T22:23:57+09:00",
  "sessions": [
-  {
-   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-25T22:18:55+09:00",
-   "message_count": 136,
-   "status": "running"
-  },
   {
    "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
    "agent": "claude",
@@ -20,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T21:48:15+09:00",
-   "last_activity_at": "2026-12-25T22:18:19+09:00",
-   "message_count": 216,
+   "last_activity_at": "2026-12-25T22:23:22+09:00",
+   "message_count": 441,
+   "status": "running"
+  },
+  {
+   "id": "claude:6422f60c-47c3-4890-9ebf-24ec5cacaf42",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-25T22:20:10+09:00",
+   "last_activity_at": "2026-12-25T22:20:43+09:00",
+   "message_count": 5,
+   "status": "running"
+  },
+  {
+   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T22:05:37+09:00",
+   "last_activity_at": "2026-12-25T22:19:04+09:00",
+   "message_count": 143,
    "status": "running"
   },
   {
@@ -33,7 +44,7 @@
    "started_at": "2026-12-25T21:17:41+09:00",
    "last_activity_at": "2026-12-25T22:13:37+09:00",
    "message_count": 544,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-21T22:17:08+09:00",
    "last_activity_at": "2026-12-21T22:49:10+09:00",
    "message_count": 410,
-   "status": "completed"
-  },
-  {
-   "id": "claude:3dc9926d-357b-408f-b070-37ea8c89c6c7",
-   "agent": "claude",
-   "title": "@0_Inbox/20261220_handoff_議事録アプリ用語集.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-20T23:07:17+09:00",
-   "last_activity_at": "2026-12-21T13:51:26+09:00",
-   "message_count": 1206,
    "status": "completed"
   },
   {
