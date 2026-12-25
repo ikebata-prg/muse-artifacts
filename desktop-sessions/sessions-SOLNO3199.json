@@ -1,7 +1,40 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T11:53:57+09:00",
+ "generated_at": "2026-12-25T11:58:57+09:00",
  "sessions": [
+  {
+   "id": "claude:0f1c5478-a605-4228-bc8a-caec432f840d",
+   "agent": "claude",
+   "title": "議事録アプリのMCPで西野さんからトークン発行をしてセットアップしようとしたら以下のエラーでできないと連絡あり。原因は？",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T11:56:26+09:00",
+   "last_activity_at": "2026-12-25T11:58:57+09:00",
+   "message_count": 87,
+   "status": "running"
+  },
+  {
+   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
+   "agent": "claude",
+   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T23:38:30+09:00",
+   "last_activity_at": "2026-12-25T11:56:05+09:00",
+   "message_count": 533,
+   "status": "running"
+  },
+  {
+   "id": "claude:89d9fcaa-0025-4d9f-b604-3f980ad76b75",
+   "agent": "claude",
+   "title": "[@Manual - Claude Codeを使い始めるときの準備事項（社内Bedrock版）.md#L102:102](file:///C:/Users/00",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T11:55:44+09:00",
+   "last_activity_at": "2026-12-25T11:56:04+09:00",
+   "message_count": 49,
+   "status": "running"
+  },
   {
    "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
    "agent": "claude",
@@ -66,17 +99,6 @@
    "started_at": "2026-12-24T21:16:59+09:00",
    "last_activity_at": "2026-12-25T01:23:34+09:00",
    "message_count": 847,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
-   "agent": "claude",
-   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T23:38:30+09:00",
-   "last_activity_at": "2026-12-25T00:58:51+09:00",
-   "message_count": 532,
    "status": "completed"
   },
   {
@@ -528,28 +550,6 @@
    "started_at": "2026-12-20T13:47:17+09:00",
    "last_activity_at": "2026-12-20T23:02:39+09:00",
    "message_count": 506,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1af68d3f-a54a-4585-8a26-b4d2527ba19a",
-   "agent": "claude",
-   "title": "対象週ラベルは 2026-W51-1214 です。 週開始日（月曜）は 2026-12-14、週終了日（日曜）は 2026-12-20 です。 対象週7日分の日",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-20T20:00:55+09:00",
-   "last_activity_at": "2026-12-20T20:08:13+09:00",
-   "message_count": 321,
-   "status": "completed"
-  },
-  {
-   "id": "claude:38a3d03e-6bb6-421f-853b-76363ea96a0b",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-20T16:49:42+09:00",
-   "last_activity_at": "2026-12-20T17:56:12+09:00",
-   "message_count": 591,
    "status": "completed"
   },
   {
