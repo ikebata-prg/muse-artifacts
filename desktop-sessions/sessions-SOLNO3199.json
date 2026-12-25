@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T20:53:57+09:00",
+ "generated_at": "2026-12-25T20:58:57+09:00",
  "sessions": [
   {
    "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_中国向けEser320開発打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T20:50:23+09:00",
-   "last_activity_at": "2026-12-25T20:52:55+09:00",
-   "message_count": 10,
+   "last_activity_at": "2026-12-25T20:58:03+09:00",
+   "message_count": 20,
    "status": "running"
   },
   {
@@ -20,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T18:25:42+09:00",
-   "last_activity_at": "2026-12-25T20:50:58+09:00",
-   "message_count": 923,
+   "last_activity_at": "2026-12-25T20:57:38+09:00",
+   "message_count": 979,
    "status": "running"
   },
   {
@@ -33,7 +33,7 @@
    "started_at": "2026-12-23T10:10:56+09:00",
    "last_activity_at": "2026-12-25T20:47:12+09:00",
    "message_count": 359,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:b4a79f8f-6468-4699-8d18-db0181f07828",
