@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T21:58:57+09:00",
+ "generated_at": "2026-12-25T22:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:17:41+09:00",
+   "last_activity_at": "2026-12-25T22:03:52+09:00",
+   "message_count": 215,
+   "status": "running"
+  },
   {
    "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T20:50:23+09:00",
-   "last_activity_at": "2026-12-25T21:56:54+09:00",
-   "message_count": 340,
+   "last_activity_at": "2026-12-25T21:59:56+09:00",
+   "message_count": 341,
    "status": "running"
   },
   {
@@ -25,17 +36,6 @@
    "status": "running"
   },
   {
-   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:17:41+09:00",
-   "last_activity_at": "2026-12-25T21:52:46+09:00",
-   "message_count": 24,
-   "status": "running"
-  },
-  {
    "id": "claude:ed3c30db-3867-4a2c-be03-a1f3fb709cc6",
    "agent": "claude",
    "title": "Meetly - Schedulerの定例会議画面で、年度ごとに横軸に月、縦軸に日と曜日をとったマトリクスで見られる画面が欲しい。 年度を指定 表示する定例会議",
@@ -44,7 +44,7 @@
    "started_at": "2026-12-25T15:12:21+09:00",
    "last_activity_at": "2026-12-25T21:52:01+09:00",
    "message_count": 352,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:2da0424c-8341-487e-90dc-6cef3d911478",
@@ -55,7 +55,7 @@
    "started_at": "2026-12-25T18:25:42+09:00",
    "last_activity_at": "2026-12-25T21:52:01+09:00",
    "message_count": 1308,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
