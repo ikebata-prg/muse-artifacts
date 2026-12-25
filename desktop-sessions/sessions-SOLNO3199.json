@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T15:08:57+09:00",
+ "generated_at": "2026-12-25T15:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:ed3c30db-3867-4a2c-be03-a1f3fb709cc6",
+   "agent": "claude",
+   "title": "Meetly - Schedulerの定例会議画面で、年度ごとに横軸に月、縦軸に日と曜日をとったマトリクスで見られる画面が欲しい。 年度を指定 表示する定例会議",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T15:12:21+09:00",
+   "last_activity_at": "2026-12-25T15:13:47+09:00",
+   "message_count": 117,
+   "status": "running"
+  },
   {
    "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-19T14:36:26+09:00",
    "last_activity_at": "2026-12-20T23:02:39+09:00",
    "message_count": 327,
-   "status": "completed"
-  },
-  {
-   "id": "claude:03cb106d-bac7-4e71-b884-b48244079a15",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261218_海外向けビジネスPJキックオフ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-19T14:48:06+09:00",
-   "last_activity_at": "2026-12-20T23:02:39+09:00",
-   "message_count": 414,
    "status": "completed"
   },
   {
