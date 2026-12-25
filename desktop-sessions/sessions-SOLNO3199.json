@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T14:08:57+09:00",
+ "generated_at": "2026-12-25T14:13:57+09:00",
  "sessions": [
   {
    "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T08:57:13+09:00",
-   "last_activity_at": "2026-12-25T14:08:07+09:00",
-   "message_count": 1149,
+   "last_activity_at": "2026-12-25T14:13:54+09:00",
+   "message_count": 1301,
+   "status": "running"
+  },
+  {
+   "id": "claude:cba1251f-0f24-479d-8f6a-260a65a69fa6",
+   "agent": "claude",
+   "title": "[@20261225_handoff_AI活用WG第2サイクル準備.md](file:///C:/Users/0001375/Documents/Obsidia",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T14:13:38+09:00",
+   "last_activity_at": "2026-12-25T14:13:52+09:00",
+   "message_count": 46,
    "status": "running"
   },
   {
@@ -20,9 +31,31 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-25T08:49:56+09:00",
-   "last_activity_at": "2026-12-25T13:49:20+09:00",
-   "message_count": 127,
-   "status": "completed"
+   "last_activity_at": "2026-12-25T14:13:30+09:00",
+   "message_count": 130,
+   "status": "running"
+  },
+  {
+   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
+   "agent": "claude",
+   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T23:38:30+09:00",
+   "last_activity_at": "2026-12-25T14:12:38+09:00",
+   "message_count": 535,
+   "status": "running"
+  },
+  {
+   "id": "claude:89d9fcaa-0025-4d9f-b604-3f980ad76b75",
+   "agent": "claude",
+   "title": "[@Manual - Claude Codeを使い始めるときの準備事項（社内Bedrock版）.md#L102:102](file:///C:/Users/00",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T11:55:44+09:00",
+   "last_activity_at": "2026-12-25T14:12:34+09:00",
+   "message_count": 92,
+   "status": "running"
   },
   {
    "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
@@ -44,28 +77,6 @@
    "started_at": "2026-12-25T11:56:26+09:00",
    "last_activity_at": "2026-12-25T12:20:00+09:00",
    "message_count": 185,
-   "status": "completed"
-  },
-  {
-   "id": "claude:89d9fcaa-0025-4d9f-b604-3f980ad76b75",
-   "agent": "claude",
-   "title": "[@Manual - Claude Codeを使い始めるときの準備事項（社内Bedrock版）.md#L102:102](file:///C:/Users/00",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T11:55:44+09:00",
-   "last_activity_at": "2026-12-25T12:18:52+09:00",
-   "message_count": 89,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
-   "agent": "claude",
-   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T23:38:30+09:00",
-   "last_activity_at": "2026-12-25T11:56:05+09:00",
-   "message_count": 533,
    "status": "completed"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-19T14:48:06+09:00",
    "last_activity_at": "2026-12-20T23:02:39+09:00",
    "message_count": 414,
-   "status": "completed"
-  },
-  {
-   "id": "claude:64de9b17-895b-4ef5-afbc-8487a07ba709",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261217_Salamis企画相談.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-20T13:47:17+09:00",
-   "last_activity_at": "2026-12-20T23:02:39+09:00",
-   "message_count": 506,
    "status": "completed"
   },
   {
