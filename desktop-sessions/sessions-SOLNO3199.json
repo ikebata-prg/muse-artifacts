@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T08:13:57+09:00",
+ "generated_at": "2026-12-26T08:18:57+09:00",
  "sessions": [
+  {
+   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T22:05:37+09:00",
+   "last_activity_at": "2026-12-26T08:18:22+09:00",
+   "message_count": 143,
+   "status": "running"
+  },
+  {
+   "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_原価企画会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:48:15+09:00",
+   "last_activity_at": "2026-12-26T08:16:07+09:00",
+   "message_count": 473,
+   "status": "running"
+  },
   {
    "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
    "agent": "claude",
@@ -33,28 +55,6 @@
    "started_at": "2026-12-23T10:10:56+09:00",
    "last_activity_at": "2026-12-26T07:38:24+09:00",
    "message_count": 359,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-26T07:18:22+09:00",
-   "message_count": 143,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_原価企画会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:48:15+09:00",
-   "last_activity_at": "2026-12-26T07:16:07+09:00",
-   "message_count": 473,
    "status": "completed"
   },
   {
