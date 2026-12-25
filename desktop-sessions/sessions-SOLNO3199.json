@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T12:18:57+09:00",
+ "generated_at": "2026-12-25T12:23:57+09:00",
  "sessions": [
+  {
+   "id": "claude:0f1c5478-a605-4228-bc8a-caec432f840d",
+   "agent": "claude",
+   "title": "議事録アプリのMCPで西野さんからトークン発行をしてセットアップしようとしたら以下のエラーでできないと連絡あり。原因は？",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T11:56:26+09:00",
+   "last_activity_at": "2026-12-25T12:20:00+09:00",
+   "message_count": 185,
+   "status": "running"
+  },
   {
    "id": "claude:89d9fcaa-0025-4d9f-b604-3f980ad76b75",
    "agent": "claude",
@@ -33,17 +44,6 @@
    "started_at": "2026-12-25T08:57:13+09:00",
    "last_activity_at": "2026-12-25T12:17:59+09:00",
    "message_count": 1013,
-   "status": "running"
-  },
-  {
-   "id": "claude:0f1c5478-a605-4228-bc8a-caec432f840d",
-   "agent": "claude",
-   "title": "議事録アプリのMCPで西野さんからトークン発行をしてセットアップしようとしたら以下のエラーでできないと連絡あり。原因は？",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T11:56:26+09:00",
-   "last_activity_at": "2026-12-25T12:11:09+09:00",
-   "message_count": 161,
    "status": "running"
   },
   {
