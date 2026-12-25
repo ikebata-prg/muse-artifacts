@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T13:58:57+09:00",
+ "generated_at": "2026-12-25T14:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
+   "agent": "claude",
+   "title": "議事録アプリを実際に使用してもらって議事録の下書きを生成してもらった結果、 [@mtg-20261224_本部長会議-1.txt](file:///E:/a.A",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T08:57:13+09:00",
+   "last_activity_at": "2026-12-25T14:03:54+09:00",
+   "message_count": 1086,
+   "status": "running"
+  },
   {
    "id": "claude:ae96380d-212e-43da-861f-051f5eac581c",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2026-12-25T08:49:56+09:00",
    "last_activity_at": "2026-12-25T13:49:20+09:00",
    "message_count": 127,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:7bfc00eb-cbda-4628-9462-d87fa1861c4d",
@@ -22,17 +33,6 @@
    "started_at": "2026-12-24T21:16:59+09:00",
    "last_activity_at": "2026-12-25T13:49:16+09:00",
    "message_count": 848,
-   "status": "running"
-  },
-  {
-   "id": "claude:3e727445-02ca-4fee-a4b2-c44c8c94fc61",
-   "agent": "claude",
-   "title": "議事録アプリを実際に使用してもらって議事録の下書きを生成してもらった結果、 [@mtg-20261224_本部長会議-1.txt](file:///E:/a.A",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T08:57:13+09:00",
-   "last_activity_at": "2026-12-25T13:12:47+09:00",
-   "message_count": 1042,
    "status": "completed"
   },
   {
