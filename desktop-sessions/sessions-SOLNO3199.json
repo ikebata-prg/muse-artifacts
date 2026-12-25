@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-25T22:28:57+09:00",
+ "generated_at": "2026-12-25T22:33:57+09:00",
  "sessions": [
+  {
+   "id": "claude:d5eb6040-db30-4201-8893-ea7c5a4cf349",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-25T22:28:57+09:00",
+   "last_activity_at": "2026-12-25T22:30:11+09:00",
+   "message_count": 6,
+   "status": "running"
+  },
   {
    "id": "claude:6422f60c-47c3-4890-9ebf-24ec5cacaf42",
    "agent": "claude",
@@ -33,7 +44,7 @@
    "started_at": "2026-12-25T22:05:37+09:00",
    "last_activity_at": "2026-12-25T22:19:04+09:00",
    "message_count": 143,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-21T22:52:55+09:00",
    "last_activity_at": "2026-12-21T23:05:34+09:00",
    "message_count": 278,
-   "status": "completed"
-  },
-  {
-   "id": "claude:9cbecf15-f63c-4cb0-992e-655658239710",
-   "agent": "claude",
-   "title": "@0_Inbox/20261221_handoff_HD経営会議資料.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-21T22:17:08+09:00",
-   "last_activity_at": "2026-12-21T22:49:10+09:00",
-   "message_count": 410,
    "status": "completed"
   },
   {
