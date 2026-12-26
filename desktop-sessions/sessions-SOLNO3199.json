@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T18:03:57+09:00",
+ "generated_at": "2026-12-26T18:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:ab195064-3421-4578-8448-49f07b6870cb",
+   "agent": "claude",
+   "title": "ObsidianのProjects_dashboardを設け、プロジェクトカードにガントチャートやかんばんボードを付けたが、やはり見にくいしなかなか見に行かない",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-26T17:42:26+09:00",
+   "last_activity_at": "2026-12-26T18:05:12+09:00",
+   "message_count": 207,
+   "status": "running"
+  },
   {
    "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
    "agent": "claude",
@@ -22,17 +33,6 @@
    "started_at": "2026-12-26T14:51:33+09:00",
    "last_activity_at": "2026-12-26T18:01:51+09:00",
    "message_count": 411,
-   "status": "running"
-  },
-  {
-   "id": "claude:ab195064-3421-4578-8448-49f07b6870cb",
-   "agent": "claude",
-   "title": "ObsidianのProjects_dashboardを設け、プロジェクトカードにガントチャートやかんばんボードを付けたが、やはり見にくいしなかなか見に行かない",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-26T17:42:26+09:00",
-   "last_activity_at": "2026-12-26T18:01:50+09:00",
-   "message_count": 187,
    "status": "running"
   },
   {
