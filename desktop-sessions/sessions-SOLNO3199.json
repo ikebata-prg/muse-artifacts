@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T15:03:57+09:00",
+ "generated_at": "2026-12-26T15:08:57+09:00",
  "sessions": [
   {
    "id": "claude:7c74e16f-0fb6-4028-ab00-7f3b3d6d9880",
@@ -9,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-26T14:51:33+09:00",
-   "last_activity_at": "2026-12-26T15:03:50+09:00",
-   "message_count": 284,
+   "last_activity_at": "2026-12-26T15:08:21+09:00",
+   "message_count": 410,
+   "status": "running"
+  },
+  {
+   "id": "claude:ac3096b4-32f7-4ddc-ba98-fe529ad8f55b",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_非エンジニア向けAI活用WG_16_池端発表.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-26T14:58:57+09:00",
+   "last_activity_at": "2026-12-26T15:07:49+09:00",
+   "message_count": 21,
+   "status": "running"
+  },
+  {
+   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T22:05:37+09:00",
+   "last_activity_at": "2026-12-26T15:05:18+09:00",
+   "message_count": 457,
    "status": "running"
   },
   {
@@ -22,17 +44,6 @@
    "started_at": "2026-12-25T21:17:41+09:00",
    "last_activity_at": "2026-12-26T15:02:23+09:00",
    "message_count": 544,
-   "status": "running"
-  },
-  {
-   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-26T15:02:14+09:00",
-   "message_count": 456,
    "status": "running"
   },
   {
@@ -55,17 +66,6 @@
    "started_at": "2026-12-26T15:01:17+09:00",
    "last_activity_at": "2026-12-26T15:01:20+09:00",
    "message_count": 31,
-   "status": "running"
-  },
-  {
-   "id": "claude:ac3096b4-32f7-4ddc-ba98-fe529ad8f55b",
-   "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
-   "started_at": "2026-12-26T14:58:57+09:00",
-   "last_activity_at": "2026-12-26T15:00:36+09:00",
-   "message_count": 10,
    "status": "running"
   },
   {
