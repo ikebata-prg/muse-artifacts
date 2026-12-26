@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T13:33:57+09:00",
+ "generated_at": "2026-12-26T13:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_IGNITE_デバイスサイズ縮小打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-23T10:10:56+09:00",
+   "last_activity_at": "2026-12-26T13:38:24+09:00",
+   "message_count": 359,
+   "status": "running"
+  },
   {
    "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
    "agent": "claude",
@@ -44,17 +55,6 @@
    "started_at": "2026-12-25T20:50:23+09:00",
    "last_activity_at": "2026-12-26T12:52:21+09:00",
    "message_count": 341,
-   "status": "completed"
-  },
-  {
-   "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_IGNITE_デバイスサイズ縮小打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T10:10:56+09:00",
-   "last_activity_at": "2026-12-26T12:38:24+09:00",
-   "message_count": 359,
    "status": "completed"
   },
   {
