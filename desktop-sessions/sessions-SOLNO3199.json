@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T18:13:57+09:00",
+ "generated_at": "2026-12-26T18:18:57+09:00",
  "sessions": [
   {
    "id": "claude:b53a695b-5232-4617-8f07-a090da671202",
@@ -9,8 +9,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-26T17:15:50+09:00",
-   "last_activity_at": "2026-12-26T18:13:55+09:00",
-   "message_count": 244,
+   "last_activity_at": "2026-12-26T18:18:58+09:00",
+   "message_count": 322,
    "status": "running"
   },
   {
@@ -20,8 +20,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-26T17:42:26+09:00",
-   "last_activity_at": "2026-12-26T18:13:53+09:00",
-   "message_count": 259,
+   "last_activity_at": "2026-12-26T18:18:49+09:00",
+   "message_count": 325,
+   "status": "running"
+  },
+  {
+   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T22:05:37+09:00",
+   "last_activity_at": "2026-12-26T18:18:22+09:00",
+   "message_count": 488,
+   "status": "running"
+  },
+  {
+   "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_原価企画会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:48:15+09:00",
+   "last_activity_at": "2026-12-26T18:16:07+09:00",
+   "message_count": 473,
    "status": "running"
   },
   {
@@ -99,28 +121,6 @@
    "started_at": "2026-12-26T15:09:06+09:00",
    "last_activity_at": "2026-12-26T17:30:30+09:00",
    "message_count": 464,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-26T17:18:22+09:00",
-   "message_count": 488,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_原価企画会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:48:15+09:00",
-   "last_activity_at": "2026-12-26T17:16:07+09:00",
-   "message_count": 473,
    "status": "completed"
   },
   {
