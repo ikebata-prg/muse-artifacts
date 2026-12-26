@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T17:38:57+09:00",
+ "generated_at": "2026-12-26T17:43:57+09:00",
  "sessions": [
+  {
+   "id": "claude:ab195064-3421-4578-8448-49f07b6870cb",
+   "agent": "claude",
+   "title": "ObsidianのProjects_dashboardを設け、プロジェクトカードにガントチャートやかんばんボードを付けたが、やはり見にくいしなかなか見に行かない",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-26T17:42:26+09:00",
+   "last_activity_at": "2026-12-26T17:42:55+09:00",
+   "message_count": 60,
+   "status": "running"
+  },
+  {
+   "id": "claude:ac3096b4-32f7-4ddc-ba98-fe529ad8f55b",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_非エンジニア向けAI活用WG_16_池端発表.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-26T14:58:57+09:00",
+   "last_activity_at": "2026-12-26T17:39:43+09:00",
+   "message_count": 511,
+   "status": "running"
+  },
   {
    "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
    "agent": "claude",
@@ -33,7 +55,7 @@
    "started_at": "2026-12-26T15:09:06+09:00",
    "last_activity_at": "2026-12-26T17:30:30+09:00",
    "message_count": 464,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
@@ -99,17 +121,6 @@
    "started_at": "2026-12-25T20:50:23+09:00",
    "last_activity_at": "2026-12-26T16:52:21+09:00",
    "message_count": 341,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ac3096b4-32f7-4ddc-ba98-fe529ad8f55b",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_非エンジニア向けAI活用WG_16_池端発表.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-26T14:58:57+09:00",
-   "last_activity_at": "2026-12-26T16:49:33+09:00",
-   "message_count": 511,
    "status": "completed"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-22T16:14:40+09:00",
    "last_activity_at": "2026-12-23T13:39:21+09:00",
    "message_count": 1906,
-   "status": "completed"
-  },
-  {
-   "id": "claude:d31580ca-7cff-4911-9dba-9510d3f8e5da",
-   "agent": "claude",
-   "title": "[@原価企画の進め方_20220707.pptx](file:///E:/02_会議/09_原価企画会議/1.検討/原価企画の進め方_20220707.pptx",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T10:09:55+09:00",
-   "last_activity_at": "2026-12-23T08:48:30+09:00",
-   "message_count": 434,
    "status": "completed"
   },
   {
