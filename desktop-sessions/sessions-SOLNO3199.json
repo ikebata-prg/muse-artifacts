@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T19:58:57+09:00",
+ "generated_at": "2026-12-26T20:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:17:41+09:00",
+   "last_activity_at": "2026-12-26T20:02:23+09:00",
+   "message_count": 544,
+   "status": "running"
+  },
+  {
+   "id": "claude:7c74e16f-0fb6-4028-ab00-7f3b3d6d9880",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_IGNITE_ユーザー管理打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-26T14:51:33+09:00",
+   "last_activity_at": "2026-12-26T20:01:51+09:00",
+   "message_count": 411,
+   "status": "running"
+  },
   {
    "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
    "agent": "claude",
@@ -11,7 +33,7 @@
    "started_at": "2026-12-25T20:50:23+09:00",
    "last_activity_at": "2026-12-26T19:52:21+09:00",
    "message_count": 341,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ac3096b4-32f7-4ddc-ba98-fe529ad8f55b",
@@ -66,28 +88,6 @@
    "started_at": "2026-12-25T21:48:15+09:00",
    "last_activity_at": "2026-12-26T19:16:07+09:00",
    "message_count": 473,
-   "status": "completed"
-  },
-  {
-   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:17:41+09:00",
-   "last_activity_at": "2026-12-26T19:02:23+09:00",
-   "message_count": 544,
-   "status": "completed"
-  },
-  {
-   "id": "claude:7c74e16f-0fb6-4028-ab00-7f3b3d6d9880",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_IGNITE_ユーザー管理打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-26T14:51:33+09:00",
-   "last_activity_at": "2026-12-26T19:01:51+09:00",
-   "message_count": 411,
    "status": "completed"
   },
   {
