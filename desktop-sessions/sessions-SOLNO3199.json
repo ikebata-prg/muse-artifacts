@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T14:48:57+09:00",
+ "generated_at": "2026-12-26T14:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7c74e16f-0fb6-4028-ab00-7f3b3d6d9880",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-26T14:51:33+09:00",
+   "last_activity_at": "2026-12-26T14:52:38+09:00",
+   "message_count": 9,
+   "status": "running"
+  },
+  {
+   "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_中国向けEser320開発打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T20:50:23+09:00",
+   "last_activity_at": "2026-12-26T14:52:21+09:00",
+   "message_count": 341,
+   "status": "running"
+  },
   {
    "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
    "agent": "claude",
@@ -44,17 +66,6 @@
    "started_at": "2026-12-25T21:17:41+09:00",
    "last_activity_at": "2026-12-26T14:02:23+09:00",
    "message_count": 544,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261221_中国向けEser320開発打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T20:50:23+09:00",
-   "last_activity_at": "2026-12-26T13:52:21+09:00",
-   "message_count": 341,
    "status": "completed"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-22T07:01:07+09:00",
    "last_activity_at": "2026-12-22T07:04:56+09:00",
    "message_count": 139,
-   "status": "completed"
-  },
-  {
-   "id": "claude:fb1958ef-6251-4b51-93d1-8de319ca743f",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-21T21:48:37+09:00",
-   "last_activity_at": "2026-12-21T23:57:11+09:00",
-   "message_count": 510,
    "status": "completed"
   },
   {
