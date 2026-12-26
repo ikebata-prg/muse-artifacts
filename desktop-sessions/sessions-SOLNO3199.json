@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-26T14:58:57+09:00",
+ "generated_at": "2026-12-26T15:03:57+09:00",
  "sessions": [
-  {
-   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-26T14:58:45+09:00",
-   "message_count": 315,
-   "status": "running"
-  },
   {
    "id": "claude:7c74e16f-0fb6-4028-ab00-7f3b3d6d9880",
    "agent": "claude",
@@ -20,8 +9,63 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-26T14:51:33+09:00",
-   "last_activity_at": "2026-12-26T14:57:44+09:00",
-   "message_count": 21,
+   "last_activity_at": "2026-12-26T15:03:50+09:00",
+   "message_count": 284,
+   "status": "running"
+  },
+  {
+   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T21:17:41+09:00",
+   "last_activity_at": "2026-12-26T15:02:23+09:00",
+   "message_count": 544,
+   "status": "running"
+  },
+  {
+   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-25T22:05:37+09:00",
+   "last_activity_at": "2026-12-26T15:02:14+09:00",
+   "message_count": 456,
+   "status": "running"
+  },
+  {
+   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
+   "agent": "claude",
+   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T23:38:30+09:00",
+   "last_activity_at": "2026-12-26T15:01:24+09:00",
+   "message_count": 538,
+   "status": "running"
+  },
+  {
+   "id": "claude:9afbb8b1-cf5c-4d71-9f1c-3cbd8210a70d",
+   "agent": "claude",
+   "title": "claude -r \"7c74e16f-0fb6-4028-ab00-7f3b3d6d9880\"",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-26T15:01:17+09:00",
+   "last_activity_at": "2026-12-26T15:01:20+09:00",
+   "message_count": 31,
+   "status": "running"
+  },
+  {
+   "id": "claude:ac3096b4-32f7-4ddc-ba98-fe529ad8f55b",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-26T14:58:57+09:00",
+   "last_activity_at": "2026-12-26T15:00:36+09:00",
+   "message_count": 10,
    "status": "running"
   },
   {
@@ -33,7 +77,7 @@
    "started_at": "2026-12-25T20:50:23+09:00",
    "last_activity_at": "2026-12-26T14:52:21+09:00",
    "message_count": 341,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
@@ -55,17 +99,6 @@
    "started_at": "2026-12-25T21:48:15+09:00",
    "last_activity_at": "2026-12-26T14:16:07+09:00",
    "message_count": 473,
-   "status": "completed"
-  },
-  {
-   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:17:41+09:00",
-   "last_activity_at": "2026-12-26T14:02:23+09:00",
-   "message_count": 544,
    "status": "completed"
   },
   {
@@ -187,17 +220,6 @@
    "started_at": "2026-12-25T08:49:56+09:00",
    "last_activity_at": "2026-12-25T14:13:30+09:00",
    "message_count": 130,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b39ab749-249a-4ad9-b1bd-51ca4111de96",
-   "agent": "claude",
-   "title": "C:\\Users\\0001375\\Documents\\Obsidian Vault\\1_Projects\\社内DX\\AI活用WG（非エンジニア） 本日の第16回",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T23:38:30+09:00",
-   "last_activity_at": "2026-12-25T14:12:38+09:00",
-   "message_count": 535,
    "status": "completed"
   },
   {
@@ -528,28 +550,6 @@
    "started_at": "2026-12-22T09:13:00+09:00",
    "last_activity_at": "2026-12-22T09:20:39+09:00",
    "message_count": 14,
-   "status": "completed"
-  },
-  {
-   "id": "claude:28c7e362-f592-4dec-9479-3ff06a12fdce",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261221_IGNITE_デバイスサイズ縮小打ち合わせ_",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T09:05:11+09:00",
-   "last_activity_at": "2026-12-22T09:12:46+09:00",
-   "message_count": 14,
-   "status": "completed"
-  },
-  {
-   "id": "claude:a110a53d-ee87-42cc-92af-ded8cdbfc045",
-   "agent": "claude",
-   "title": "今日の日付は 2026-12-22 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T07:01:07+09:00",
-   "last_activity_at": "2026-12-22T07:04:56+09:00",
-   "message_count": 139,
    "status": "completed"
   },
   {
