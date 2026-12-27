@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T23:03:57+09:00",
+ "generated_at": "2026-12-27T23:08:57+09:00",
  "sessions": [
-  {
-   "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_取説Web化進捗報告.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T22:40:06+09:00",
-   "last_activity_at": "2026-12-27T23:01:53+09:00",
-   "message_count": 505,
-   "status": "running"
-  },
   {
    "id": "claude:ae72384c-2ea6-4c43-b303-ff94493867a4",
    "agent": "claude",
@@ -20,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T22:30:21+09:00",
-   "last_activity_at": "2026-12-27T22:58:52+09:00",
-   "message_count": 422,
+   "last_activity_at": "2026-12-27T23:08:32+09:00",
+   "message_count": 568,
+   "status": "running"
+  },
+  {
+   "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
+   "agent": "claude",
+   "title": "goals.md の 25 行目のスレッド「Hearth ダッシュボードの運用開始（デスクトップPC）」を進めたい。 概要：2026-11-07 に配置を確定し",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T23:05:51+09:00",
+   "last_activity_at": "2026-12-27T23:07:19+09:00",
+   "message_count": 157,
+   "status": "running"
+  },
+  {
+   "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_取説Web化進捗報告.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T22:40:06+09:00",
+   "last_activity_at": "2026-12-27T23:04:56+09:00",
+   "message_count": 506,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-24T09:53:50+09:00",
    "last_activity_at": "2026-12-24T09:54:00+09:00",
    "message_count": 54,
-   "status": "completed"
-  },
-  {
-   "id": "claude:584b0a96-7282-4615-8f0d-7ffd63b88613",
-   "agent": "claude",
-   "title": "本部間の課題共有と取り組みの進捗報告 を目的として毎月定例で行われる本部長会議の（Meetly Scribe用の）プロジェクトカードの元ネタを作りたい。",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T11:18:33+09:00",
-   "last_activity_at": "2026-12-24T09:53:43+09:00",
-   "message_count": 400,
    "status": "completed"
   },
   {
