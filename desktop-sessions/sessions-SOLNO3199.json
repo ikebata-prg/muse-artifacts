@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T15:38:57+09:00",
+ "generated_at": "2026-12-27T15:43:57+09:00",
  "sessions": [
   {
    "id": "claude:ba3361b1-dd42-444f-8657-f56111a38411",
@@ -9,8 +9,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T15:30:59+09:00",
-   "last_activity_at": "2026-12-27T15:38:55+09:00",
-   "message_count": 204,
+   "last_activity_at": "2026-12-27T15:40:38+09:00",
+   "message_count": 211,
    "status": "running"
   },
   {
@@ -33,7 +33,7 @@
    "started_at": "2026-12-26T14:51:33+09:00",
    "last_activity_at": "2026-12-27T15:31:37+09:00",
    "message_count": 414,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ab195064-3421-4578-8448-49f07b6870cb",
@@ -44,7 +44,7 @@
    "started_at": "2026-12-26T17:42:26+09:00",
    "last_activity_at": "2026-12-27T15:30:28+09:00",
    "message_count": 497,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:b53a695b-5232-4617-8f07-a090da671202",
@@ -55,7 +55,7 @@
    "started_at": "2026-12-26T17:15:50+09:00",
    "last_activity_at": "2026-12-27T15:29:35+09:00",
    "message_count": 498,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:f1a8773c-3436-4021-8808-d69ed71398bc",
@@ -66,7 +66,7 @@
    "started_at": "2026-12-23T10:10:56+09:00",
    "last_activity_at": "2026-12-27T15:29:05+09:00",
    "message_count": 363,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
@@ -77,7 +77,7 @@
    "started_at": "2026-12-25T22:05:37+09:00",
    "last_activity_at": "2026-12-27T15:29:05+09:00",
    "message_count": 490,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ce0a5844-4edf-4dc7-bea9-24590e752799",
@@ -88,7 +88,7 @@
    "started_at": "2026-12-25T20:50:23+09:00",
    "last_activity_at": "2026-12-27T15:29:05+09:00",
    "message_count": 345,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:d522e6df-7404-4b75-a1b7-2b0e5385c8b0",
@@ -99,7 +99,7 @@
    "started_at": "2026-12-26T15:09:06+09:00",
    "last_activity_at": "2026-12-27T15:29:05+09:00",
    "message_count": 468,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:c667e772-e37b-40f7-8318-35e6e86c9da8",
