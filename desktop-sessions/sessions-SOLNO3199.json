@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T04:53:57+09:00",
+ "generated_at": "2026-12-28T04:58:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_取説Web化進捗報告.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T22:40:06+09:00",
+   "last_activity_at": "2026-12-28T04:54:55+09:00",
+   "message_count": 537,
+   "status": "running"
+  },
   {
    "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-27T23:05:51+09:00",
    "last_activity_at": "2026-12-28T04:21:05+09:00",
    "message_count": 206,
-   "status": "completed"
-  },
-  {
-   "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261223_取説Web化進捗報告.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T22:40:06+09:00",
-   "last_activity_at": "2026-12-28T03:54:55+09:00",
-   "message_count": 537,
    "status": "completed"
   },
   {
