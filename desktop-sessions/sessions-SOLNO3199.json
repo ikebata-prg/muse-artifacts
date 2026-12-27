@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T06:18:57+09:00",
+ "generated_at": "2026-12-28T06:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
+   "agent": "claude",
+   "title": "goals.md の 25 行目のスレッド「Hearth ダッシュボードの運用開始（デスクトップPC）」を進めたい。 概要：2026-11-07 に配置を確定し",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T23:05:51+09:00",
+   "last_activity_at": "2026-12-28T06:21:05+09:00",
+   "message_count": 206,
+   "status": "running"
+  },
   {
    "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-27T22:40:06+09:00",
    "last_activity_at": "2026-12-28T05:54:55+09:00",
    "message_count": 537,
-   "status": "completed"
-  },
-  {
-   "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
-   "agent": "claude",
-   "title": "goals.md の 25 行目のスレッド「Hearth ダッシュボードの運用開始（デスクトップPC）」を進めたい。 概要：2026-11-07 に配置を確定し",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T23:05:51+09:00",
-   "last_activity_at": "2026-12-28T05:21:05+09:00",
-   "message_count": 206,
    "status": "completed"
   },
   {
@@ -443,6 +443,17 @@
    "status": "completed"
   },
   {
+   "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
+   "agent": "claude",
+   "title": "[@20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md](file:///C:/Users/0001375/Documents/O",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-24T16:22:38+09:00",
+   "last_activity_at": "2026-12-25T00:29:04+09:00",
+   "message_count": 1851,
+   "status": "completed"
+  },
+  {
    "id": "claude:1a834e7b-c008-47bc-8ba9-e61270b6ca64",
    "agent": "claude",
    "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画kaigi _20261224221",
@@ -517,17 +528,6 @@
    "started_at": "2026-12-24T09:57:14+09:00",
    "last_activity_at": "2026-12-24T09:57:45+09:00",
    "message_count": 54,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c9a7f75c-344d-439f-be04-72382125ab21",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T13:45:07+09:00",
-   "last_activity_at": "2026-12-24T09:56:59+09:00",
-   "message_count": 330,
    "status": "completed"
   },
   {
