@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T08:53:57+09:00",
+ "generated_at": "2026-12-28T08:58:57+09:00",
  "sessions": [
   {
    "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T08:46:33+09:00",
-   "last_activity_at": "2026-12-28T08:53:01+09:00",
-   "message_count": 207,
+   "last_activity_at": "2026-12-28T08:58:08+09:00",
+   "message_count": 272,
+   "status": "running"
+  },
+  {
+   "id": "claude:a4f187f9-85b1-4af7-86bd-9004449d9738",
+   "agent": "claude",
+   "title": "2027年の新年の挨拶として、企画戦略本部、ものづくり本部全員に向けて短いスピーチをする必要がある。今年2026年に進めてきたことを踏まえ、2027年の市場の見",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T08:54:38+09:00",
+   "last_activity_at": "2026-12-28T08:55:58+09:00",
+   "message_count": 99,
    "status": "running"
   },
   {
@@ -22,7 +33,7 @@
    "started_at": "2026-12-27T22:30:21+09:00",
    "last_activity_at": "2026-12-28T08:44:40+09:00",
    "message_count": 748,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-24T09:57:50+09:00",
    "last_activity_at": "2026-12-24T09:58:00+09:00",
    "message_count": 53,
-   "status": "completed"
-  },
-  {
-   "id": "claude:c8593341-c17c-4469-a554-f0bbd0218e1c",
-   "agent": "claude",
-   "title": "meetly-scribe で、直近の議事録を検索して",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T09:57:14+09:00",
-   "last_activity_at": "2026-12-24T09:57:45+09:00",
-   "message_count": 54,
    "status": "completed"
   },
   {
