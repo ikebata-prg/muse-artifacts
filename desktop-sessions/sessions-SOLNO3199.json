@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T22:38:57+09:00",
+ "generated_at": "2026-12-27T22:43:57+09:00",
  "sessions": [
   {
    "id": "claude:ae72384c-2ea6-4c43-b303-ff94493867a4",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T22:30:21+09:00",
-   "last_activity_at": "2026-12-27T22:35:18+09:00",
-   "message_count": 129,
+   "last_activity_at": "2026-12-27T22:43:18+09:00",
+   "message_count": 150,
+   "status": "running"
+  },
+  {
+   "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-27T22:40:06+09:00",
+   "last_activity_at": "2026-12-27T22:42:06+09:00",
+   "message_count": 10,
    "status": "running"
   },
   {
@@ -20,8 +31,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T22:15:57+09:00",
-   "last_activity_at": "2026-12-27T22:32:07+09:00",
-   "message_count": 253,
+   "last_activity_at": "2026-12-27T22:41:56+09:00",
+   "message_count": 257,
    "status": "running"
   },
   {
@@ -33,7 +44,7 @@
    "started_at": "2026-12-27T22:22:47+09:00",
    "last_activity_at": "2026-12-27T22:31:48+09:00",
    "message_count": 16,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:b9e8e298-d674-42f0-98b0-17c05d2515f1",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-22T11:18:33+09:00",
    "last_activity_at": "2026-12-24T09:53:43+09:00",
    "message_count": 400,
-   "status": "completed"
-  },
-  {
-   "id": "claude:56e50f2c-94fd-4e10-b58c-94e7f78fe8f8",
-   "agent": "claude",
-   "title": "meetly-scribe で、直近の議事録を検索して",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T09:50:23+09:00",
-   "last_activity_at": "2026-12-24T09:50:33+09:00",
-   "message_count": 54,
    "status": "completed"
   },
   {
