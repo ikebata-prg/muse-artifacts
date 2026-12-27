@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T23:23:57+09:00",
+ "generated_at": "2026-12-27T23:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
+   "agent": "claude",
+   "title": "goals.md の 25 行目のスレッド「Hearth ダッシュボードの運用開始（デスクトップPC）」を進めたい。 概要：2026-11-07 に配置を確定し",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T23:05:51+09:00",
+   "last_activity_at": "2026-12-27T23:25:31+09:00",
+   "message_count": 206,
+   "status": "running"
+  },
   {
    "id": "claude:ae72384c-2ea6-4c43-b303-ff94493867a4",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T22:30:21+09:00",
-   "last_activity_at": "2026-12-27T23:23:41+09:00",
-   "message_count": 638,
+   "last_activity_at": "2026-12-27T23:24:28+09:00",
+   "message_count": 660,
    "status": "running"
   },
   {
@@ -22,17 +33,6 @@
    "started_at": "2026-12-27T20:40:31+09:00",
    "last_activity_at": "2026-12-27T23:23:30+09:00",
    "message_count": 1110,
-   "status": "running"
-  },
-  {
-   "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
-   "agent": "claude",
-   "title": "goals.md の 25 行目のスレッド「Hearth ダッシュボードの運用開始（デスクトップPC）」を進めたい。 概要：2026-11-07 に配置を確定し",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T23:05:51+09:00",
-   "last_activity_at": "2026-12-27T23:22:28+09:00",
-   "message_count": 205,
    "status": "running"
   },
   {
