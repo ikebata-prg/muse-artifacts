@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T06:13:57+09:00",
+ "generated_at": "2026-12-28T06:18:57+09:00",
  "sessions": [
   {
    "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
@@ -440,17 +440,6 @@
    "started_at": "2026-12-25T07:00:14+09:00",
    "last_activity_at": "2026-12-25T07:04:51+09:00",
    "message_count": 166,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
-   "agent": "claude",
-   "title": "[@20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md](file:///C:/Users/0001375/Documents/O",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T16:22:38+09:00",
-   "last_activity_at": "2026-12-25T00:29:04+09:00",
-   "message_count": 1851,
    "status": "completed"
   },
   {
