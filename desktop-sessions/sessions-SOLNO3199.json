@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T05:28:57+09:00",
+ "generated_at": "2026-12-28T05:33:57+09:00",
  "sessions": [
   {
    "id": "claude:7739a87f-c0cf-4ee8-99dc-fa2e3f0aa80d",
@@ -11,7 +11,7 @@
    "started_at": "2026-12-27T23:05:51+09:00",
    "last_activity_at": "2026-12-28T05:21:05+09:00",
    "message_count": 206,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
@@ -33,28 +33,6 @@
    "started_at": "2026-12-27T22:30:21+09:00",
    "last_activity_at": "2026-12-28T00:31:44+09:00",
    "message_count": 746,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b9e8e298-d674-42f0-98b0-17c05d2515f1",
-   "agent": "claude",
-   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T20:40:31+09:00",
-   "last_activity_at": "2026-12-27T23:23:30+09:00",
-   "message_count": 1110,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ba3361b1-dd42-444f-8657-f56111a38411",
-   "agent": "claude",
-   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T15:30:59+09:00",
-   "last_activity_at": "2026-12-27T22:50:27+09:00",
-   "message_count": 1105,
    "status": "completed"
   },
   {
@@ -99,28 +77,6 @@
    "started_at": "2026-12-27T20:00:41+09:00",
    "last_activity_at": "2026-12-27T20:08:47+09:00",
    "message_count": 294,
-   "status": "completed"
-  },
-  {
-   "id": "claude:11288e9d-d97a-42ae-af39-21b9fca9c5c6",
-   "agent": "claude",
-   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T17:06:36+09:00",
-   "last_activity_at": "2026-12-27T20:05:16+09:00",
-   "message_count": 1252,
-   "status": "completed"
-  },
-  {
-   "id": "claude:d864b0eb-433f-49ce-ad73-291d7aedd523",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261222_HD経営会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T21:17:41+09:00",
-   "last_activity_at": "2026-12-27T15:52:55+09:00",
-   "message_count": 547,
    "status": "completed"
   },
   {
