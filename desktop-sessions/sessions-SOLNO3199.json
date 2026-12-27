@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T20:58:57+09:00",
+ "generated_at": "2026-12-27T21:03:58+09:00",
  "sessions": [
   {
    "id": "claude:b9e8e298-d674-42f0-98b0-17c05d2515f1",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T20:40:31+09:00",
-   "last_activity_at": "2026-12-27T20:51:32+09:00",
-   "message_count": 334,
+   "last_activity_at": "2026-12-27T21:02:37+09:00",
+   "message_count": 360,
+   "status": "running"
+  },
+  {
+   "id": "claude:4c797101-901a-45f1-9eac-e7b044810d3f",
+   "agent": "claude",
+   "title": "DX認定については既に取得できており、Webサイトも更新されている。 https://www.takazono.co.jp/company/dx.html プロ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T21:00:02+09:00",
+   "last_activity_at": "2026-12-27T21:01:23+09:00",
+   "message_count": 128,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-24T07:01:08+09:00",
    "last_activity_at": "2026-12-24T07:04:44+09:00",
    "message_count": 137,
-   "status": "completed"
-  },
-  {
-   "id": "claude:d2471a5a-cab9-42cc-9db1-059a80341545",
-   "agent": "claude",
-   "title": "[@Agenda - 20261222_HD経営会議.md](file:///C:/Users/0001375/Documents/Obsidian Vault",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T20:03:37+09:00",
-   "last_activity_at": "2026-12-23T22:06:01+09:00",
-   "message_count": 464,
    "status": "completed"
   },
   {
