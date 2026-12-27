@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T22:48:57+09:00",
+ "generated_at": "2026-12-27T22:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:ba3361b1-dd42-444f-8657-f56111a38411",
+   "agent": "claude",
+   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T15:30:59+09:00",
+   "last_activity_at": "2026-12-27T22:50:27+09:00",
+   "message_count": 1105,
+   "status": "running"
+  },
   {
    "id": "claude:ae72384c-2ea6-4c43-b303-ff94493867a4",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T22:30:21+09:00",
-   "last_activity_at": "2026-12-27T22:48:49+09:00",
-   "message_count": 291,
+   "last_activity_at": "2026-12-27T22:50:25+09:00",
+   "message_count": 350,
    "status": "running"
   },
   {
@@ -20,8 +31,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T22:40:06+09:00",
-   "last_activity_at": "2026-12-27T22:48:00+09:00",
-   "message_count": 21,
+   "last_activity_at": "2026-12-27T22:49:45+09:00",
+   "message_count": 24,
    "status": "running"
   },
   {
@@ -33,7 +44,7 @@
    "started_at": "2026-12-27T22:15:57+09:00",
    "last_activity_at": "2026-12-27T22:41:56+09:00",
    "message_count": 257,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:9bf92916-5236-4c3c-b007-c133e1c96acf",
@@ -88,17 +99,6 @@
    "started_at": "2026-12-27T17:06:36+09:00",
    "last_activity_at": "2026-12-27T20:05:16+09:00",
    "message_count": 1252,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ba3361b1-dd42-444f-8657-f56111a38411",
-   "agent": "claude",
-   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T15:30:59+09:00",
-   "last_activity_at": "2026-12-27T17:57:52+09:00",
-   "message_count": 1104,
    "status": "completed"
   },
   {
