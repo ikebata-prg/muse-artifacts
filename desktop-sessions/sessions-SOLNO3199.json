@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T20:13:57+09:00",
+ "generated_at": "2026-12-27T20:18:57+09:00",
  "sessions": [
   {
    "id": "claude:c9ec9606-3916-4095-b00c-64fe54af7217",
@@ -11,7 +11,7 @@
    "started_at": "2026-12-27T20:00:41+09:00",
    "last_activity_at": "2026-12-27T20:08:47+09:00",
    "message_count": 294,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:11288e9d-d97a-42ae-af39-21b9fca9c5c6",
@@ -22,7 +22,7 @@
    "started_at": "2026-12-27T17:06:36+09:00",
    "last_activity_at": "2026-12-27T20:05:16+09:00",
    "message_count": 1252,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:ba3361b1-dd42-444f-8657-f56111a38411",
