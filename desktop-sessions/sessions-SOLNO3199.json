@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T06:58:57+09:00",
+ "generated_at": "2026-12-28T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:da49b394-3f81-4e88-a5ec-ef6728d49bd4",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-28 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T07:00:30+09:00",
+   "last_activity_at": "2026-12-28T07:02:39+09:00",
+   "message_count": 109,
+   "status": "running"
+  },
   {
    "id": "claude:7c82cff3-9cd4-45ca-958f-6c2d6f59b23c",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-22T13:45:07+09:00",
    "last_activity_at": "2026-12-24T09:56:59+09:00",
    "message_count": 330,
-   "status": "completed"
-  },
-  {
-   "id": "claude:50ba3132-8f2f-45a0-a5bc-e921d1f5bfae",
-   "agent": "claude",
-   "title": "meetly-scribe で、直近の議事録を検索して",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T09:53:50+09:00",
-   "last_activity_at": "2026-12-24T09:54:00+09:00",
-   "message_count": 54,
    "status": "completed"
   },
   {
