@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T19:58:57+09:00",
+ "generated_at": "2026-12-27T20:03:57+09:00",
  "sessions": [
   {
    "id": "claude:11288e9d-d97a-42ae-af39-21b9fca9c5c6",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-27T17:06:36+09:00",
-   "last_activity_at": "2026-12-27T19:58:46+09:00",
-   "message_count": 1070,
+   "last_activity_at": "2026-12-27T20:03:55+09:00",
+   "message_count": 1189,
+   "status": "running"
+  },
+  {
+   "id": "claude:c9ec9606-3916-4095-b00c-64fe54af7217",
+   "agent": "claude",
+   "title": "対象週ラベルは 2026-W52-1221 です。 週開始日（月曜）は 2026-12-21、週終了日（日曜）は 2026-12-27 です。 対象週7日分の日",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T20:00:41+09:00",
+   "last_activity_at": "2026-12-27T20:03:23+09:00",
+   "message_count": 227,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-23T08:54:00+09:00",
    "last_activity_at": "2026-12-23T21:20:26+09:00",
    "message_count": 917,
-   "status": "completed"
-  },
-  {
-   "id": "claude:cadd2e17-ac97-4157-b27e-f9f3abdf89f9",
-   "agent": "claude",
-   "title": "Windows formsde",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-22T16:52:39+09:00",
-   "last_activity_at": "2026-12-23T19:59:34+09:00",
-   "message_count": 82,
    "status": "completed"
   },
   {
