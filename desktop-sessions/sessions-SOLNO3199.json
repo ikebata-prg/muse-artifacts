@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-27T17:03:57+09:00",
+ "generated_at": "2026-12-27T17:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:11288e9d-d97a-42ae-af39-21b9fca9c5c6",
+   "agent": "claude",
+   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-27T17:06:36+09:00",
+   "last_activity_at": "2026-12-27T17:08:56+09:00",
+   "message_count": 124,
+   "status": "running"
+  },
   {
    "id": "claude:ba3361b1-dd42-444f-8657-f56111a38411",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-22T16:52:39+09:00",
    "last_activity_at": "2026-12-23T19:59:34+09:00",
    "message_count": 82,
-   "status": "completed"
-  },
-  {
-   "id": "claude:840f434b-517d-43c3-8f4b-1a0d201a6d1b",
-   "agent": "claude",
-   "title": "[@Note - 展示会情報提供アプリの要件と検討.md](file:///C:/Users/0001375/Documents/Obsidian Vault/",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-23T19:31:53+09:00",
-   "last_activity_at": "2026-12-23T19:57:50+09:00",
-   "message_count": 260,
    "status": "completed"
   },
   {
