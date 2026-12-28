@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T09:03:57+09:00",
+ "generated_at": "2026-12-28T09:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
+   "agent": "claude",
+   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T08:46:33+09:00",
+   "last_activity_at": "2026-12-28T09:08:56+09:00",
+   "message_count": 287,
+   "status": "running"
+  },
   {
    "id": "claude:a4f187f9-85b1-4af7-86bd-9004449d9738",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-28T08:54:38+09:00",
    "last_activity_at": "2026-12-28T09:02:30+09:00",
    "message_count": 119,
-   "status": "running"
-  },
-  {
-   "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
-   "agent": "claude",
-   "title": "@0_Inbox/20261226_handoff_個人ダッシュボード.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T08:46:33+09:00",
-   "last_activity_at": "2026-12-28T08:58:08+09:00",
-   "message_count": 272,
    "status": "running"
   },
   {
