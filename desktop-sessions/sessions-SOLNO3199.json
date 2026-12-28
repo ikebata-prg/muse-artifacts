@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T14:38:57+09:00",
+ "generated_at": "2026-12-28T14:43:57+09:00",
  "sessions": [
+  {
+   "id": "claude:02b40d02-c077-4f1c-9211-924a9756964c",
+   "agent": "claude",
+   "title": "C--Users-0001375-Documents-Obsidian-Vault",
+   "project": "C--Users-0001375-Documents-Obsidian-Vault",
+   "workdir": "",
+   "started_at": "2026-12-28T14:39:56+09:00",
+   "last_activity_at": "2026-12-28T14:42:54+09:00",
+   "message_count": 6,
+   "status": "running"
+  },
   {
    "id": "claude:abedf564-9706-479b-982c-9c9855041797",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T14:38:32+09:00",
-   "last_activity_at": "2026-12-28T14:38:57+09:00",
-   "message_count": 98,
+   "last_activity_at": "2026-12-28T14:41:32+09:00",
+   "message_count": 150,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-24T16:22:38+09:00",
    "last_activity_at": "2026-12-25T00:29:04+09:00",
    "message_count": 1851,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1a834e7b-c008-47bc-8ba9-e61270b6ca64",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画kaigi _20261224221",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T22:16:13+09:00",
-   "last_activity_at": "2026-12-24T22:18:00+09:00",
-   "message_count": 12,
    "status": "completed"
   },
   {
