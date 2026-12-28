@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T14:48:57+09:00",
+ "generated_at": "2026-12-28T14:53:57+09:00",
  "sessions": [
   {
    "id": "claude:abedf564-9706-479b-982c-9c9855041797",
@@ -9,19 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T14:38:32+09:00",
-   "last_activity_at": "2026-12-28T14:48:20+09:00",
-   "message_count": 215,
+   "last_activity_at": "2026-12-28T14:51:23+09:00",
+   "message_count": 216,
    "status": "running"
   },
   {
    "id": "claude:02b40d02-c077-4f1c-9211-924a9756964c",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261228_製品戦略部打ち合わせ_20261228143",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T14:39:56+09:00",
-   "last_activity_at": "2026-12-28T14:42:54+09:00",
-   "message_count": 6,
+   "last_activity_at": "2026-12-28T14:49:59+09:00",
+   "message_count": 15,
    "status": "running"
   },
   {
