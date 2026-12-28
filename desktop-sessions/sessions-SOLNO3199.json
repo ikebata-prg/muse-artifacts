@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T19:33:57+09:00",
+ "generated_at": "2026-12-28T19:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:f3a88d85-5542-47a6-ac9a-ffe69b5bc3d3",
+   "agent": "claude",
+   "title": "goals.md の 26 行目のスレッド「社内共通ポリシーの配布方式」を進めたい。 概要：2026-10-30 の情シス打ち合わせで方式が固まった。タスクスケ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T19:37:37+09:00",
+   "last_activity_at": "2026-12-28T19:38:55+09:00",
+   "message_count": 137,
+   "status": "running"
+  },
   {
    "id": "claude:e6f2128c-9930-487b-8ce7-fce966c57459",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T19:15:08+09:00",
-   "last_activity_at": "2026-12-28T19:33:54+09:00",
-   "message_count": 237,
+   "last_activity_at": "2026-12-28T19:37:06+09:00",
+   "message_count": 263,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-25T08:49:56+09:00",
    "last_activity_at": "2026-12-25T14:13:30+09:00",
    "message_count": 130,
-   "status": "completed"
-  },
-  {
-   "id": "claude:89d9fcaa-0025-4d9f-b604-3f980ad76b75",
-   "agent": "claude",
-   "title": "[@Manual - Claude Codeを使い始めるときの準備事項（社内Bedrock版）.md#L102:102](file:///C:/Users/00",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T11:55:44+09:00",
-   "last_activity_at": "2026-12-25T14:12:34+09:00",
-   "message_count": 92,
    "status": "completed"
   },
   {
