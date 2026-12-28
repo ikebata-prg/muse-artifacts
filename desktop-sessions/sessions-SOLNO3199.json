@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T20:03:57+09:00",
+ "generated_at": "2026-12-28T20:08:57+09:00",
  "sessions": [
   {
    "id": "claude:f3a88d85-5542-47a6-ac9a-ffe69b5bc3d3",
@@ -9,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T19:37:37+09:00",
-   "last_activity_at": "2026-12-28T20:03:53+09:00",
-   "message_count": 336,
+   "last_activity_at": "2026-12-28T20:06:57+09:00",
+   "message_count": 337,
+   "status": "running"
+  },
+  {
+   "id": "claude:13fd6d55-136f-4846-84b9-06a02e813fb6",
+   "agent": "claude",
+   "title": "goals.md の 27 行目のスレッド「Zoom録音（パターン1）の文字起こしを large-v3 に切り替え」を進めたい。 概要：2026-10-01、常",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T19:45:02+09:00",
+   "last_activity_at": "2026-12-28T20:05:54+09:00",
+   "message_count": 284,
+   "status": "running"
+  },
+  {
+   "id": "claude:f8c63ad2-a8c8-403e-999a-297689f67b7e",
+   "agent": "claude",
+   "title": "[@20261228_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_b8cf9dda.md](fi",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T19:08:13+09:00",
+   "last_activity_at": "2026-12-28T20:05:34+09:00",
+   "message_count": 208,
    "status": "running"
   },
   {
@@ -25,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:13fd6d55-136f-4846-84b9-06a02e813fb6",
-   "agent": "claude",
-   "title": "goals.md の 27 行目のスレッド「Zoom録音（パターン1）の文字起こしを large-v3 に切り替え」を進めたい。 概要：2026-10-01、常",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T19:45:02+09:00",
-   "last_activity_at": "2026-12-28T20:02:51+09:00",
-   "message_count": 283,
-   "status": "running"
-  },
-  {
    "id": "claude:67285ded-0bce-4995-b77f-1283bb5bdd50",
    "agent": "claude",
    "title": "[@20261225_handoff_AI活用WG第2サイクル準備.md](file:///C:/Users/0001375/Documents/Obsidia",
@@ -44,17 +55,6 @@
    "started_at": "2026-12-28T15:13:12+09:00",
    "last_activity_at": "2026-12-28T19:20:15+09:00",
    "message_count": 777,
-   "status": "completed"
-  },
-  {
-   "id": "claude:f8c63ad2-a8c8-403e-999a-297689f67b7e",
-   "agent": "claude",
-   "title": "[@20261228_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_b8cf9dda.md](fi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T19:08:13+09:00",
-   "last_activity_at": "2026-12-28T19:20:15+09:00",
-   "message_count": 168,
    "status": "completed"
   },
   {
