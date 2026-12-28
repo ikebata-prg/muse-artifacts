@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T17:33:57+09:00",
+ "generated_at": "2026-12-28T17:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:abedf564-9706-479b-982c-9c9855041797",
+   "agent": "claude",
+   "title": "Claude/ops/reminders.md の 21 行目のリマインダーを完了させたい。 内容：【1時間キャッシュの1か月試行の判定】2026-12-01 ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T14:38:32+09:00",
+   "last_activity_at": "2026-12-28T17:38:30+09:00",
+   "message_count": 216,
+   "status": "running"
+  },
+  {
+   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
+   "agent": "claude",
+   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T10:37:10+09:00",
+   "last_activity_at": "2026-12-28T17:37:04+09:00",
+   "message_count": 274,
+   "status": "running"
+  },
   {
    "id": "claude:67285ded-0bce-4995-b77f-1283bb5bdd50",
    "agent": "claude",
@@ -9,8 +31,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T15:13:12+09:00",
-   "last_activity_at": "2026-12-28T17:33:53+09:00",
-   "message_count": 677,
+   "last_activity_at": "2026-12-28T17:36:48+09:00",
+   "message_count": 774,
    "status": "running"
   },
   {
@@ -22,7 +44,7 @@
    "started_at": "2026-12-28T16:54:23+09:00",
    "last_activity_at": "2026-12-28T17:26:35+09:00",
    "message_count": 364,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:679a14a7-098a-4e45-bc39-f973d852903b",
@@ -55,28 +77,6 @@
    "started_at": "2026-12-28T14:26:58+09:00",
    "last_activity_at": "2026-12-28T16:51:52+09:00",
    "message_count": 50,
-   "status": "completed"
-  },
-  {
-   "id": "claude:abedf564-9706-479b-982c-9c9855041797",
-   "agent": "claude",
-   "title": "Claude/ops/reminders.md の 21 行目のリマインダーを完了させたい。 内容：【1時間キャッシュの1か月試行の判定】2026-12-01 ",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T14:38:32+09:00",
-   "last_activity_at": "2026-12-28T16:38:30+09:00",
-   "message_count": 216,
-   "status": "completed"
-  },
-  {
-   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
-   "agent": "claude",
-   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T10:37:10+09:00",
-   "last_activity_at": "2026-12-28T16:37:04+09:00",
-   "message_count": 274,
    "status": "completed"
   },
   {
