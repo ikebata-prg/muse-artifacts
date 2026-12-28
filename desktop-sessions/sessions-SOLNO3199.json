@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T16:48:57+09:00",
+ "generated_at": "2026-12-28T16:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:3b2354b0-c783-4b2e-a868-e9dd4043ba74",
+   "agent": "claude",
+   "title": "[@20261228_handoff_ログ下書き_e3b5a12e.md](file:///C:/Users/0001375/Documents/Obsidia",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T14:26:58+09:00",
+   "last_activity_at": "2026-12-28T16:51:52+09:00",
+   "message_count": 50,
+   "status": "running"
+  },
   {
    "id": "claude:67285ded-0bce-4995-b77f-1283bb5bdd50",
    "agent": "claude",
@@ -9,8 +20,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T15:13:12+09:00",
-   "last_activity_at": "2026-12-28T16:41:46+09:00",
-   "message_count": 603,
+   "last_activity_at": "2026-12-28T16:51:52+09:00",
+   "message_count": 634,
+   "status": "running"
+  },
+  {
+   "id": "claude:679a14a7-098a-4e45-bc39-f973d852903b",
+   "agent": "claude",
+   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T15:45:45+09:00",
+   "last_activity_at": "2026-12-28T16:51:43+09:00",
+   "message_count": 215,
    "status": "running"
   },
   {
@@ -36,17 +58,6 @@
    "status": "completed"
   },
   {
-   "id": "claude:679a14a7-098a-4e45-bc39-f973d852903b",
-   "agent": "claude",
-   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T15:45:45+09:00",
-   "last_activity_at": "2026-12-28T16:04:36+09:00",
-   "message_count": 197,
-   "status": "completed"
-  },
-  {
    "id": "claude:74c41075-5b44-410a-b30f-4db83060ec0b",
    "agent": "claude",
    "title": "未解決の問い「PharmaKIOSKのベトナム受託可否」（Q-ゲルテック協業-001、プロジェクト：ゲルテック協業）を進めたい。 問い：受付機（PharmaKI",
@@ -66,17 +77,6 @@
    "started_at": "2026-12-28T14:39:56+09:00",
    "last_activity_at": "2026-12-28T14:49:59+09:00",
    "message_count": 15,
-   "status": "completed"
-  },
-  {
-   "id": "claude:3b2354b0-c783-4b2e-a868-e9dd4043ba74",
-   "agent": "claude",
-   "title": "[@20261228_handoff_ログ下書き_e3b5a12e.md](file:///C:/Users/0001375/Documents/Obsidia",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T14:26:58+09:00",
-   "last_activity_at": "2026-12-28T14:27:18+09:00",
-   "message_count": 47,
    "status": "completed"
   },
   {
