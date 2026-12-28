@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T10:33:57+09:00",
+ "generated_at": "2026-12-28T10:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
+   "agent": "claude",
+   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T10:37:10+09:00",
+   "last_activity_at": "2026-12-28T10:38:52+09:00",
+   "message_count": 147,
+   "status": "running"
+  },
   {
    "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2026-12-28T08:46:33+09:00",
    "last_activity_at": "2026-12-28T10:26:18+09:00",
    "message_count": 1039,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:871794e3-52c5-47dc-ad61-b26249a91cc3",
@@ -538,17 +549,6 @@
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T20:25:41+09:00",
    "last_activity_at": "2026-12-24T20:37:43+09:00",
-   "message_count": 16,
-   "status": "completed"
-  },
-  {
-   "id": "claude:25684afc-9c31-42b2-928d-aee2eb3a0677",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261224_本部長会議_20261224200952.t",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T20:10:01+09:00",
-   "last_activity_at": "2026-12-24T20:24:27+09:00",
    "message_count": 16,
    "status": "completed"
   },
