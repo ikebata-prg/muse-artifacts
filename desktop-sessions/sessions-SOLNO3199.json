@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T19:48:57+09:00",
+ "generated_at": "2026-12-28T19:53:57+09:00",
  "sessions": [
-  {
-   "id": "claude:13fd6d55-136f-4846-84b9-06a02e813fb6",
-   "agent": "claude",
-   "title": "goals.md の 27 行目のスレッド「Zoom録音（パターン1）の文字起こしを large-v3 に切り替え」を進めたい。 概要：2026-10-01、常",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T19:45:02+09:00",
-   "last_activity_at": "2026-12-28T19:48:53+09:00",
-   "message_count": 126,
-   "status": "running"
-  },
   {
    "id": "claude:f3a88d85-5542-47a6-ac9a-ffe69b5bc3d3",
    "agent": "claude",
@@ -20,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T19:37:37+09:00",
-   "last_activity_at": "2026-12-28T19:48:23+09:00",
-   "message_count": 166,
+   "last_activity_at": "2026-12-28T19:53:19+09:00",
+   "message_count": 190,
+   "status": "running"
+  },
+  {
+   "id": "claude:13fd6d55-136f-4846-84b9-06a02e813fb6",
+   "agent": "claude",
+   "title": "goals.md の 27 行目のスレッド「Zoom録音（パターン1）の文字起こしを large-v3 に切り替え」を進めたい。 概要：2026-10-01、常",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T19:45:02+09:00",
+   "last_activity_at": "2026-12-28T19:51:01+09:00",
+   "message_count": 178,
    "status": "running"
   },
   {
