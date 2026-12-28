@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T15:08:57+09:00",
+ "generated_at": "2026-12-28T15:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:67285ded-0bce-4995-b77f-1283bb5bdd50",
+   "agent": "claude",
+   "title": "[@20261225_handoff_AI活用WG第2サイクル準備.md](file:///C:/Users/0001375/Documents/Obsidia",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T15:13:12+09:00",
+   "last_activity_at": "2026-12-28T15:13:23+09:00",
+   "message_count": 39,
+   "status": "running"
+  },
   {
    "id": "claude:74c41075-5b44-410a-b30f-4db83060ec0b",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2026-12-28T11:01:35+09:00",
    "last_activity_at": "2026-12-28T15:01:29+09:00",
    "message_count": 243,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:abedf564-9706-479b-982c-9c9855041797",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-25T07:00:14+09:00",
    "last_activity_at": "2026-12-25T07:04:51+09:00",
    "message_count": 166,
-   "status": "completed"
-  },
-  {
-   "id": "claude:6c82d137-8ef5-4e3b-a8de-2d3102207a3b",
-   "agent": "claude",
-   "title": "[@20261224_handoff_議事録アプリ出席者取り直しと代マーク例外.md](file:///C:/Users/0001375/Documents/O",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T16:22:38+09:00",
-   "last_activity_at": "2026-12-25T00:29:04+09:00",
-   "message_count": 1851,
    "status": "completed"
   },
   {
