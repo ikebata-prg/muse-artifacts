@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T10:08:57+09:00",
+ "generated_at": "2026-12-28T10:13:57+09:00",
  "sessions": [
+  {
+   "id": "claude:871794e3-52c5-47dc-ad61-b26249a91cc3",
+   "agent": "claude",
+   "title": "未解決の問い「芯管金型4個取り化の増産見込み数値」（Q-70S分包紙生産設備グランドデザイン-021、プロジェクト：70S分包紙生産設備グランドデザイン）を進め",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T10:11:54+09:00",
+   "last_activity_at": "2026-12-28T10:12:50+09:00",
+   "message_count": 143,
+   "status": "running"
+  },
   {
    "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T08:46:33+09:00",
-   "last_activity_at": "2026-12-28T10:07:25+09:00",
-   "message_count": 792,
+   "last_activity_at": "2026-12-28T10:12:49+09:00",
+   "message_count": 846,
    "status": "running"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-24T20:10:01+09:00",
    "last_activity_at": "2026-12-24T20:24:27+09:00",
    "message_count": 16,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5ca32a51-4584-414e-8366-f10502ba9aba",
-   "agent": "claude",
-   "title": "meetly-scribe で、直近の議事録を検索して",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T09:57:50+09:00",
-   "last_activity_at": "2026-12-24T09:58:00+09:00",
-   "message_count": 53,
    "status": "completed"
   },
   {
