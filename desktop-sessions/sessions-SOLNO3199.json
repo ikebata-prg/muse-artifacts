@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T10:38:57+09:00",
+ "generated_at": "2026-12-28T10:43:57+09:00",
  "sessions": [
   {
    "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T10:37:10+09:00",
-   "last_activity_at": "2026-12-28T10:38:52+09:00",
-   "message_count": 147,
+   "last_activity_at": "2026-12-28T10:43:33+09:00",
+   "message_count": 273,
+   "status": "running"
+  },
+  {
+   "id": "claude:a4f187f9-85b1-4af7-86bd-9004449d9738",
+   "agent": "claude",
+   "title": "2027年の新年の挨拶として、企画戦略本部、ものづくり本部全員に向けて短いスピーチをする必要がある。今年2026年に進めてきたことを踏まえ、2027年の市場の見",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T08:54:38+09:00",
+   "last_activity_at": "2026-12-28T10:41:32+09:00",
+   "message_count": 233,
    "status": "running"
   },
   {
@@ -33,17 +44,6 @@
    "started_at": "2026-12-28T10:11:54+09:00",
    "last_activity_at": "2026-12-28T10:22:44+09:00",
    "message_count": 300,
-   "status": "completed"
-  },
-  {
-   "id": "claude:a4f187f9-85b1-4af7-86bd-9004449d9738",
-   "agent": "claude",
-   "title": "2027年の新年の挨拶として、企画戦略本部、ものづくり本部全員に向けて短いスピーチをする必要がある。今年2026年に進めてきたことを踏まえ、2027年の市場の見",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T08:54:38+09:00",
-   "last_activity_at": "2026-12-28T09:47:03+09:00",
-   "message_count": 205,
    "status": "completed"
   },
   {
