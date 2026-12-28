@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-29T06:58:57+09:00",
+ "generated_at": "2026-12-29T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:d4f805dd-041b-4eb7-866a-7ddb5604bf15",
+   "agent": "claude",
+   "title": "今日の日付は 2026-12-29 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-29T07:00:47+09:00",
+   "last_activity_at": "2026-12-29T07:02:19+09:00",
+   "message_count": 103,
+   "status": "running"
+  },
   {
    "id": "claude:f8c63ad2-a8c8-403e-999a-297689f67b7e",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-25T11:56:26+09:00",
    "last_activity_at": "2026-12-25T15:08:29+09:00",
    "message_count": 188,
-   "status": "completed"
-  },
-  {
-   "id": "claude:cba1251f-0f24-479d-8f6a-260a65a69fa6",
-   "agent": "claude",
-   "title": "[@20261225_handoff_AI活用WG第2サイクル準備.md](file:///C:/Users/0001375/Documents/Obsidia",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T14:13:38+09:00",
-   "last_activity_at": "2026-12-25T14:15:41+09:00",
-   "message_count": 95,
    "status": "completed"
   },
   {
