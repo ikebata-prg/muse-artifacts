@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T10:58:57+09:00",
+ "generated_at": "2026-12-28T11:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:74c41075-5b44-410a-b30f-4db83060ec0b",
+   "agent": "claude",
+   "title": "未解決の問い「PharmaKIOSKのベトナム受託可否」（Q-ゲルテック協業-001、プロジェクト：ゲルテック協業）を進めたい。 問い：受付機（PharmaKI",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T11:01:35+09:00",
+   "last_activity_at": "2026-12-28T11:03:56+09:00",
+   "message_count": 193,
+   "status": "running"
+  },
   {
    "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-24T20:38:52+09:00",
    "last_activity_at": "2026-12-24T20:40:00+09:00",
    "message_count": 12,
-   "status": "completed"
-  },
-  {
-   "id": "claude:19fef38f-5081-4c44-8f22-3250ac23875a",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画_20261224202533.tx",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T20:25:41+09:00",
-   "last_activity_at": "2026-12-24T20:37:43+09:00",
-   "message_count": 16,
    "status": "completed"
   },
   {
