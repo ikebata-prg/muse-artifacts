@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T11:33:57+09:00",
+ "generated_at": "2026-12-28T11:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
+   "agent": "claude",
+   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T10:37:10+09:00",
+   "last_activity_at": "2026-12-28T11:37:04+09:00",
+   "message_count": 274,
+   "status": "running"
+  },
   {
    "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
    "agent": "claude",
@@ -22,17 +33,6 @@
    "started_at": "2026-12-28T11:01:35+09:00",
    "last_activity_at": "2026-12-28T11:09:01+09:00",
    "message_count": 243,
-   "status": "completed"
-  },
-  {
-   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
-   "agent": "claude",
-   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T10:37:10+09:00",
-   "last_activity_at": "2026-12-28T10:46:36+09:00",
-   "message_count": 274,
    "status": "completed"
   },
   {
