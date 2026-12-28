@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T16:58:57+09:00",
+ "generated_at": "2026-12-28T17:03:57+09:00",
  "sessions": [
   {
    "id": "claude:b8cf9dda-fdb1-4abe-bbf3-b4ae99ca93cb",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-28T16:54:23+09:00",
-   "last_activity_at": "2026-12-28T16:58:53+09:00",
-   "message_count": 194,
+   "last_activity_at": "2026-12-28T17:03:48+09:00",
+   "message_count": 252,
+   "status": "running"
+  },
+  {
+   "id": "claude:74c41075-5b44-410a-b30f-4db83060ec0b",
+   "agent": "claude",
+   "title": "未解決の問い「PharmaKIOSKのベトナム受託可否」（Q-ゲルテック協業-001、プロジェクト：ゲルテック協業）を進めたい。 問い：受付機（PharmaKI",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T11:01:35+09:00",
+   "last_activity_at": "2026-12-28T17:01:29+09:00",
+   "message_count": 243,
    "status": "running"
   },
   {
@@ -22,7 +33,7 @@
    "started_at": "2026-12-28T14:26:58+09:00",
    "last_activity_at": "2026-12-28T16:51:52+09:00",
    "message_count": 50,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:67285ded-0bce-4995-b77f-1283bb5bdd50",
@@ -33,7 +44,7 @@
    "started_at": "2026-12-28T15:13:12+09:00",
    "last_activity_at": "2026-12-28T16:51:52+09:00",
    "message_count": 634,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:679a14a7-098a-4e45-bc39-f973d852903b",
@@ -44,7 +55,7 @@
    "started_at": "2026-12-28T15:45:45+09:00",
    "last_activity_at": "2026-12-28T16:51:43+09:00",
    "message_count": 215,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:abedf564-9706-479b-982c-9c9855041797",
@@ -66,17 +77,6 @@
    "started_at": "2026-12-28T10:37:10+09:00",
    "last_activity_at": "2026-12-28T16:37:04+09:00",
    "message_count": 274,
-   "status": "completed"
-  },
-  {
-   "id": "claude:74c41075-5b44-410a-b30f-4db83060ec0b",
-   "agent": "claude",
-   "title": "未解決の問い「PharmaKIOSKのベトナム受託可否」（Q-ゲルテック協業-001、プロジェクト：ゲルテック協業）を進めたい。 問い：受付機（PharmaKI",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T11:01:35+09:00",
-   "last_activity_at": "2026-12-28T16:01:29+09:00",
-   "message_count": 243,
    "status": "completed"
   },
   {
