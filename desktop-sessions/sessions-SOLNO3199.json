@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-28T14:33:57+09:00",
+ "generated_at": "2026-12-28T14:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:abedf564-9706-479b-982c-9c9855041797",
+   "agent": "claude",
+   "title": "Claude/ops/reminders.md の 21 行目のリマインダーを完了させたい。 内容：【1時間キャッシュの1か月試行の判定】2026-12-01 ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T14:38:32+09:00",
+   "last_activity_at": "2026-12-28T14:38:57+09:00",
+   "message_count": 98,
+   "status": "running"
+  },
+  {
+   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
+   "agent": "claude",
+   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-28T10:37:10+09:00",
+   "last_activity_at": "2026-12-28T14:37:04+09:00",
+   "message_count": 274,
+   "status": "running"
+  },
   {
    "id": "claude:3b2354b0-c783-4b2e-a868-e9dd4043ba74",
    "agent": "claude",
@@ -11,7 +33,7 @@
    "started_at": "2026-12-28T14:26:58+09:00",
    "last_activity_at": "2026-12-28T14:27:18+09:00",
    "message_count": 47,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:e3b5a12e-971a-4a02-bbab-c9307871662b",
@@ -22,7 +44,7 @@
    "started_at": "2026-12-28T08:46:33+09:00",
    "last_activity_at": "2026-12-28T14:26:15+09:00",
    "message_count": 1242,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:74c41075-5b44-410a-b30f-4db83060ec0b",
@@ -33,17 +55,6 @@
    "started_at": "2026-12-28T11:01:35+09:00",
    "last_activity_at": "2026-12-28T14:01:29+09:00",
    "message_count": 243,
-   "status": "completed"
-  },
-  {
-   "id": "claude:89958e30-96ec-4ab6-b966-b0749b0eacdd",
-   "agent": "claude",
-   "title": "未解決の問い「デザイナー契約の引継ぎ費用確認」（Q-メディアシM&A-019、プロジェクト：メディアシM&A）を進めたい。 問い：【新規・2026-10-27】",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T10:37:10+09:00",
-   "last_activity_at": "2026-12-28T13:37:04+09:00",
-   "message_count": 274,
    "status": "completed"
   },
   {
@@ -538,17 +549,6 @@
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-24T22:16:13+09:00",
    "last_activity_at": "2026-12-24T22:18:00+09:00",
-   "message_count": 12,
-   "status": "completed"
-  },
-  {
-   "id": "claude:65bfbc6d-b63d-4fd8-a37a-dbfdf856f80b",
-   "agent": "claude",
-   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261223_原価企画_20261224204101.tx",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-24T20:41:07+09:00",
-   "last_activity_at": "2026-12-24T20:42:35+09:00",
    "message_count": 12,
    "status": "completed"
   },
