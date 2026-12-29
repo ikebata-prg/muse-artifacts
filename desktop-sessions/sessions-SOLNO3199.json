@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-29T14:43:57+09:00",
+ "generated_at": "2026-12-29T14:48:57+09:00",
  "sessions": [
+  {
+   "id": "claude:8923e0de-b1d8-42e2-80c3-ee47c7faf9ee",
+   "agent": "claude",
+   "title": "@0_Inbox/20261228_handoff_AI活用WG第2サイクルのテキスト作成.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-29T13:25:09+09:00",
+   "last_activity_at": "2026-12-29T14:48:24+09:00",
+   "message_count": 612,
+   "status": "running"
+  },
   {
    "id": "claude:3d15f31f-c268-47d1-9779-686d9eb2f4f3",
    "agent": "claude",
@@ -11,18 +22,7 @@
    "started_at": "2026-12-29T13:29:55+09:00",
    "last_activity_at": "2026-12-29T14:36:26+09:00",
    "message_count": 463,
-   "status": "running"
-  },
-  {
-   "id": "claude:8923e0de-b1d8-42e2-80c3-ee47c7faf9ee",
-   "agent": "claude",
-   "title": "@0_Inbox/20261228_handoff_AI活用WG第2サイクルのテキスト作成.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-29T13:25:09+09:00",
-   "last_activity_at": "2026-12-29T14:35:09+09:00",
-   "message_count": 568,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:67285ded-0bce-4995-b77f-1283bb5bdd50",
