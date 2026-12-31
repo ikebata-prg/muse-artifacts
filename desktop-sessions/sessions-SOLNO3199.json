@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T13:03:57+09:00",
+ "generated_at": "2026-12-31T13:08:57+09:00",
  "sessions": [
+  {
+   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
+   "agent": "claude",
+   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T12:47:05+09:00",
+   "last_activity_at": "2026-12-31T13:08:54+09:00",
+   "message_count": 292,
+   "status": "running"
+  },
   {
    "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
    "agent": "claude",
@@ -33,7 +44,7 @@
    "started_at": "2026-12-31T11:20:02+09:00",
    "last_activity_at": "2026-12-31T12:54:45+09:00",
    "message_count": 483,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:3d15f31f-c268-47d1-9779-686d9eb2f4f3",
@@ -44,17 +55,6 @@
    "started_at": "2026-12-29T13:29:55+09:00",
    "last_activity_at": "2026-12-31T12:52:20+09:00",
    "message_count": 1682,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
-   "agent": "claude",
-   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:47:05+09:00",
-   "last_activity_at": "2026-12-31T12:51:18+09:00",
-   "message_count": 208,
    "status": "completed"
   },
   {
