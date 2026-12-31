@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T15:38:58+09:00",
+ "generated_at": "2026-12-31T15:43:58+09:00",
  "sessions": [
+  {
+   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
+   "agent": "claude",
+   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T15:43:17+09:00",
+   "last_activity_at": "2026-12-31T15:43:46+09:00",
+   "message_count": 77,
+   "status": "running"
+  },
+  {
+   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
+   "agent": "claude",
+   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T12:47:05+09:00",
+   "last_activity_at": "2026-12-31T15:40:57+09:00",
+   "message_count": 847,
+   "status": "running"
+  },
   {
    "id": "claude:b2f41bdc-e50a-40c9-8e71-f8f50f27d371",
    "agent": "claude",
@@ -9,8 +31,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T14:41:20+09:00",
-   "last_activity_at": "2026-12-31T15:31:29+09:00",
-   "message_count": 460,
+   "last_activity_at": "2026-12-31T15:40:57+09:00",
+   "message_count": 489,
    "status": "running"
   },
   {
@@ -22,7 +44,7 @@
    "started_at": "2026-12-31T11:16:39+09:00",
    "last_activity_at": "2026-12-31T15:29:33+09:00",
    "message_count": 623,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:04d39272-5450-4df4-a2f8-7779615c5ed6",
@@ -44,17 +66,6 @@
    "started_at": "2026-12-31T12:17:08+09:00",
    "last_activity_at": "2026-12-31T14:55:11+09:00",
    "message_count": 427,
-   "status": "completed"
-  },
-  {
-   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
-   "agent": "claude",
-   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:47:05+09:00",
-   "last_activity_at": "2026-12-31T14:31:08+09:00",
-   "message_count": 844,
    "status": "completed"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-27T07:00:57+09:00",
    "last_activity_at": "2026-12-27T07:05:01+09:00",
    "message_count": 106,
-   "status": "completed"
-  },
-  {
-   "id": "claude:9afbb8b1-cf5c-4d71-9f1c-3cbd8210a70d",
-   "agent": "claude",
-   "title": "claude -r \"7c74e16f-0fb6-4028-ab00-7f3b3d6d9880\"",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-26T15:01:17+09:00",
-   "last_activity_at": "2026-12-26T17:44:48+09:00",
-   "message_count": 34,
    "status": "completed"
   },
   {
