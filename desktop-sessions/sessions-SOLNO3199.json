@@ -1,18 +1,7 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T12:48:57+09:00",
+ "generated_at": "2026-12-31T12:53:57+09:00",
  "sessions": [
-  {
-   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
-   "agent": "claude",
-   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:47:05+09:00",
-   "last_activity_at": "2026-12-31T12:48:55+09:00",
-   "message_count": 137,
-   "status": "running"
-  },
   {
    "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
    "agent": "claude",
@@ -20,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T11:20:02+09:00",
-   "last_activity_at": "2026-12-31T12:46:53+09:00",
-   "message_count": 364,
+   "last_activity_at": "2026-12-31T12:53:55+09:00",
+   "message_count": 442,
+   "status": "running"
+  },
+  {
+   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
+   "agent": "claude",
+   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:16:39+09:00",
+   "last_activity_at": "2026-12-31T12:52:49+09:00",
+   "message_count": 295,
    "status": "running"
   },
   {
@@ -31,20 +31,31 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T12:17:08+09:00",
-   "last_activity_at": "2026-12-31T12:26:06+09:00",
-   "message_count": 20,
-   "status": "completed"
+   "last_activity_at": "2026-12-31T12:52:25+09:00",
+   "message_count": 23,
+   "status": "running"
   },
   {
-   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
+   "id": "claude:3d15f31f-c268-47d1-9779-686d9eb2f4f3",
    "agent": "claude",
-   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
+   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T12:24:59+09:00",
-   "message_count": 270,
-   "status": "completed"
+   "started_at": "2026-12-29T13:29:55+09:00",
+   "last_activity_at": "2026-12-31T12:52:20+09:00",
+   "message_count": 1682,
+   "status": "running"
+  },
+  {
+   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
+   "agent": "claude",
+   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T12:47:05+09:00",
+   "last_activity_at": "2026-12-31T12:51:18+09:00",
+   "message_count": 208,
+   "status": "running"
   },
   {
    "id": "claude:8923e0de-b1d8-42e2-80c3-ee47c7faf9ee",
@@ -77,17 +88,6 @@
    "started_at": "2026-12-30T07:00:15+09:00",
    "last_activity_at": "2026-12-30T07:02:48+09:00",
    "message_count": 147,
-   "status": "completed"
-  },
-  {
-   "id": "claude:3d15f31f-c268-47d1-9779-686d9eb2f4f3",
-   "agent": "claude",
-   "title": "[@Note - 会議運営自動化の全体像.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-29T13:29:55+09:00",
-   "last_activity_at": "2026-12-29T19:27:37+09:00",
-   "message_count": 1681,
    "status": "completed"
   },
   {
