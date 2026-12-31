@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T16:33:57+09:00",
+ "generated_at": "2026-12-31T16:38:57+09:00",
  "sessions": [
+  {
+   "id": "claude:b2f41bdc-e50a-40c9-8e71-f8f50f27d371",
+   "agent": "claude",
+   "title": "[@Note - 企画戦略本部会議カード元資料.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T14:41:20+09:00",
+   "last_activity_at": "2026-12-31T16:35:52+09:00",
+   "message_count": 517,
+   "status": "running"
+  },
   {
    "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
    "agent": "claude",
@@ -22,7 +33,7 @@
    "started_at": "2026-12-31T11:16:39+09:00",
    "last_activity_at": "2026-12-31T16:24:19+09:00",
    "message_count": 652,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:04d39272-5450-4df4-a2f8-7779615c5ed6",
@@ -55,17 +66,6 @@
    "started_at": "2026-12-31T12:47:05+09:00",
    "last_activity_at": "2026-12-31T15:40:57+09:00",
    "message_count": 847,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b2f41bdc-e50a-40c9-8e71-f8f50f27d371",
-   "agent": "claude",
-   "title": "[@Note - 企画戦略本部会議カード元資料.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T14:41:20+09:00",
-   "last_activity_at": "2026-12-31T15:40:57+09:00",
-   "message_count": 489,
    "status": "completed"
   },
   {
