@@ -1,16 +1,27 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T13:48:57+09:00",
+ "generated_at": "2026-12-31T13:53:57+09:00",
  "sessions": [
+  {
+   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
+   "agent": "claude",
+   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:20:02+09:00",
+   "last_activity_at": "2026-12-31T13:53:21+09:00",
+   "message_count": 560,
+   "status": "running"
+  },
   {
    "id": "claude:b87db3a2-9210-492a-9ecd-8cca9a67a57b",
    "agent": "claude",
-   "title": "C--Users-0001375-Documents-Obsidian-Vault",
-   "project": "C--Users-0001375-Documents-Obsidian-Vault",
-   "workdir": "",
+   "title": "/minutes C:\\Users\\0001375\\AppData\\Local\\Temp\\mtg_20261231_非エンジニア向けAI活用WG_15_坂口発表",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T13:40:43+09:00",
-   "last_activity_at": "2026-12-31T13:47:50+09:00",
-   "message_count": 7,
+   "last_activity_at": "2026-12-31T13:49:22+09:00",
+   "message_count": 15,
    "status": "running"
   },
   {
@@ -33,17 +44,6 @@
    "started_at": "2026-12-31T11:16:39+09:00",
    "last_activity_at": "2026-12-31T13:27:24+09:00",
    "message_count": 403,
-   "status": "completed"
-  },
-  {
-   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
-   "agent": "claude",
-   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:20:02+09:00",
-   "last_activity_at": "2026-12-31T13:24:46+09:00",
-   "message_count": 486,
    "status": "completed"
   },
   {
