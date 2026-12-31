@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T13:23:57+09:00",
+ "generated_at": "2026-12-31T13:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
+   "agent": "claude",
+   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:16:39+09:00",
+   "last_activity_at": "2026-12-31T13:27:24+09:00",
+   "message_count": 403,
+   "status": "running"
+  },
+  {
+   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
+   "agent": "claude",
+   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:20:02+09:00",
+   "last_activity_at": "2026-12-31T13:24:46+09:00",
+   "message_count": 486,
+   "status": "running"
+  },
   {
    "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
    "agent": "claude",
@@ -22,28 +44,6 @@
    "started_at": "2026-12-31T12:17:08+09:00",
    "last_activity_at": "2026-12-31T13:03:17+09:00",
    "message_count": 392,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
-   "agent": "claude",
-   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T13:00:46+09:00",
-   "message_count": 391,
-   "status": "completed"
-  },
-  {
-   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
-   "agent": "claude",
-   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:20:02+09:00",
-   "last_activity_at": "2026-12-31T12:54:45+09:00",
-   "message_count": 483,
    "status": "completed"
   },
   {
