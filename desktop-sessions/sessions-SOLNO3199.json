@@ -1,7 +1,29 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T14:23:57+09:00",
+ "generated_at": "2026-12-31T14:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
+   "agent": "claude",
+   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:16:39+09:00",
+   "last_activity_at": "2026-12-31T14:28:55+09:00",
+   "message_count": 426,
+   "status": "running"
+  },
+  {
+   "id": "claude:04d39272-5450-4df4-a2f8-7779615c5ed6",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261231_非エンジニア向けAI活用WG_15_坂口発表.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T14:00:59+09:00",
+   "last_activity_at": "2026-12-31T14:28:12+09:00",
+   "message_count": 422,
+   "status": "running"
+  },
   {
    "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
    "agent": "claude",
@@ -9,8 +31,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T12:17:08+09:00",
-   "last_activity_at": "2026-12-31T14:23:45+09:00",
-   "message_count": 426,
+   "last_activity_at": "2026-12-31T14:26:48+09:00",
+   "message_count": 427,
    "status": "running"
   },
   {
@@ -25,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:04d39272-5450-4df4-a2f8-7779615c5ed6",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261231_非エンジニア向けAI活用WG_15_坂口発表.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T14:00:59+09:00",
-   "last_activity_at": "2026-12-31T14:22:58+09:00",
-   "message_count": 238,
-   "status": "running"
-  },
-  {
    "id": "claude:f8c63ad2-a8c8-403e-999a-297689f67b7e",
    "agent": "claude",
    "title": "[@20261228_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_b8cf9dda.md](fi",
@@ -44,17 +55,6 @@
    "started_at": "2026-12-28T19:08:13+09:00",
    "last_activity_at": "2026-12-31T14:22:57+09:00",
    "message_count": 341,
-   "status": "running"
-  },
-  {
-   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
-   "agent": "claude",
-   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T14:22:56+09:00",
-   "message_count": 418,
    "status": "running"
   },
   {
