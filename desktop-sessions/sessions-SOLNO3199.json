@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2027-01-01T06:58:57+09:00",
+ "generated_at": "2027-01-01T07:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:7a79c2ff-7682-4ce1-bfff-a808e2632f40",
+   "agent": "claude",
+   "title": "今日の日付は 2027-01-01 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2027-01-01T07:00:24+09:00",
+   "last_activity_at": "2027-01-01T07:02:25+09:00",
+   "message_count": 279,
+   "status": "running"
+  },
   {
    "id": "claude:7ee015be-7881-4c7b-a71c-f59f7f8d6698",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-23T10:10:56+09:00",
    "last_activity_at": "2026-12-27T15:29:05+09:00",
    "message_count": 363,
-   "status": "completed"
-  },
-  {
-   "id": "claude:8e0a355b-0888-4982-b1d4-91ec45394c63",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_本部長会議.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-25T22:05:37+09:00",
-   "last_activity_at": "2026-12-27T15:29:05+09:00",
-   "message_count": 490,
    "status": "completed"
   },
   {
