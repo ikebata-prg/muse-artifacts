@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T11:43:57+09:00",
+ "generated_at": "2026-12-31T11:48:57+09:00",
  "sessions": [
+  {
+   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
+   "agent": "claude",
+   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:16:39+09:00",
+   "last_activity_at": "2026-12-31T11:48:35+09:00",
+   "message_count": 163,
+   "status": "running"
+  },
   {
    "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
    "agent": "claude",
@@ -11,17 +22,6 @@
    "started_at": "2026-12-31T11:20:02+09:00",
    "last_activity_at": "2026-12-31T11:42:15+09:00",
    "message_count": 215,
-   "status": "running"
-  },
-  {
-   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
-   "agent": "claude",
-   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T11:35:03+09:00",
-   "message_count": 125,
    "status": "running"
   },
   {
