@@ -1,16 +1,16 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T12:53:57+09:00",
+ "generated_at": "2026-12-31T12:58:57+09:00",
  "sessions": [
   {
-   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
+   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
    "agent": "claude",
-   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:20:02+09:00",
-   "last_activity_at": "2026-12-31T12:53:55+09:00",
-   "message_count": 442,
+   "started_at": "2026-12-31T12:17:08+09:00",
+   "last_activity_at": "2026-12-31T12:58:56+09:00",
+   "message_count": 304,
    "status": "running"
   },
   {
@@ -20,19 +20,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T12:52:49+09:00",
-   "message_count": 295,
+   "last_activity_at": "2026-12-31T12:56:03+09:00",
+   "message_count": 348,
    "status": "running"
   },
   {
-   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
+   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
    "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
+   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:17:08+09:00",
-   "last_activity_at": "2026-12-31T12:52:25+09:00",
-   "message_count": 23,
+   "started_at": "2026-12-31T11:20:02+09:00",
+   "last_activity_at": "2026-12-31T12:54:45+09:00",
+   "message_count": 483,
    "status": "running"
   },
   {
