@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T16:23:57+09:00",
+ "generated_at": "2026-12-31T16:28:57+09:00",
  "sessions": [
+  {
+   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
+   "agent": "claude",
+   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T15:43:17+09:00",
+   "last_activity_at": "2026-12-31T16:28:52+09:00",
+   "message_count": 406,
+   "status": "running"
+  },
   {
    "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T16:23:30+09:00",
-   "message_count": 625,
+   "last_activity_at": "2026-12-31T16:24:19+09:00",
+   "message_count": 652,
    "status": "running"
   },
   {
@@ -22,17 +33,6 @@
    "started_at": "2026-12-31T14:00:59+09:00",
    "last_activity_at": "2026-12-31T16:21:05+09:00",
    "message_count": 423,
-   "status": "running"
-  },
-  {
-   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
-   "agent": "claude",
-   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T15:43:17+09:00",
-   "last_activity_at": "2026-12-31T16:18:58+09:00",
-   "message_count": 356,
    "status": "running"
   },
   {
