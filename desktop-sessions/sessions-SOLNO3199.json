@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T16:53:57+09:00",
+ "generated_at": "2026-12-31T16:58:57+09:00",
  "sessions": [
   {
    "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
@@ -9,8 +9,19 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T15:43:17+09:00",
-   "last_activity_at": "2026-12-31T16:53:54+09:00",
-   "message_count": 775,
+   "last_activity_at": "2026-12-31T16:55:15+09:00",
+   "message_count": 835,
+   "status": "running"
+  },
+  {
+   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T12:17:08+09:00",
+   "last_activity_at": "2026-12-31T16:55:11+09:00",
+   "message_count": 427,
    "status": "running"
   },
   {
@@ -44,17 +55,6 @@
    "started_at": "2026-12-31T14:00:59+09:00",
    "last_activity_at": "2026-12-31T16:21:05+09:00",
    "message_count": 423,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:17:08+09:00",
-   "last_activity_at": "2026-12-31T15:55:11+09:00",
-   "message_count": 427,
    "status": "completed"
   },
   {
