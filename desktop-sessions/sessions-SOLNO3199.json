@@ -1,7 +1,40 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T20:58:57+09:00",
+ "generated_at": "2026-12-31T21:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:53a3b4ec-8934-42e8-980c-483a5d9d71f0",
+   "agent": "claude",
+   "title": "@0_Inbox/20261231_handoff_議事録アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T21:01:57+09:00",
+   "last_activity_at": "2026-12-31T21:02:13+09:00",
+   "message_count": 48,
+   "status": "running"
+  },
+  {
+   "id": "claude:b2f41bdc-e50a-40c9-8e71-f8f50f27d371",
+   "agent": "claude",
+   "title": "[@Note - 企画戦略本部会議カード元資料.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T14:41:20+09:00",
+   "last_activity_at": "2026-12-31T21:01:47+09:00",
+   "message_count": 518,
+   "status": "running"
+  },
+  {
+   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
+   "agent": "claude",
+   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T15:43:17+09:00",
+   "last_activity_at": "2026-12-31T21:01:39+09:00",
+   "message_count": 2184,
+   "status": "running"
+  },
   {
    "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
    "agent": "claude",
@@ -14,17 +47,6 @@
    "status": "running"
   },
   {
-   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
-   "agent": "claude",
-   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T15:43:17+09:00",
-   "last_activity_at": "2026-12-31T20:39:59+09:00",
-   "message_count": 2140,
-   "status": "completed"
-  },
-  {
    "id": "claude:04d39272-5450-4df4-a2f8-7779615c5ed6",
    "agent": "claude",
    "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261231_非エンジニア向けAI活用WG_15_坂口発表.md",
@@ -33,17 +55,6 @@
    "started_at": "2026-12-31T14:00:59+09:00",
    "last_activity_at": "2026-12-31T20:21:05+09:00",
    "message_count": 423,
-   "status": "completed"
-  },
-  {
-   "id": "claude:b2f41bdc-e50a-40c9-8e71-f8f50f27d371",
-   "agent": "claude",
-   "title": "[@Note - 企画戦略本部会議カード元資料.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T14:41:20+09:00",
-   "last_activity_at": "2026-12-31T16:35:52+09:00",
-   "message_count": 517,
    "status": "completed"
   },
   {
@@ -539,17 +550,6 @@
    "started_at": "2026-12-26T15:09:06+09:00",
    "last_activity_at": "2026-12-27T15:29:05+09:00",
    "message_count": 468,
-   "status": "completed"
-  },
-  {
-   "id": "claude:ea122a43-0310-4700-a55c-4e17c3cf191f",
-   "agent": "claude",
-   "title": "今日の日付は 2026-12-27 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-27T07:00:57+09:00",
-   "last_activity_at": "2026-12-27T07:05:01+09:00",
-   "message_count": 106,
    "status": "completed"
   },
   {
