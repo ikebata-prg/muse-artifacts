@@ -1,6 +1,6 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T21:53:57+09:00",
+ "generated_at": "2026-12-31T21:58:57+09:00",
  "sessions": [
   {
    "id": "claude:53a3b4ec-8934-42e8-980c-483a5d9d71f0",
@@ -9,8 +9,30 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T21:01:57+09:00",
-   "last_activity_at": "2026-12-31T21:52:51+09:00",
-   "message_count": 438,
+   "last_activity_at": "2026-12-31T21:56:58+09:00",
+   "message_count": 500,
+   "status": "running"
+  },
+  {
+   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
+   "agent": "claude",
+   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T15:43:17+09:00",
+   "last_activity_at": "2026-12-31T21:56:30+09:00",
+   "message_count": 2213,
+   "status": "running"
+  },
+  {
+   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
+   "agent": "claude",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T12:17:08+09:00",
+   "last_activity_at": "2026-12-31T21:55:11+09:00",
+   "message_count": 427,
    "status": "running"
   },
   {
@@ -33,28 +55,6 @@
    "started_at": "2026-12-31T14:41:20+09:00",
    "last_activity_at": "2026-12-31T21:01:47+09:00",
    "message_count": 518,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1351c589-26ab-443a-9d47-17cbaab80ccf",
-   "agent": "claude",
-   "title": "[@Note - 議事録アプリ 実装計画.md](file:///C:/Users/0001375/Documents/Obsidian Vault/1_Pro",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T15:43:17+09:00",
-   "last_activity_at": "2026-12-31T21:01:39+09:00",
-   "message_count": 2184,
-   "status": "completed"
-  },
-  {
-   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:17:08+09:00",
-   "last_activity_at": "2026-12-31T20:55:11+09:00",
-   "message_count": 427,
    "status": "completed"
   },
   {
