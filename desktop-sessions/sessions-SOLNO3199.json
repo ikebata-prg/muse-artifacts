@@ -1,16 +1,27 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2026-12-31T14:18:57+09:00",
+ "generated_at": "2026-12-31T14:23:57+09:00",
  "sessions": [
   {
-   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
+   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
    "agent": "claude",
-   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
+   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:47:05+09:00",
-   "last_activity_at": "2026-12-31T14:14:30+09:00",
-   "message_count": 678,
+   "started_at": "2026-12-31T12:17:08+09:00",
+   "last_activity_at": "2026-12-31T14:23:45+09:00",
+   "message_count": 426,
+   "status": "running"
+  },
+  {
+   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
+   "agent": "claude",
+   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T11:20:02+09:00",
+   "last_activity_at": "2026-12-31T14:23:21+09:00",
+   "message_count": 563,
    "status": "running"
   },
   {
@@ -20,31 +31,42 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2026-12-31T14:00:59+09:00",
-   "last_activity_at": "2026-12-31T14:07:54+09:00",
-   "message_count": 19,
-   "status": "completed"
+   "last_activity_at": "2026-12-31T14:22:58+09:00",
+   "message_count": 238,
+   "status": "running"
   },
   {
-   "id": "claude:79b460c8-67bb-499f-b6ff-58baf5a5585b",
+   "id": "claude:f8c63ad2-a8c8-403e-999a-297689f67b7e",
    "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261228_製品戦略部打ち合わせ.md",
+   "title": "[@20261228_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_b8cf9dda.md](fi",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T12:17:08+09:00",
-   "last_activity_at": "2026-12-31T13:55:11+09:00",
-   "message_count": 392,
-   "status": "completed"
+   "started_at": "2026-12-28T19:08:13+09:00",
+   "last_activity_at": "2026-12-31T14:22:57+09:00",
+   "message_count": 341,
+   "status": "running"
   },
   {
-   "id": "claude:95c0d572-c9da-47c0-a43a-84683169e130",
+   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
    "agent": "claude",
-   "title": "reminders.mdのチェック済みのものを整理するタイミングっていつ？定期的に整理される？ずっとたまり続ける？ <linked_content path=\"",
+   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:20:02+09:00",
-   "last_activity_at": "2026-12-31T13:53:21+09:00",
-   "message_count": 560,
-   "status": "completed"
+   "started_at": "2026-12-31T11:16:39+09:00",
+   "last_activity_at": "2026-12-31T14:22:56+09:00",
+   "message_count": 418,
+   "status": "running"
+  },
+  {
+   "id": "claude:5ee659e8-bd48-4726-887d-428e4d7e59ff",
+   "agent": "claude",
+   "title": "Vaultのmeta情報としてタカゾノグループの子会社を整理して。 - 株式会社タカゾノホールディングス：タカゾノグループの持株会社 代表取締役社長 北口 勤 ",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T12:47:05+09:00",
+   "last_activity_at": "2026-12-31T14:22:46+09:00",
+   "message_count": 806,
+   "status": "running"
   },
   {
    "id": "claude:b87db3a2-9210-492a-9ecd-8cca9a67a57b",
@@ -55,17 +77,6 @@
    "started_at": "2026-12-31T13:40:43+09:00",
    "last_activity_at": "2026-12-31T13:49:22+09:00",
    "message_count": 15,
-   "status": "completed"
-  },
-  {
-   "id": "claude:1540acf1-17f5-4110-9a68-d778e58d85cd",
-   "agent": "claude",
-   "title": "[@Note - Planner追加ウィジェット 仕様.md](file:///C:/Users/0001375/Documents/Obsidian Vaul",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T11:16:39+09:00",
-   "last_activity_at": "2026-12-31T13:27:24+09:00",
-   "message_count": 403,
    "status": "completed"
   },
   {
@@ -154,17 +165,6 @@
    "started_at": "2026-12-29T07:00:47+09:00",
    "last_activity_at": "2026-12-29T07:04:42+09:00",
    "message_count": 124,
-   "status": "completed"
-  },
-  {
-   "id": "claude:f8c63ad2-a8c8-403e-999a-297689f67b7e",
-   "agent": "claude",
-   "title": "[@20261228_handoff_%E3%83%AD%E3%82%B0%E4%B8%8B%E6%9B%B8%E3%81%8D_b8cf9dda.md](fi",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-28T19:08:13+09:00",
-   "last_activity_at": "2026-12-28T20:23:52+09:00",
-   "message_count": 338,
    "status": "completed"
   },
   {
