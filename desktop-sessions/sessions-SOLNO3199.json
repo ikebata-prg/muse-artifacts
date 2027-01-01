@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2027-01-01T11:13:58+09:00",
+ "generated_at": "2027-01-01T11:18:58+09:00",
  "sessions": [
+  {
+   "id": "claude:e0a2b23f-e3e5-4cc8-83db-9854cab19e29",
+   "agent": "claude",
+   "title": "@0_Inbox/20261231_handoff_議事録アプリ.md を読んで、0章から続けて",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2026-12-31T23:16:39+09:00",
+   "last_activity_at": "2027-01-01T11:18:55+09:00",
+   "message_count": 1014,
+   "status": "running"
+  },
   {
    "id": "claude:7ee015be-7881-4c7b-a71c-f59f7f8d6698",
    "agent": "claude",
@@ -11,7 +22,7 @@
    "started_at": "2027-01-01T00:35:48+09:00",
    "last_activity_at": "2027-01-01T11:08:57+09:00",
    "message_count": 343,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:d3572064-8fb4-43aa-936b-4501b5599471",
@@ -33,17 +44,6 @@
    "started_at": "2027-01-01T10:38:44+09:00",
    "last_activity_at": "2027-01-01T10:58:02+09:00",
    "message_count": 804,
-   "status": "completed"
-  },
-  {
-   "id": "claude:e0a2b23f-e3e5-4cc8-83db-9854cab19e29",
-   "agent": "claude",
-   "title": "@0_Inbox/20261231_handoff_議事録アプリ.md を読んで、0章から続けて",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-31T23:16:39+09:00",
-   "last_activity_at": "2027-01-01T10:43:21+09:00",
-   "message_count": 1007,
    "status": "completed"
   },
   {
