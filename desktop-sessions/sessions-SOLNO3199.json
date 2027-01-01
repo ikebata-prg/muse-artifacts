@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2027-01-01T10:48:57+09:00",
+ "generated_at": "2027-01-01T10:53:58+09:00",
  "sessions": [
+  {
+   "id": "claude:7ee015be-7881-4c7b-a71c-f59f7f8d6698",
+   "agent": "claude",
+   "title": "デイリーノートの通知をKindleにepubで送ることはできる？",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2027-01-01T00:35:48+09:00",
+   "last_activity_at": "2027-01-01T10:53:43+09:00",
+   "message_count": 323,
+   "status": "running"
+  },
   {
    "id": "claude:eeb87cec-aa2c-4ba4-a00d-3a508d31e93d",
    "agent": "claude",
@@ -9,8 +20,8 @@
    "project": "Obsidian Vault",
    "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
    "started_at": "2027-01-01T10:38:44+09:00",
-   "last_activity_at": "2027-01-01T10:48:54+09:00",
-   "message_count": 515,
+   "last_activity_at": "2027-01-01T10:53:10+09:00",
+   "message_count": 662,
    "status": "running"
   },
   {
@@ -22,7 +33,7 @@
    "started_at": "2026-12-31T23:16:39+09:00",
    "last_activity_at": "2027-01-01T10:43:21+09:00",
    "message_count": 1007,
-   "status": "running"
+   "status": "completed"
   },
   {
    "id": "claude:d3572064-8fb4-43aa-936b-4501b5599471",
@@ -33,17 +44,6 @@
    "started_at": "2027-01-01T10:34:51+09:00",
    "last_activity_at": "2027-01-01T10:39:08+09:00",
    "message_count": 124,
-   "status": "running"
-  },
-  {
-   "id": "claude:7ee015be-7881-4c7b-a71c-f59f7f8d6698",
-   "agent": "claude",
-   "title": "デイリーノートの通知をKindleにepubで送ることはできる？",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2027-01-01T00:35:48+09:00",
-   "last_activity_at": "2027-01-01T10:27:48+09:00",
-   "message_count": 307,
    "status": "completed"
   },
   {
