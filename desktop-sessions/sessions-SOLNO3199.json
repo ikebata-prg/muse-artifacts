@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2027-01-01T10:58:57+09:00",
+ "generated_at": "2027-01-01T11:03:57+09:00",
  "sessions": [
+  {
+   "id": "claude:d3572064-8fb4-43aa-936b-4501b5599471",
+   "agent": "claude",
+   "title": "Incoming Webhook アプリ （7:19） 【自動化停止】四半期レビュー：FY2026-Q3 四半期レビュー の自動処理が同じ対象で 3 回続けて失",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2027-01-01T10:34:51+09:00",
+   "last_activity_at": "2027-01-01T11:00:08+09:00",
+   "message_count": 160,
+   "status": "running"
+  },
   {
    "id": "claude:eeb87cec-aa2c-4ba4-a00d-3a508d31e93d",
    "agent": "claude",
@@ -33,17 +44,6 @@
    "started_at": "2026-12-31T23:16:39+09:00",
    "last_activity_at": "2027-01-01T10:43:21+09:00",
    "message_count": 1007,
-   "status": "completed"
-  },
-  {
-   "id": "claude:d3572064-8fb4-43aa-936b-4501b5599471",
-   "agent": "claude",
-   "title": "Incoming Webhook アプリ （7:19） 【自動化停止】四半期レビュー：FY2026-Q3 四半期レビュー の自動処理が同じ対象で 3 回続けて失",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2027-01-01T10:34:51+09:00",
-   "last_activity_at": "2027-01-01T10:39:08+09:00",
-   "message_count": 124,
    "status": "completed"
   },
   {
