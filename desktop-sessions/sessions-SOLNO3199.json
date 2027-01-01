@@ -1,7 +1,18 @@
 {
  "host": "SOLNO3199",
- "generated_at": "2027-01-02T06:58:58+09:00",
+ "generated_at": "2027-01-02T07:03:58+09:00",
  "sessions": [
+  {
+   "id": "claude:b0aea781-0101-4a4e-80d2-f14944217425",
+   "agent": "claude",
+   "title": "今日の日付は 2027-01-02 です。この日付のみを使用し、Vaultのノート内容や検索結果など他のいかなる情報源からも日付を推測してはならない。 ## 事",
+   "project": "Obsidian Vault",
+   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
+   "started_at": "2027-01-02T07:00:37+09:00",
+   "last_activity_at": "2027-01-02T07:03:55+09:00",
+   "message_count": 143,
+   "status": "running"
+  },
   {
    "id": "claude:7ee015be-7881-4c7b-a71c-f59f7f8d6698",
    "agent": "claude",
@@ -539,17 +550,6 @@
    "started_at": "2026-12-26T14:58:57+09:00",
    "last_activity_at": "2026-12-27T15:38:50+09:00",
    "message_count": 514,
-   "status": "completed"
-  },
-  {
-   "id": "claude:7c74e16f-0fb6-4028-ab00-7f3b3d6d9880",
-   "agent": "claude",
-   "title": "/minutes phase2:3_Resources/31_MeetingNotes/20261224_IGNITE_ユーザー管理打ち合わせ.md",
-   "project": "Obsidian Vault",
-   "workdir": "C:\\Users\\0001375\\Documents\\Obsidian Vault",
-   "started_at": "2026-12-26T14:51:33+09:00",
-   "last_activity_at": "2026-12-27T15:31:37+09:00",
-   "message_count": 414,
    "status": "completed"
   },
   {
